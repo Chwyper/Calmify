@@ -1,0 +1,79 @@
+{
+  "kode": "P12",
+  "nama": "RISIKO BUNUH DIRI",
+  "kategori": "kritis",
+  "kerangka_acuan": "SDKI",
+  "deskripsi": "Risiko bunuh diri adalah kondisi di mana seseorang memiliki pemikiran, niat, atau rencana untuk mengakhiri hidupnya. Ini merupakan kondisi darurat kesehatan jiwa yang memerlukan penanganan segera. Faktor risiko meliputi depresi berat, riwayat percobaan bunuh diri, isolasi sosial, penggunaan zat, dan akses ke alat berbahaya. Perhatian dan intervensi dini dari lingkungan terdekat sangat menentukan.",
+  "urgensi": "critical",
+  "kritis": true,
+  "min_mayor": null,
+  "durasi_min": null,
+  "rekomendasi": {
+    "ringkas": "DARURAT — Hubungi bantuan profesional SEGERA",
+    "detail": [
+      "JANGAN tinggalkan orang tersebut sendirian — dampingi terus.",
+      "Singkirkan akses ke benda-benda berbahaya (obat-obatan, senjata, dll).",
+      "Dengarkan tanpa menghakimi — validasi perasaan, bukan tindakannya.",
+      "Jangan buat janji untuk merahasiakan keinginan bunuh diri.",
+      "Buat 'safety plan': siapa yang dihubungi, ke mana pergi, apa yang dilakukan saat krisis."
+    ],
+    "hubungi": [
+      {
+        "siapa": "119 ext 8 (Hotline Jiwa Nasional)",
+        "alasan": "GRATIS, 24 jam — hubungi SEKARANG jika ada risiko langsung."
+      },
+      {
+        "siapa": "IGD Rumah Sakit Terdekat",
+        "alasan": "Bawa segera ke IGD jika ada percobaan atau ancaman langsung — ini adalah kondisi DARURAT MEDIS."
+      },
+      {
+        "siapa": "Into The Light Indonesia",
+        "alasan": "WhatsApp: 081284264796 — layanan dukungan krisis dan pencegahan bunuh diri."
+      }
+    ]
+  },
+  "gejala": [
+    {
+      "kode": "G71",
+      "nama": "Mengungkapkan keinginan untuk mengakhiri hidup",
+      "cf_pakar": 1.0,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G72",
+      "nama": "Mencari atau mengumpulkan benda-benda berbahaya",
+      "cf_pakar": 0.99,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G73",
+      "nama": "Membuat surat wasiat atau berpamitan kepada orang-orang",
+      "cf_pakar": 0.98,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G74",
+      "nama": "Euforia mendadak setelah periode depresi berat",
+      "cf_pakar": 0.95,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G75",
+      "nama": "Merasa tidak berharga atau menjadi beban bagi orang lain",
+      "cf_pakar": 0.93,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    }
+  ],
+  "sumber": "legacy:seed_data.py",
+  "status_verifikasi": "belum_tervalidasi"
+}

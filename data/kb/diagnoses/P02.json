@@ -1,0 +1,119 @@
+{
+  "kode": "P02",
+  "nama": "KETIDAKBERDAYAAN",
+  "kategori": "mood",
+  "kerangka_acuan": "SDKI",
+  "deskripsi": "Ketidakberdayaan adalah kondisi di mana seseorang merasa tidak mampu mengendalikan situasi kehidupannya, kehilangan rasa otonom, dan merasa bahwa usaha apapun tidak akan mengubah keadaan. Kondisi ini sering muncul setelah trauma, penyakit kronis, atau tekanan hidup berkepanjangan. Tanpa penanganan, ketidakberdayaan dapat berkembang menjadi depresi klinis.",
+  "urgensi": "medium",
+  "kritis": false,
+  "min_mayor": null,
+  "durasi_min": null,
+  "rekomendasi": {
+    "ringkas": "Membangun harapan positif dan rasa kontrol diri",
+    "detail": [
+      "Buat daftar hal-hal kecil yang masih bisa Anda kendalikan setiap hari.",
+      "Tetapkan satu tujuan kecil yang dapat dicapai per hari untuk membangun rasa percaya diri.",
+      "Afirmasi positif harian: tulis 3 kalimat positif tentang kemampuan Anda.",
+      "Bergabung dengan kelompok dukungan sebaya (peer support group).",
+      "Hindari isolasi sosial — ceritakan perasaan pada orang yang dipercaya."
+    ],
+    "hubungi": [
+      {
+        "siapa": "Psikolog Klinis",
+        "alasan": "Terapi individu untuk mengidentifikasi pola pikir negatif dan membangun kembali rasa efikasi diri."
+      },
+      {
+        "siapa": "Konselor atau Psikoterapis",
+        "alasan": "Pendampingan terstruktur dalam membangun strategi koping positif."
+      },
+      {
+        "siapa": "Yayasan Pulih",
+        "alasan": "Telp: (021) 788-42580 — layanan konsultasi psikologis terjangkau."
+      }
+    ]
+  },
+  "gejala": [
+    {
+      "kode": "G12",
+      "nama": "Merasa tidak mampu mengendalikan situasi",
+      "cf_pakar": 0.92,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G13",
+      "nama": "Merasa tidak dapat menghasilkan sesuatu",
+      "cf_pakar": 0.99,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G14",
+      "nama": "Frustrasi terhadap ketidakmampuan beraktivitas",
+      "cf_pakar": 0.98,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G15",
+      "nama": "Ragu-ragu terhadap peran diri sendiri",
+      "cf_pakar": 0.96,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G16",
+      "nama": "Mengungkapkan ketidakmampuan merawat diri",
+      "cf_pakar": 0.93,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G17",
+      "nama": "Tidak mampu mencari informasi perawatan diri",
+      "cf_pakar": 0.91,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G18",
+      "nama": "Tidak berpartisipasi dalam pengambilan keputusan",
+      "cf_pakar": 0.93,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G19",
+      "nama": "Enggan mengungkapkan perasaan sebenarnya",
+      "cf_pakar": 0.99,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G20",
+      "nama": "Ketergantungan pada orang lain disertai iritabilitas",
+      "cf_pakar": 0.98,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G21",
+      "nama": "Gagal mempertahankan pendapat saat mendapat perlawanan",
+      "cf_pakar": 0.98,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    }
+  ],
+  "sumber": "legacy:seed_data.py",
+  "status_verifikasi": "belum_tervalidasi"
+}

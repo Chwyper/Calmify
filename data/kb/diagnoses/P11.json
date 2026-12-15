@@ -1,0 +1,79 @@
+{
+  "kode": "P11",
+  "nama": "DEFISIT PERAWATAN DIRI",
+  "kategori": "perilaku",
+  "kerangka_acuan": "SDKI",
+  "deskripsi": "Defisit perawatan diri adalah kondisi di mana seseorang tidak mampu atau tidak mau melakukan aktivitas perawatan dasar seperti mandi, berpakaian, makan, dan toileting secara mandiri. Kondisi ini sering merupakan manifestasi dari gangguan jiwa berat seperti depresi berat, skizofrenia, atau disabilitas kognitif. Selain berdampak pada kesehatan fisik, kondisi ini juga mempengaruhi harga diri dan interaksi sosial penderita.",
+  "urgensi": "medium",
+  "kritis": false,
+  "min_mayor": null,
+  "durasi_min": null,
+  "rekomendasi": {
+    "ringkas": "Latihan kebersihan diri, makan, dan kemandirian sehari-hari",
+    "detail": [
+      "Buat jadwal harian perawatan diri yang sederhana dan tempel di tempat yang mudah terlihat.",
+      "Mulai dengan satu kebiasaan perawatan diri per minggu, tambahkan secara bertahap.",
+      "Gunakan sistem reward sederhana setiap berhasil melakukan perawatan diri.",
+      "Minta bantuan keluarga untuk mendampingi tanpa mengambil alih sepenuhnya.",
+      "Identifikasi hambatan spesifik (tidak ada energi, tidak termotivasi) dan atasi satu per satu."
+    ],
+    "hubungi": [
+      {
+        "siapa": "Psikiater",
+        "alasan": "Defisit perawatan diri sering merupakan gejala gangguan jiwa yang memerlukan pengobatan medis."
+      },
+      {
+        "siapa": "Perawat Jiwa / Okupasi Terapis",
+        "alasan": "Bantuan praktis dalam melatih kemandirian aktivitas sehari-hari (ADL training)."
+      },
+      {
+        "siapa": "Puskesmas CMHN (Community Mental Health Nursing)",
+        "alasan": "Program kunjungan rumah untuk pasien jiwa — hubungi Puskesmas terdekat."
+      }
+    ]
+  },
+  "gejala": [
+    {
+      "kode": "G66",
+      "nama": "Mengatakan malas mandi atau tidak mampu merawat diri",
+      "cf_pakar": 0.93,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G67",
+      "nama": "Rambut kotor, gigi kotor, kulit berdaki",
+      "cf_pakar": 0.97,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G68",
+      "nama": "Kuku panjang dan kotor",
+      "cf_pakar": 0.92,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G69",
+      "nama": "Pakaian kotor, tidak rapi, atau tidak sesuai",
+      "cf_pakar": 0.9,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G70",
+      "nama": "Makan berceceran atau tidak mampu makan sendiri",
+      "cf_pakar": 0.88,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    }
+  ],
+  "sumber": "legacy:seed_data.py",
+  "status_verifikasi": "belum_tervalidasi"
+}

@@ -1,0 +1,457 @@
+{
+  "diagnosa": "P06",
+  "gejala": {
+    "G43": [
+      {
+        "kata": "ada bisikan",
+        "bobot": 0.95,
+        "asal": "inject1"
+      },
+      {
+        "kata": "ada suara di kepala",
+        "bobot": 0.9,
+        "asal": "slang"
+      },
+      {
+        "kata": "ada yang manggil tapi gak ada",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "bisi",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "bisikan",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "denger suara",
+        "bobot": 0.95,
+        "asal": "inject1"
+      },
+      {
+        "kata": "denger suara random",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "denger yang gak ada",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "halu",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "kepala rame sendiri",
+        "bobot": 0.8,
+        "asal": "slang"
+      },
+      {
+        "kata": "mendengar",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "mendengar sesuatu",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "ngedenger tapi sepi",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "nyata",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "suara",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "suara aneh",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "suara tanpa sumber",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "sumber",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      }
+    ],
+    "G44": [
+      {
+        "kata": "ada yang keliatan",
+        "bobot": 0.8,
+        "asal": "slang"
+      },
+      {
+        "kata": "bayang",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "bayangan",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "halusinasi",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "hantu",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "ilusi",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "lihat bayangan",
+        "bobot": 0.95,
+        "asal": "inject1"
+      },
+      {
+        "kata": "lihat sesuatu yang gak ada",
+        "bobot": 0.95,
+        "asal": "inject1"
+      },
+      {
+        "kata": "matanya maen sendiri",
+        "bobot": 0.75,
+        "asal": "slang"
+      },
+      {
+        "kata": "nampak sosok",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "ngeliat sesuatu yang gak ada orangnya",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "ngeliat sosok",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "objek",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "penampakan",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "sesuatu melintas",
+        "bobot": 0.8,
+        "asal": "slang"
+      },
+      {
+        "kata": "setan",
+        "bobot": 0.85,
+        "asal": "inject2"
+      }
+    ],
+    "G45": [
+      {
+        "kata": "bicara",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "bicara sendiri",
+        "bobot": 0.95,
+        "asal": "inject1"
+      },
+      {
+        "kata": "komat-kamit",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "lawan",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "monolog",
+        "bobot": 0.8,
+        "asal": "inject1"
+      },
+      {
+        "kata": "ngelantur",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "ngigau",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "ngomong dewe",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "ngomong sendiri",
+        "bobot": 0.95,
+        "asal": "inject1"
+      },
+      {
+        "kata": "nyata",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "nyerocos sendiri",
+        "bobot": 0.85,
+        "asal": "inject1"
+      }
+    ],
+    "G46": [
+      {
+        "kata": "bolak balik gak jelas",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "cacingan",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "duduk sebentar terus gerak lagi",
+        "bobot": 0.8,
+        "asal": "slang"
+      },
+      {
+        "kata": "gak bisa anteng",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "gak bisa diam",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "gak tenang",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "gelisah",
+        "bobot": 0.8,
+        "asal": "inject1"
+      },
+      {
+        "kata": "kayak setrum",
+        "bobot": 0.75,
+        "asal": "slang"
+      },
+      {
+        "kata": "mandir",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "mondar",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "mondar-mandir",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "resah",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "resah gak karuan",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "tujuan",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      }
+    ],
+    "G47": [
+      {
+        "kata": "alasan",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "arah",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "bengong",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "melongo",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "melotot kosong",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "natap satu titik",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "ngeblank",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "pandangan jauh",
+        "bobot": 0.8,
+        "asal": "inject1"
+      },
+      {
+        "kata": "pandangan kosong",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "tatap",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "tatapan kosong",
+        "bobot": 0.85,
+        "asal": "inject2"
+      }
+    ],
+    "G48": [
+      {
+        "kata": "alih",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "buruk",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "buyar terus",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "gagal fokus",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "gak bisa mikir jernih",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "gak konsentrasi",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "gak nyambung",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "gak nyambung ngomongnya",
+        "bobot": 0.8,
+        "asal": "slang"
+      },
+      {
+        "kata": "gampang buyar",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "gampang distraksi",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "konsentras",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "lemot",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "mudah",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "otak lemot",
+        "bobot": 0.8,
+        "asal": "slang"
+      },
+      {
+        "kata": "pikiran melayang",
+        "bobot": 0.8,
+        "asal": "inject1"
+      },
+      {
+        "kata": "susah fokus",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "telmi",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "tulalit",
+        "bobot": 0.85,
+        "asal": "inject2"
+      }
+    ]
+  }
+}

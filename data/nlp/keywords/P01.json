@@ -1,0 +1,554 @@
+{
+  "diagnosa": "P01",
+  "gejala": {
+    "G01": [
+      {
+        "kata": "bengek",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "dada sesek",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "gak bisa napas",
+        "bobot": 0.9,
+        "asal": "slang"
+      },
+      {
+        "kata": "megap-megap",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "nafas berat",
+        "bobot": 0.75,
+        "asal": "inject1"
+      },
+      {
+        "kata": "nafas seret",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "napas",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "napas kayak ikan",
+        "bobot": 0.8,
+        "asal": "slang"
+      },
+      {
+        "kata": "napas pendek",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "ngos-ngosan",
+        "bobot": 0.8,
+        "asal": "inject1"
+      },
+      {
+        "kata": "pendek",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "sesak",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "susah napas",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "terengah",
+        "bobot": 0.8,
+        "asal": "slang"
+      }
+    ],
+    "G02": [
+      {
+        "kata": "berasa deg-degan",
+        "bobot": 0.8,
+        "asal": "slang"
+      },
+      {
+        "kata": "berdebar",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "bergetar",
+        "bobot": 0.75,
+        "asal": "slang"
+      },
+      {
+        "kata": "dag-dig-dug",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "darah",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "darah tinggi",
+        "bobot": 0.7,
+        "asal": "inject1"
+      },
+      {
+        "kata": "deg degan",
+        "bobot": 0.8,
+        "asal": "slang"
+      },
+      {
+        "kata": "deg-degan",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "jantung berdebar",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "jantung kayak drum",
+        "bobot": 0.8,
+        "asal": "slang"
+      },
+      {
+        "kata": "jantung kencang",
+        "bobot": 0.8,
+        "asal": "inject1"
+      },
+      {
+        "kata": "jantung mau copot",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "jantungan",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "nadi",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "nadi cepat",
+        "bobot": 0.8,
+        "asal": "inject1"
+      },
+      {
+        "kata": "tekan",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      }
+    ],
+    "G03": [
+      {
+        "kata": "bibir kering",
+        "bobot": 0.75,
+        "asal": "inject1"
+      },
+      {
+        "kata": "dahaga",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "haus",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "haus terus",
+        "bobot": 0.7,
+        "asal": "inject1"
+      },
+      {
+        "kata": "kering",
+        "bobot": 0.8,
+        "asal": "inject2"
+      },
+      {
+        "kata": "kerongkongan kering",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "minum terus",
+        "bobot": 0.75,
+        "asal": "slang"
+      },
+      {
+        "kata": "mulut",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "mulut kayak pasir",
+        "bobot": 0.8,
+        "asal": "slang"
+      },
+      {
+        "kata": "mulut kering",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "nyaris gak ada liur",
+        "bobot": 0.8,
+        "asal": "slang"
+      },
+      {
+        "kata": "seret",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "tenggorokan kering",
+        "bobot": 0.8,
+        "asal": "inject1"
+      },
+      {
+        "kata": "tenggorokan seret",
+        "bobot": 0.85,
+        "asal": "slang"
+      }
+    ],
+    "G04": [
+      {
+        "kata": "anoreksia",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "eneg",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "gak doyan makan",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "gak kuat makan",
+        "bobot": 0.8,
+        "asal": "slang"
+      },
+      {
+        "kata": "gak lapar",
+        "bobot": 0.8,
+        "asal": "inject1"
+      },
+      {
+        "kata": "gak pengen makan",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "gak selera",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "liat makanan males",
+        "bobot": 0.8,
+        "asal": "slang"
+      },
+      {
+        "kata": "mager makan",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "makan",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "males makan",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "males ngunyah",
+        "bobot": 0.8,
+        "asal": "slang"
+      },
+      {
+        "kata": "mual",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "nafsu",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "ogah makan",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "skip makan",
+        "bobot": 0.75,
+        "asal": "inject1"
+      },
+      {
+        "kata": "susah makan",
+        "bobot": 0.8,
+        "asal": "inject1"
+      },
+      {
+        "kata": "tidak nafsu makan",
+        "bobot": 0.9,
+        "asal": "inject1"
+      }
+    ],
+    "G09": [
+      {
+        "kata": "kepala",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "kepala berat",
+        "bobot": 0.8,
+        "asal": "inject1"
+      },
+      {
+        "kata": "kepala mau pecah",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "kepala mumet",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "kepala nyut-nyutan",
+        "bobot": 0.8,
+        "asal": "inject1"
+      },
+      {
+        "kata": "kliyengan",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "migrain",
+        "bobot": 0.75,
+        "asal": "inject1"
+      },
+      {
+        "kata": "mumet",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "nyut-nyutan",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "pala berat",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "pening",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "pusing",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "pusing tujuh keliling",
+        "bobot": 0.8,
+        "asal": "slang"
+      },
+      {
+        "kata": "sakit",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "sakit kepala",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "ulang",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      }
+    ],
+    "G10": [
+      {
+        "kata": "begadang",
+        "bobot": 0.8,
+        "asal": "inject1"
+      },
+      {
+        "kata": "gak ngantuk-ngantuk",
+        "bobot": 0.8,
+        "asal": "slang"
+      },
+      {
+        "kata": "insomnia",
+        "bobot": 0.8,
+        "asal": "inject1"
+      },
+      {
+        "kata": "kejar tidur gak ketemu",
+        "bobot": 0.8,
+        "asal": "slang"
+      },
+      {
+        "kata": "mata melek mulu",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "mata melek terus",
+        "bobot": 0.75,
+        "asal": "inject1"
+      },
+      {
+        "kata": "melek",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "rebahan gak bisa bobo",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "sulit",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "susah pejam mata",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "susah tidur",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "tidak bisa tidur",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "tidur",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "tidur gak nyenyak",
+        "bobot": 0.8,
+        "asal": "inject1"
+      }
+    ],
+    "G11": [
+      {
+        "kata": "awet basah",
+        "bobot": 0.75,
+        "asal": "slang"
+      },
+      {
+        "kata": "banyak keringat",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "basah kuyup",
+        "bobot": 0.7,
+        "asal": "inject1"
+      },
+      {
+        "kata": "basah kuyup padahal ac",
+        "bobot": 0.8,
+        "asal": "slang"
+      },
+      {
+        "kata": "gampang keringetan",
+        "bobot": 0.8,
+        "asal": "inject1"
+      },
+      {
+        "kata": "kemringet",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "keringat",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "keringat berlebih",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "keringat dingin",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "keringetan",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "keringetan gak kira-kira",
+        "bobot": 0.8,
+        "asal": "slang"
+      },
+      {
+        "kata": "lebih",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "lepek",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "peluh terus",
+        "bobot": 0.8,
+        "asal": "slang"
+      },
+      {
+        "kata": "schwetty banget",
+        "bobot": 0.75,
+        "asal": "slang"
+      }
+    ]
+  }
+}

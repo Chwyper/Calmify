@@ -1,0 +1,71 @@
+{
+  "kode": "P08",
+  "nama": "PERILAKU KEKERASAN",
+  "kategori": "perilaku",
+  "kerangka_acuan": "SDKI",
+  "deskripsi": "Perilaku kekerasan dalam konteks psikiatri merujuk pada tindakan agresif verbal maupun fisik yang ditujukan kepada diri sendiri, orang lain, atau benda di sekitar. Kondisi ini dapat menjadi gejala dari berbagai gangguan jiwa seperti psikosis, gangguan bipolar fase manik, atau gangguan kepribadian. Bila tidak ditangani, perilaku ini dapat membahayakan keselamatan penderita dan orang lain.",
+  "urgensi": "high",
+  "kritis": false,
+  "min_mayor": null,
+  "durasi_min": null,
+  "rekomendasi": {
+    "ringkas": "Latihan manajemen marah, de-eskalasi, dan patuh obat",
+    "detail": [
+      "Teknik de-eskalasi: beri ruang fisik, bicara pelan dan tenang, hindari kontak mata langsung yang intens.",
+      "Latihan manajemen marah: identifikasi pemicu, gunakan teknik time-out sebelum bereaksi.",
+      "Olahraga fisik sebagai saluran energi agresi: lari, boxing dengan sansak.",
+      "Teknik relaksasi progresif untuk mengurangi ketegangan otot saat marah.",
+      "Kepatuhan minum obat penstabil mood atau antipsikotik sangat penting."
+    ],
+    "hubungi": [
+      {
+        "siapa": "Psikiater (SEGERA)",
+        "alasan": "Evaluasi medis segera diperlukan untuk menentukan penyebab dan terapi yang tepat."
+      },
+      {
+        "siapa": "IGD RS atau Polisi",
+        "alasan": "Jika ada ancaman kekerasan fisik yang nyata — hubungi 110 atau bawa ke IGD terdekat."
+      },
+      {
+        "siapa": "RSJ Provinsi Jawa Barat",
+        "alasan": "Telp: (022) 6650871 — tersedia layanan gawat darurat psikiatri."
+      }
+    ]
+  },
+  "gejala": [
+    {
+      "kode": "G53",
+      "nama": "Mengancam atau mengumpat dengan kata-kata kasar",
+      "cf_pakar": 0.96,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G54",
+      "nama": "Menyerang orang lain atau merusak barang",
+      "cf_pakar": 0.99,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G55",
+      "nama": "Mata melotot, tangan mengepal, wajah memerah",
+      "cf_pakar": 0.95,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G56",
+      "nama": "Postur tubuh kaku dan sangat tegang",
+      "cf_pakar": 0.9,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    }
+  ],
+  "sumber": "legacy:seed_data.py",
+  "status_verifikasi": "belum_tervalidasi"
+}

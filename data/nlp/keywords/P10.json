@@ -1,0 +1,218 @@
+{
+  "diagnosa": "P10",
+  "gejala": {
+    "G62": [
+      {
+        "kata": "butuh waktu",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "gak mau bergaul",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "gaul",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "introvert ekstrem",
+        "bobot": 0.7,
+        "asal": "inject1"
+      },
+      {
+        "kata": "jauh-jauh",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "mau sendiri",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "me time",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "ogah sosialisasi",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "pengen sendiri",
+        "bobot": 0.85,
+        "asal": "inject2"
+      }
+    ],
+    "G63": [
+      {
+        "kata": "cancel",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "gak mau ketemu",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "interaks",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "kabur dari sosial",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "males nongkrong",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "menghindari orang",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "nolak ajakan",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "nolak temu orang",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "orang",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "skip",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "tolak",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      }
+    ],
+    "G64": [
+      {
+        "kata": "buang muka",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "cuek",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "dingin",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "gak mau lihat mata",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "gak peduli",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "interaks",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "kontak",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "mata",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "nunduk waktu bicara",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "tatapan kosong saat ngobrol",
+        "bobot": 0.8,
+        "asal": "inject1"
+      }
+    ],
+    "G65": [
+      {
+        "kata": "aktivitas",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "alergi orang",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "benci keramaian",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "gak mau ikut kegiatan",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "malas",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "males bareng",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "males bareng orang",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "males keluar",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "orang",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "phobia sosial",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "rebahan terus",
+        "bobot": 0.85,
+        "asal": "inject1"
+      }
+    ]
+  }
+}

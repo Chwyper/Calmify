@@ -1,0 +1,71 @@
+{
+  "kode": "P07",
+  "nama": "WAHAM",
+  "kategori": "psikosis",
+  "kerangka_acuan": "SDKI",
+  "deskripsi": "Waham adalah keyakinan yang kuat, salah, dan tidak dapat diubah meskipun sudah diberikan bukti yang bertentangan. Contohnya: waham kebesaran (merasa sebagai tokoh penting/penyelamat dunia), waham curiga (merasa selalu diawasi atau dianiaya), atau waham referensi (merasa pesan di TV/radio ditujukan khusus untuknya). Waham adalah gejala utama psikosis dan memerlukan penanganan medis segera.",
+  "urgensi": "high",
+  "kritis": false,
+  "min_mayor": null,
+  "durasi_min": null,
+  "rekomendasi": {
+    "ringkas": "Orientasi realita, latihan kemampuan positif, patuh obat",
+    "detail": [
+      "Jangan memperdebatkan atau memvalidasi keyakinan waham — fokus pada realita secara halus.",
+      "Latihan orientasi realita: bantu penderita mengenali tempat, waktu, dan identitas secara rutin.",
+      "Ciptakan lingkungan yang aman dan dapat diprediksi untuk mengurangi kecurigaan.",
+      "Dukung kepatuhan minum obat antipsikotik — ini adalah intervensi utama.",
+      "Keluarga perlu mendapatkan edukasi tentang cara berkomunikasi dengan penderita waham."
+    ],
+    "hubungi": [
+      {
+        "siapa": "Psikiater (SEGERA)",
+        "alasan": "Waham adalah gejala psikotik akut yang memerlukan evaluasi dan penanganan obat segera."
+      },
+      {
+        "siapa": "Tim Kesehatan Jiwa Puskesmas",
+        "alasan": "Program ODGJ di Puskesmas dapat membantu rujukan dan monitoring rutin."
+      },
+      {
+        "siapa": "RSJ Provinsi Jawa Barat",
+        "alasan": "Telp: (022) 6650871 — tersedia layanan rawat jalan dan rawat inap psikiatri."
+      }
+    ]
+  },
+  "gejala": [
+    {
+      "kode": "G49",
+      "nama": "Keyakinan tidak sesuai realita (kebesaran/curiga)",
+      "cf_pakar": 0.97,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G50",
+      "nama": "Curiga berlebihan terhadap orang di sekitar",
+      "cf_pakar": 0.94,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G51",
+      "nama": "Bicara berlebihan atau melompat-lompat topik",
+      "cf_pakar": 0.88,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G52",
+      "nama": "Wajah tegang, ekspresi tidak sesuai konteks",
+      "cf_pakar": 0.86,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    }
+  ],
+  "sumber": "legacy:seed_data.py",
+  "status_verifikasi": "belum_tervalidasi"
+}

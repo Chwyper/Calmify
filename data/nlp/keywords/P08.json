@@ -1,0 +1,233 @@
+{
+  "diagnosa": "P08",
+  "gejala": {
+    "G53": [
+      {
+        "kata": "ancam",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "kasar",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "kata kasar",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "marah-marah",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "mengancam",
+        "bobot": 0.95,
+        "asal": "inject1"
+      },
+      {
+        "kata": "misuh",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "ngancam",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "ngegas",
+        "bobot": 0.8,
+        "asal": "inject1"
+      },
+      {
+        "kata": "toxic",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "umpat",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "verbal abuse",
+        "bobot": 0.85,
+        "asal": "inject1"
+      }
+    ],
+    "G54": [
+      {
+        "kata": "anarkis",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "banting barang",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "barang",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "kekerasan fisik",
+        "bobot": 0.95,
+        "asal": "inject1"
+      },
+      {
+        "kata": "menyerang",
+        "bobot": 0.95,
+        "asal": "inject1"
+      },
+      {
+        "kata": "mukul",
+        "bobot": 0.95,
+        "asal": "inject1"
+      },
+      {
+        "kata": "ngamuk",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "ngerusak barang",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "orang",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "rusak",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "serang",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "smash barang",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "tantrum",
+        "bobot": 0.85,
+        "asal": "inject2"
+      }
+    ],
+    "G55": [
+      {
+        "kata": "emosi",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "kepal",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "lotot",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "mata",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "mata melotot",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "muka merah",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "perah",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "tampang marah",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "tangan",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "tangan mengepal",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "tangan ngepal",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "wajah",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      }
+    ],
+    "G56": [
+      {
+        "kata": "badan kaku",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "kaku",
+        "bobot": 0.8,
+        "asal": "inject2"
+      },
+      {
+        "kata": "otot kencang",
+        "bobot": 0.8,
+        "asal": "inject1"
+      },
+      {
+        "kata": "postur",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "siap berantem",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "tegang",
+        "bobot": 0.8,
+        "asal": "inject2"
+      },
+      {
+        "kata": "tegang banget",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "tubuh",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      }
+    ]
+  }
+}

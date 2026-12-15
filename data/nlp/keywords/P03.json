@@ -1,0 +1,608 @@
+{
+  "diagnosa": "P03",
+  "gejala": {
+    "G22": [
+      {
+        "kata": "akibat",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "amputas",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "amputasi",
+        "bobot": 0.95,
+        "asal": "inject1"
+      },
+      {
+        "kata": "buntung",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "cacat",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "gak utuh",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "hilang",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "kehilangan anggota tubuh",
+        "bobot": 0.95,
+        "asal": "inject1"
+      },
+      {
+        "kata": "operasi",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "tubuh",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "tubuh tidak utuh",
+        "bobot": 0.85,
+        "asal": "inject1"
+      }
+    ],
+    "G23": [
+      {
+        "kata": "anggota",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "bekas operasi",
+        "bobot": 0.8,
+        "asal": "inject1"
+      },
+      {
+        "kata": "bentuk",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "bentuk tubuh berubah",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "berubah bentuk",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "cacat fisik",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "fisik berubah",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "fungs",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "kendor",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "kurus kering",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "melar",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "tubuh",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "ubah",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      }
+    ],
+    "G24": [
+      {
+        "kata": "amer",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "insecure fisik",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "malu",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "malu sama tubuh",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "masa",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "minder",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "nutupin tubuh",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "sembunyi",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "sembunyi bagian tubuh",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "sengaja ditutupin",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "sengaja pamer luka",
+        "bobot": 0.7,
+        "asal": "inject1"
+      },
+      {
+        "kata": "tubuh",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      }
+    ],
+    "G25": [
+      {
+        "kata": "benci kaca",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "buang muka",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "gak mau lihat cermin",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "gak mau ngaca",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "hindari cermin",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "jijik",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "ogah liat tubuh sendiri",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "tolak",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "tubuh",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      }
+    ],
+    "G26": [
+      {
+        "kata": "gak mau sentuh tubuh",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "geli",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "jijik sama tubuh",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "ogah pegang luka",
+        "bobot": 0.8,
+        "asal": "inject1"
+      },
+      {
+        "kata": "ogah sentuh",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "risih",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "sentuh",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "tolak",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "trauma",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "tubuh",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      }
+    ],
+    "G27": [
+      {
+        "kata": "aktivitas",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "ansos",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "anti sosial",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "cabut dari circle",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "drastis",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "gak mau sosialisasi",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "gak muncul-muncul",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "hilangin diri",
+        "bobot": 0.8,
+        "asal": "slang"
+      },
+      {
+        "kata": "jarang keluar",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "jarang nongkrong",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "kuper",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "males hangout",
+        "bobot": 0.75,
+        "asal": "inject1"
+      },
+      {
+        "kata": "menarik diri",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "mengurung diri",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "ngilang dari radar",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "ngurung diri",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "sosial",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "turun",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      }
+    ],
+    "G28": [
+      {
+        "kata": "body shame",
+        "bobot": 0.9,
+        "asal": "slang"
+      },
+      {
+        "kata": "gak pede",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "gak suka badan sendiri",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "hina",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "malu",
+        "bobot": 0.8,
+        "asal": "inject1"
+      },
+      {
+        "kata": "merasa bersalah",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "minder sama fisik",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "minder soal tubuh",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "ngehina fisik sendiri",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "ngerasa jelek",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "ngerasa jelek banget",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "nyesal",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "rsa",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "salah",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "tubuh",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      }
+    ],
+    "G30": [
+      {
+        "kata": "buluk",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "burik",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "gak pantes",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "gue emang payah",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "jelek",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "jelek-jelekin diri",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "jelek-jelekin diri sendiri",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "negatif",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "ngehina diri terus",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "ngomong negatif tentang diri",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "nyalahin diri sendiri mulu",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "nyalahin diri terus",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "self roasting terus",
+        "bobot": 0.8,
+        "asal": "slang"
+      },
+      {
+        "kata": "self-hate",
+        "bobot": 0.85,
+        "asal": "inject1"
+      }
+    ],
+    "G31": [
+      {
+        "kata": "beli mie aja dipikir seharian",
+        "bobot": 0.8,
+        "asal": "slang"
+      },
+      {
+        "kata": "bingung pilih",
+        "bobot": 0.8,
+        "asal": "inject1"
+      },
+      {
+        "kata": "gak bisa milih",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "gak bisa mutusin",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "galau",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "galau mulu",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "har",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "labil",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "otaknya ngehang",
+        "bobot": 0.8,
+        "asal": "slang"
+      },
+      {
+        "kata": "overthinking",
+        "bobot": 0.8,
+        "asal": "inject1"
+      },
+      {
+        "kata": "putus",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "ragu",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "sulit",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "susah ambil keputusan",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "takut salah terus",
+        "bobot": 0.85,
+        "asal": "slang"
+      }
+    ]
+  }
+}

@@ -1,0 +1,370 @@
+{
+  "diagnosa": "P12",
+  "gejala": {
+    "G71": [
+      {
+        "kata": "akhiri hidup",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "bunuh diri",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "capek hidup",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "gak mau hidup lagi",
+        "bobot": 1.0,
+        "asal": "inject1"
+      },
+      {
+        "kata": "gak pengen bangun lagi",
+        "bobot": 0.95,
+        "asal": "slang"
+      },
+      {
+        "kata": "hidup",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "ingin mengakhiri hidup",
+        "bobot": 1.0,
+        "asal": "inject1"
+      },
+      {
+        "kata": "mati aja",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "mati aja deh",
+        "bobot": 0.95,
+        "asal": "slang"
+      },
+      {
+        "kata": "mau mati",
+        "bobot": 1.0,
+        "asal": "inject1"
+      },
+      {
+        "kata": "pengen bunuh diri",
+        "bobot": 1.0,
+        "asal": "inject1"
+      },
+      {
+        "kata": "pengen gak ada",
+        "bobot": 0.95,
+        "asal": "slang"
+      },
+      {
+        "kata": "pengen pergi selamanya",
+        "bobot": 0.95,
+        "asal": "slang"
+      },
+      {
+        "kata": "suicide",
+        "bobot": 0.85,
+        "asal": "inject2"
+      }
+    ],
+    "G72": [
+      {
+        "kata": "bahaya",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "benda",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "car",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "kumpul",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "kumpulin obat-obatan",
+        "bobot": 0.95,
+        "asal": "inject1"
+      },
+      {
+        "kata": "nyari benda tajam",
+        "bobot": 0.95,
+        "asal": "inject1"
+      },
+      {
+        "kata": "nyiapin alat berbahaya",
+        "bobot": 0.95,
+        "asal": "inject1"
+      },
+      {
+        "kata": "obat tidur",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "pisau",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "racun",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "silet",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "tali",
+        "bobot": 0.85,
+        "asal": "inject2"
+      }
+    ],
+    "G73": [
+      {
+        "kata": "bagi-bagi barang",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "bikin surat wasiat",
+        "bobot": 0.95,
+        "asal": "inject1"
+      },
+      {
+        "kata": "bilang selamat tinggal",
+        "bobot": 0.95,
+        "asal": "inject1"
+      },
+      {
+        "kata": "maafin aku",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "orang",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "pamit",
+        "bobot": 0.8,
+        "asal": "inject2"
+      },
+      {
+        "kata": "pamit ke semua orang",
+        "bobot": 0.95,
+        "asal": "inject1"
+      },
+      {
+        "kata": "selamat tinggal",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "surat",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "titip pesan",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "wasiat",
+        "bobot": 0.8,
+        "asal": "inject2"
+      }
+    ],
+    "G74": [
+      {
+        "kata": "aneh",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "bahagia gak wajar",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "bahagia tiba-tiba setelah sedih",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "berat",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "dadak",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "depres",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "energi meledak tiba-tiba",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "euforia",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "gak normal senengnya",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "heboh sendiri",
+        "bobot": 0.8,
+        "asal": "slang"
+      },
+      {
+        "kata": "iod",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "mood swing",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "mood swing ekstrem",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "senang mendadak",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "terlalu senang",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "tiba-tiba ceria",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "tiba-tiba happy",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "tiba-tiba happy banget",
+        "bobot": 0.9,
+        "asal": "slang"
+      }
+    ],
+    "G75": [
+      {
+        "kata": "beban",
+        "bobot": 0.8,
+        "asal": "inject2"
+      },
+      {
+        "kata": "dunia lebih baik tanpaku",
+        "bobot": 1.0,
+        "asal": "inject1"
+      },
+      {
+        "kata": "gak ada yang peduli",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "gak diperlukan",
+        "bobot": 0.9,
+        "asal": "slang"
+      },
+      {
+        "kata": "ganggu hidup orang",
+        "bobot": 0.9,
+        "asal": "slang"
+      },
+      {
+        "kata": "harga",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "mati lebih baik",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "mending aku gak ada",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "mending aku ilang",
+        "bobot": 0.95,
+        "asal": "slang"
+      },
+      {
+        "kata": "menyusahkan orang",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "merasa tidak berharga",
+        "bobot": 0.95,
+        "asal": "inject1"
+      },
+      {
+        "kata": "ngerasa jadi beban",
+        "bobot": 0.95,
+        "asal": "inject1"
+      },
+      {
+        "kata": "ngerasa nyusahin orang",
+        "bobot": 0.9,
+        "asal": "slang"
+      },
+      {
+        "kata": "nyusahin",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "orang",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "semua lebih baik tanpa aku",
+        "bobot": 0.95,
+        "asal": "slang"
+      }
+    ]
+  }
+}

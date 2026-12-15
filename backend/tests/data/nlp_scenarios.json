@@ -1,0 +1,426 @@
+[
+  {
+    "id": 1,
+    "nama": "Kasus Ideal (Kalimat Jelas)",
+    "input": "aku sering sakit kepala banget dan akhir-akhir ini sulit tidur",
+    "harus_ada": [
+      "G09",
+      "G10"
+    ],
+    "tidak_boleh_ada": [],
+    "legacy": {
+      "repo": "lulus",
+      "ulang": "lulus"
+    }
+  },
+  {
+    "id": 2,
+    "nama": "Logika Negasi (Tidak / Bukan)",
+    "input": "saya tidak pusing dan gak susah tidur, tapi nafas agak sesak",
+    "harus_ada": [
+      "G01"
+    ],
+    "tidak_boleh_ada": [
+      "G09",
+      "G10"
+    ],
+    "legacy": {
+      "repo": "lulus",
+      "ulang": "lulus"
+    }
+  },
+  {
+    "id": 3,
+    "nama": "Bahasa Gaul, Angka, & Kapitalisasi Acak",
+    "input": "aku tu akhir2 ini sering banget SUSAH tidur... trus dada suka berdebar gajelas gitu.",
+    "harus_ada": [
+      "G10",
+      "G02"
+    ],
+    "tidak_boleh_ada": [],
+    "legacy": {
+      "repo": "lulus",
+      "ulang": "lulus"
+    }
+  },
+  {
+    "id": 4,
+    "nama": "Paragraf Panjang Curhatan",
+    "input": "Halo dok, perkenalkan saya Budi. Saya akhir-akhir ini tuh merasa gampang capek setiap habis kerja. Terus yang paling mengganggu itu SAKIT KEPALA banget gatau kenapa padahal udah istirahat cukup. Trus ya gitu dehhh... nafasku kadang suka sesak padahal nggak ada riwayat asma atau alergi debu. Terus malamnya itu sumpah SUSAH banget buat tidur nyenyak. Kira-kira saya sakit apa ya dok?",
+    "harus_ada": [
+      "G09",
+      "G10",
+      "G01"
+    ],
+    "tidak_boleh_ada": [],
+    "legacy": {
+      "repo": "lulus",
+      "ulang": "gagal"
+    }
+  },
+  {
+    "id": 5,
+    "nama": "Tanda Baca Berantakan dan Campur Kapitalisasi",
+    "input": "dok...tolong,,,dada,,suka,,BERDEBAR-DEBAR gajelas?!, pdhl tdk pusing...tp sulit...tidur. knp ya dok???!!",
+    "harus_ada": [
+      "G02",
+      "G10"
+    ],
+    "tidak_boleh_ada": [
+      "G09"
+    ],
+    "legacy": {
+      "repo": "lulus",
+      "ulang": "lulus"
+    }
+  },
+  {
+    "id": 6,
+    "nama": "Multi-Negasi di Kalimat Kompleks",
+    "input": "hari ini saya tidak sesak nafas dan bukan pusing, cuma agak susah tidur aja",
+    "harus_ada": [
+      "G10"
+    ],
+    "tidak_boleh_ada": [
+      "G01",
+      "G09"
+    ],
+    "legacy": {
+      "repo": "lulus",
+      "ulang": "gagal"
+    }
+  },
+  {
+    "id": 7,
+    "nama": "Typo Parah (Salah Ketik)",
+    "input": "dok kpla sya pusiiing bnget trs mual2 gtu, nafas jg sesek.",
+    "harus_ada": [
+      "G09",
+      "G01"
+    ],
+    "tidak_boleh_ada": [],
+    "legacy": {
+      "repo": "lulus",
+      "ulang": "lulus"
+    }
+  },
+  {
+    "id": 8,
+    "nama": "Kata Kiasan / Bahasa Gaul / Sinonim",
+    "input": "perut saya rasanya eneg, kepala mumet banget muter-muter, terus dada deg-degan.",
+    "harus_ada": [
+      "G09",
+      "G02"
+    ],
+    "tidak_boleh_ada": [],
+    "legacy": {
+      "repo": "gagal",
+      "ulang": "lulus"
+    }
+  },
+  {
+    "id": 9,
+    "nama": "Negasi Jarak Jauh (Long-Distance Negation)",
+    "input": "saya tidak pernah merasa dada saya itu berdebar dok.",
+    "harus_ada": [],
+    "tidak_boleh_ada": [
+      "G02"
+    ],
+    "legacy": {
+      "repo": "lulus",
+      "ulang": "lulus"
+    }
+  },
+  {
+    "id": 10,
+    "nama": "Kontradiksi Waktu (Dulu vs Sekarang)",
+    "input": "seminggu lalu emang pusing, tapi sekarang udah nggak pusing lagi, cuma tinggal susah tidur aja.",
+    "harus_ada": [
+      "G10"
+    ],
+    "tidak_boleh_ada": [
+      "G09"
+    ],
+    "legacy": {
+      "repo": "gagal",
+      "ulang": "gagal"
+    }
+  },
+  {
+    "id": 11,
+    "nama": "Pemisahan Gejala Bertumpuk Tanpa Spasi",
+    "input": "sakitkepala banget dok, trus dada.berdebar.",
+    "harus_ada": [
+      "G09",
+      "G02"
+    ],
+    "tidak_boleh_ada": [],
+    "legacy": {
+      "repo": "gagal",
+      "ulang": "gagal"
+    }
+  },
+  {
+    "id": 12,
+    "nama": "Pengulangan Kata Gejala Berlebihan",
+    "input": "pusing pusing pusing banget nih dok, kepala rasanya pusing.",
+    "harus_ada": [
+      "G09"
+    ],
+    "tidak_boleh_ada": [],
+    "legacy": {
+      "repo": "lulus",
+      "ulang": "lulus"
+    }
+  },
+  {
+    "id": 13,
+    "nama": "Fuzzy Typo + Negasi",
+    "input": "saya sebenernya nggk puuusiing kok, cuma agak seseeek nafas aja.",
+    "harus_ada": [
+      "G01"
+    ],
+    "tidak_boleh_ada": [
+      "G09"
+    ],
+    "legacy": {
+      "repo": "lulus",
+      "ulang": "gagal"
+    }
+  },
+  {
+    "id": 14,
+    "nama": "Kalimat Pertanyaan",
+    "input": "halo dok, apakah normal kalau akhir-akhir ini saya selalu merasa susah tidur ya?",
+    "harus_ada": [
+      "G10"
+    ],
+    "tidak_boleh_ada": [],
+    "legacy": {
+      "repo": "lulus",
+      "ulang": "lulus"
+    }
+  },
+  {
+    "id": 15,
+    "nama": "Tanda Baca / Simbol Ekstrem",
+    "input": "aduhhh @#$sakit*&kepala!! banget dan sEsAK%^&* nafas",
+    "harus_ada": [
+      "G09",
+      "G01"
+    ],
+    "tidak_boleh_ada": [],
+    "legacy": {
+      "repo": "lulus",
+      "ulang": "lulus"
+    }
+  },
+  {
+    "id": 16,
+    "nama": "Kelebihan Spasi",
+    "input": "saya      merasa        pusing      dan   dada     berdebar",
+    "harus_ada": [
+      "G09",
+      "G02"
+    ],
+    "tidak_boleh_ada": [],
+    "legacy": {
+      "repo": "lulus",
+      "ulang": "lulus"
+    }
+  },
+  {
+    "id": 17,
+    "nama": "Typo Alay (Karakter + Angka)",
+    "input": "s4kit k3pala b4nget dok, susah tidurr",
+    "harus_ada": [
+      "G10"
+    ],
+    "tidak_boleh_ada": [],
+    "legacy": {
+      "repo": "lulus",
+      "ulang": "lulus"
+    }
+  },
+  {
+    "id": 18,
+    "nama": "Negasi Super Jauh (10+ Kata)",
+    "input": "saya sama sekali tidak pernah memiliki riwayat penyakit sesak nafas dok.",
+    "harus_ada": [],
+    "tidak_boleh_ada": [
+      "G01"
+    ],
+    "legacy": {
+      "repo": "lulus",
+      "ulang": "lulus"
+    }
+  },
+  {
+    "id": 19,
+    "nama": "Kata Mirip tapi Beda Makna",
+    "input": "cuaca hari ini sangat panas ya dok.",
+    "harus_ada": [],
+    "tidak_boleh_ada": [
+      "G01"
+    ],
+    "legacy": {
+      "repo": "lulus",
+      "ulang": "lulus"
+    }
+  },
+  {
+    "id": 20,
+    "nama": "Deskripsi Singkat Padat",
+    "input": "pusing, mual, susah tidur",
+    "harus_ada": [
+      "G09",
+      "G04",
+      "G10"
+    ],
+    "tidak_boleh_ada": [],
+    "legacy": {
+      "repo": "lulus",
+      "ulang": "lulus"
+    }
+  },
+  {
+    "id": 21,
+    "nama": "Emoji dan Emotikon",
+    "input": "aduh kepalaku pusing banget T_T, rasanya mual x_x",
+    "harus_ada": [
+      "G09",
+      "G04"
+    ],
+    "tidak_boleh_ada": [],
+    "legacy": {
+      "repo": "lulus",
+      "ulang": "lulus"
+    }
+  },
+  {
+    "id": 22,
+    "nama": "Bahasa Campur / Slang Inggris",
+    "input": "literally pusing banget today dok, totally gak bisa tidur",
+    "harus_ada": [
+      "G09"
+    ],
+    "tidak_boleh_ada": [
+      "G10"
+    ],
+    "legacy": {
+      "repo": "lulus",
+      "ulang": "lulus"
+    }
+  },
+  {
+    "id": 23,
+    "nama": "Input Satu Kata Saja",
+    "input": "mual",
+    "harus_ada": [
+      "G04"
+    ],
+    "tidak_boleh_ada": [],
+    "legacy": {
+      "repo": "lulus",
+      "ulang": "lulus"
+    }
+  },
+  {
+    "id": 24,
+    "nama": "Huruf Kapital (All Caps)",
+    "input": "SUSAH TIDUR DARI KEMARIN DOK TOLONG SAYA SESAK",
+    "harus_ada": [
+      "G10",
+      "G01"
+    ],
+    "tidak_boleh_ada": [],
+    "legacy": {
+      "repo": "lulus",
+      "ulang": "lulus"
+    }
+  },
+  {
+    "id": 25,
+    "nama": "Konteks Medis Ekstra (Noise)",
+    "input": "saya habis operasi usus buntu bulan lalu, tapi sekarang keluhannya cuma mual aja.",
+    "harus_ada": [
+      "G04"
+    ],
+    "tidak_boleh_ada": [],
+    "legacy": {
+      "repo": "lulus",
+      "ulang": "lulus"
+    }
+  },
+  {
+    "id": 26,
+    "nama": "Typo Ekstrem di Kata Negasi",
+    "input": "saya sebenernya nggakkk pusing dok.",
+    "harus_ada": [],
+    "tidak_boleh_ada": [
+      "G09"
+    ],
+    "legacy": {
+      "repo": "lulus",
+      "ulang": "lulus"
+    }
+  },
+  {
+    "id": 27,
+    "nama": "Spam Huruf / Tarikan Kata",
+    "input": "pusinggggggg bangettttttttt dokkkk",
+    "harus_ada": [
+      "G09"
+    ],
+    "tidak_boleh_ada": [],
+    "legacy": {
+      "repo": "gagal",
+      "ulang": "gagal"
+    }
+  },
+  {
+    "id": 28,
+    "nama": "Kalimat Kontradiktif Lintas Kalimat",
+    "input": "kemarin sih dada berdebar. tapi hari ini udah sembuh dan gak berdebar lagi.",
+    "harus_ada": [
+      "G02"
+    ],
+    "tidak_boleh_ada": [],
+    "legacy": {
+      "repo": "lulus",
+      "ulang": "lulus"
+    }
+  },
+  {
+    "id": 29,
+    "nama": "Rentetan Gejala Beruntun",
+    "input": "pusing dan mual terus sesak nafas",
+    "harus_ada": [
+      "G09",
+      "G04",
+      "G01"
+    ],
+    "tidak_boleh_ada": [],
+    "legacy": {
+      "repo": "lulus",
+      "ulang": "lulus"
+    }
+  },
+  {
+    "id": 30,
+    "nama": "Input Tanpa Makna Tersembunyi (Angka/Simbol Semata)",
+    "input": "12345 !@#$% ^&*()",
+    "harus_ada": [],
+    "tidak_boleh_ada": [
+      "G01",
+      "G02",
+      "G04",
+      "G09",
+      "G10"
+    ],
+    "legacy": {
+      "repo": "lulus",
+      "ulang": "lulus"
+    }
+  }
+]

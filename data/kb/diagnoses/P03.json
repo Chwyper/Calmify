@@ -1,0 +1,111 @@
+{
+  "kode": "P03",
+  "nama": "GANGGUAN CITRA TUBUH",
+  "kategori": "persepsi_diri",
+  "kerangka_acuan": "SDKI",
+  "deskripsi": "Gangguan citra tubuh terjadi ketika seseorang memiliki persepsi yang sangat negatif, terdistorsi, atau tidak akurat tentang tubuhnya sendiri. Kondisi ini dapat dipicu oleh perubahan fisik akibat penyakit, kecelakaan, operasi, atau tekanan sosial-budaya tentang standar kecantikan. Penderita seringkali merasa malu, menghindari cermin atau situasi sosial, dan menghabiskan banyak waktu memikirkan kekurangan fisiknya.",
+  "urgensi": "medium",
+  "kritis": false,
+  "min_mayor": null,
+  "durasi_min": null,
+  "rekomendasi": {
+    "ringkas": "Dukungan psikososial dan komunikasi terapeutik",
+    "detail": [
+      "Latihan 'body scan meditation' untuk mengenal tubuh tanpa penilaian.",
+      "Catat pikiran negatif tentang tubuh lalu tantang kebenarannya secara logis.",
+      "Fokus pada fungsi tubuh (apa yang bisa dilakukan) bukan penampilan.",
+      "Kurangi paparan media sosial yang memicu perbandingan fisik.",
+      "Bergabung dengan komunitas positif yang merayakan keberagaman fisik."
+    ],
+    "hubungi": [
+      {
+        "siapa": "Psikolog Klinis",
+        "alasan": "Terapi CBT atau ACT (Acceptance and Commitment Therapy) sangat efektif untuk gangguan citra tubuh."
+      },
+      {
+        "siapa": "Dokter Spesialis Jiwa (Psikiater)",
+        "alasan": "Evaluasi apakah ada kondisi komorbid seperti BDD (Body Dysmorphic Disorder) yang memerlukan penanganan khusus."
+      },
+      {
+        "siapa": "Support Group Into The Light",
+        "alasan": "Komunitas dukungan mental — intothelightid.org"
+      }
+    ]
+  },
+  "gejala": [
+    {
+      "kode": "G22",
+      "nama": "Hilangnya bagian tubuh (akibat amputasi/operasi)",
+      "cf_pakar": 1.0,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G23",
+      "nama": "Perubahan bentuk atau fungsi anggota tubuh",
+      "cf_pakar": 1.0,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G24",
+      "nama": "Menyembunyikan atau memamerkan bagian tubuh bermasalah",
+      "cf_pakar": 0.96,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G25",
+      "nama": "Menolak melihat bagian tubuh tertentu",
+      "cf_pakar": 0.99,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G26",
+      "nama": "Menolak menyentuh bagian tubuh tertentu",
+      "cf_pakar": 0.98,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G27",
+      "nama": "Aktivitas sosial menurun drastis",
+      "cf_pakar": 0.95,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G28",
+      "nama": "Mengungkapkan rasa malu atau bersalah tentang tubuh",
+      "cf_pakar": 0.98,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G30",
+      "nama": "Sering mengucapkan hal negatif tentang diri sendiri",
+      "cf_pakar": 1.0,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G31",
+      "nama": "Kesulitan membuat keputusan sehari-hari",
+      "cf_pakar": 0.98,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    }
+  ],
+  "sumber": "legacy:seed_data.py",
+  "status_verifikasi": "belum_tervalidasi"
+}

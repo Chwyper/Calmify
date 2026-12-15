@@ -1,0 +1,71 @@
+{
+  "kode": "P10",
+  "nama": "ISOLASI SOSIAL",
+  "kategori": "sosial",
+  "kerangka_acuan": "SDKI",
+  "deskripsi": "Isolasi sosial adalah kondisi di mana seseorang secara aktif menghindari interaksi sosial atau mengalami keterputusan yang tidak diinginkan dari jaringan sosialnya. Ini berbeda dari introversi (yang merupakan preferensi normal). Isolasi sosial dapat memperburuk hampir semua gangguan kesehatan mental dan dikaitkan dengan peningkatan risiko depresi, kecemasan, bahkan masalah fisik seperti penyakit jantung dan penurunan fungsi imun.",
+  "urgensi": "medium",
+  "kritis": false,
+  "min_mayor": null,
+  "durasi_min": null,
+  "rekomendasi": {
+    "ringkas": "Latihan berkenalan bertahap dari 1 orang lalu kelompok",
+    "detail": [
+      "Mulai dari interaksi kecil dan aman: sapa tetangga, bicara dengan kasir.",
+      "Bergabung dengan komunitas berbasis minat (klub buku, olahraga, seni) untuk mengurangi tekanan sosial.",
+      "Buat 'jadwal sosial': rencanakan satu interaksi sosial per minggu, tingkatkan perlahan.",
+      "Latihan keterampilan sosial (social skills training) bersama terapis.",
+      "Manfaatkan teknologi secara sehat: video call dengan teman/keluarga."
+    ],
+    "hubungi": [
+      {
+        "siapa": "Psikolog Klinis",
+        "alasan": "Social Skills Training (SST) dan terapi kelompok sangat efektif untuk isolasi sosial."
+      },
+      {
+        "siapa": "Konselor atau Terapis",
+        "alasan": "Pendampingan dalam mengidentifikasi penyebab dan membangun kepercayaan dalam berinteraksi."
+      },
+      {
+        "siapa": "Komunitas Kesehatan Mental Indonesia (KPSI)",
+        "alasan": "Grup dukungan sebaya yang aman — kpsi.or.id"
+      }
+    ]
+  },
+  "gejala": [
+    {
+      "kode": "G62",
+      "nama": "Menyatakan ingin sendirian, tidak mau bergaul",
+      "cf_pakar": 0.93,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G63",
+      "nama": "Menolak berinteraksi dengan orang lain",
+      "cf_pakar": 0.95,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G64",
+      "nama": "Tidak ada kontak mata saat berinteraksi",
+      "cf_pakar": 0.88,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G65",
+      "nama": "Malas atau tidak mau beraktivitas bersama orang lain",
+      "cf_pakar": 0.9,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    }
+  ],
+  "sumber": "legacy:seed_data.py",
+  "status_verifikasi": "belum_tervalidasi"
+}

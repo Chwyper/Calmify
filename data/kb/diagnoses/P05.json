@@ -1,0 +1,95 @@
+{
+  "kode": "P05",
+  "nama": "KEPUTUSASAAN",
+  "kategori": "mood",
+  "kerangka_acuan": "SDKI",
+  "deskripsi": "Keputusasaan adalah kondisi emosional di mana seseorang kehilangan harapan bahwa masa depan akan membaik atau usahanya akan membuahkan hasil. Kondisi ini seringkali mendahului atau menyertai depresi berat, dan merupakan faktor risiko penting untuk perilaku bunuh diri. Tanda utamanya adalah pandangan negatif yang menetap terhadap masa depan, diri sendiri, dan lingkungan (cognitive triad Beck).",
+  "urgensi": "high",
+  "kritis": false,
+  "min_mayor": null,
+  "durasi_min": null,
+  "rekomendasi": {
+    "ringkas": "Latihan berpikir positif dan penemuan makna hidup",
+    "detail": [
+      "Terapi hope-based: identifikasi satu hal kecil yang masih diinginkan di masa depan.",
+      "Latihan rasa syukur harian: tulis 3 hal positif yang terjadi hari ini.",
+      "Libatkan diri dalam kegiatan bermakna: voluntarisme, seni, olahraga.",
+      "Hindari konsumsi alkohol atau zat yang memperburuk mood.",
+      "Bangun rutinitas harian yang teratur — tidur, makan, aktivitas fisik."
+    ],
+    "hubungi": [
+      {
+        "siapa": "Psikiater",
+        "alasan": "Evaluasi apakah ada gangguan depresi mayor yang memerlukan medikasi antidepresan."
+      },
+      {
+        "siapa": "Psikolog Klinis",
+        "alasan": "Terapi berbasis makna (Logotherapy) atau CBT untuk merekonstruksi pola pikir hopeless."
+      },
+      {
+        "siapa": "Hotline Sejiwa",
+        "alasan": "Nomor: 119 ext 8 — gratis, 24 jam, seluruh Indonesia."
+      }
+    ]
+  },
+  "gejala": [
+    {
+      "kode": "G36",
+      "nama": "Mengungkapkan hidup terasa tanpa harapan atau hampa",
+      "cf_pakar": 0.95,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G37",
+      "nama": "Sering mengeluh dan tampak murung",
+      "cf_pakar": 0.88,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G38",
+      "nama": "Kurang atau tidak mau berbicara sama sekali",
+      "cf_pakar": 0.9,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G39",
+      "nama": "Ekspresi wajah datar atau tumpul (afek datar)",
+      "cf_pakar": 0.92,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G40",
+      "nama": "Menarik diri dari lingkungan sosial",
+      "cf_pakar": 0.89,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G41",
+      "nama": "Tidak ada selera makan atau makan berlebihan",
+      "cf_pakar": 0.87,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G42",
+      "nama": "Bersikap pasif, tidak bersemangat dalam aktivitas",
+      "cf_pakar": 0.86,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    }
+  ],
+  "sumber": "legacy:seed_data.py",
+  "status_verifikasi": "belum_tervalidasi"
+}

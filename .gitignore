@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Node
+node_modules/
+frontend/dist/
+
+# Rahasia dan lingkungan lokal
+.env
+.env.*
+!.env.example
+baca.md
+# Database lama (KB sekarang berupa JSON di data/)
+*.db
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Hasil generate untuk Claude Code (sumber: .agents/skills; lihat scripts/sync_agent_skills.py)
+.claude/skills/
+.claude/settings.local.json
+CLAUDE.local.md

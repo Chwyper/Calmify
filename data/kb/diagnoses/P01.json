@@ -1,0 +1,95 @@
+{
+  "kode": "P01",
+  "nama": "ANSIETAS",
+  "kategori": "mood",
+  "kerangka_acuan": "SDKI",
+  "deskripsi": "Ansietas (kecemasan) adalah kondisi di mana seseorang mengalami perasaan khawatir, takut, atau gelisah yang berlebihan terhadap situasi yang mungkin terjadi. Berbeda dengan rasa takut biasa, ansietas cenderung persisten dan dapat mengganggu aktivitas sehari-hari, pekerjaan, serta hubungan sosial. Gejalanya mencakup reaksi fisik seperti jantung berdebar, keringat berlebih, sesak napas, dan reaksi psikologis seperti pikiran yang terus berputar.",
+  "urgensi": "medium",
+  "kritis": false,
+  "min_mayor": null,
+  "durasi_min": null,
+  "rekomendasi": {
+    "ringkas": "Teknik relaksasi dan manajemen stres",
+    "detail": [
+      "Latihan napas dalam (diaphragmatic breathing) selama 5–10 menit, 2× sehari.",
+      "Teknik relaksasi otot progresif (PMR) sebelum tidur untuk mengurangi ketegangan fisik.",
+      "Journaling harian: tulis pemicu kecemasan dan respons emosional Anda.",
+      "Batasi kafein dan gula karena dapat memperburuk gejala fisik ansietas.",
+      "Olahraga aerobik ringan (jalan kaki, berenang) minimal 30 menit/hari."
+    ],
+    "hubungi": [
+      {
+        "siapa": "Psikolog Klinis",
+        "alasan": "Untuk terapi Cognitive Behavioral Therapy (CBT) yang terbukti efektif menangani ansietas."
+      },
+      {
+        "siapa": "Psikiater",
+        "alasan": "Jika gejala berat atau sudah berlangsung >6 bulan, evaluasi medikasi mungkin diperlukan."
+      },
+      {
+        "siapa": "Hotline Into The Light Indonesia",
+        "alasan": "Nomor: 119 ext 8 — tersedia 24 jam untuk dukungan krisis."
+      }
+    ]
+  },
+  "gejala": [
+    {
+      "kode": "G01",
+      "nama": "Sering napas pendek",
+      "cf_pakar": 0.9,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G02",
+      "nama": "Nadi dan tekanan darah naik",
+      "cf_pakar": 0.95,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G03",
+      "nama": "Mulut kering",
+      "cf_pakar": 0.9,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G04",
+      "nama": "Anoreksia (tidak nafsu makan)",
+      "cf_pakar": 0.91,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G09",
+      "nama": "Sakit kepala berulang",
+      "cf_pakar": 0.92,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G10",
+      "nama": "Sulit tidur / insomnia",
+      "cf_pakar": 0.96,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G11",
+      "nama": "Berkeringat berlebih",
+      "cf_pakar": 0.98,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    }
+  ],
+  "sumber": "legacy:seed_data.py",
+  "status_verifikasi": "belum_tervalidasi"
+}

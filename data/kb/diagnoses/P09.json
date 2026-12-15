@@ -1,0 +1,79 @@
+{
+  "kode": "P09",
+  "nama": "HARGA DIRI RENDAH KRONIS",
+  "kategori": "persepsi_diri",
+  "kerangka_acuan": "SDKI",
+  "deskripsi": "Harga diri rendah kronis adalah evaluasi diri yang negatif, menetap, dan berlangsung dalam jangka panjang — bukan sebagai respons terhadap situasi tertentu. Kondisi ini berakar pada pengalaman masa kecil seperti pengabaian, kekerasan, atau kritik berulang. Penderita secara konsisten menilai dirinya tidak berharga, tidak kompeten, atau tidak layak dicintai, yang berdampak luas pada hubungan sosial, karier, dan kesehatan mental secara keseluruhan.",
+  "urgensi": "medium",
+  "kritis": false,
+  "min_mayor": null,
+  "durasi_min": null,
+  "rekomendasi": {
+    "ringkas": "Identifikasi kemampuan positif dan latihan kegiatan sesuai kemampuan",
+    "detail": [
+      "Terapi Schema: identifikasi 'skema maladaptif awal' yang berakar dari masa kecil.",
+      "Buat 'prestasi jurnal': rekam setiap hal yang berhasil dilakukan, sekecil apapun.",
+      "Latihan assertiveness: belajar mengungkapkan pendapat dan kebutuhan secara tegas namun sopan.",
+      "Batas penggunaan media sosial yang memicu perbandingan negatif.",
+      "Kembangkan satu keahlian atau hobi yang memberikan rasa kompeten dan pencapaian."
+    ],
+    "hubungi": [
+      {
+        "siapa": "Psikolog Klinis",
+        "alasan": "Schema Therapy atau Compassion-Focused Therapy (CFT) sangat efektif untuk harga diri rendah kronis."
+      },
+      {
+        "siapa": "Konselor dengan spesialisasi inner child",
+        "alasan": "Pendampingan untuk memproses luka masa kecil yang menjadi akar masalah."
+      },
+      {
+        "siapa": "Yayasan Pulih",
+        "alasan": "Telp: (021) 788-42580 — konsultasi psikologis dengan biaya terjangkau."
+      }
+    ]
+  },
+  "gejala": [
+    {
+      "kode": "G57",
+      "nama": "Berjalan menunduk, postur tubuh lemah",
+      "cf_pakar": 0.88,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G58",
+      "nama": "Kontak mata minimal atau menghindari kontak mata",
+      "cf_pakar": 0.91,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G59",
+      "nama": "Berbicara pelan, lirih, dan tidak tegas",
+      "cf_pakar": 0.89,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G60",
+      "nama": "Bergantung penuh pada keputusan orang lain",
+      "cf_pakar": 0.9,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G61",
+      "nama": "Menilai diri negatif atau merasa tidak berguna secara kronis",
+      "cf_pakar": 0.95,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    }
+  ],
+  "sumber": "legacy:seed_data.py",
+  "status_verifikasi": "belum_tervalidasi"
+}

@@ -1,0 +1,12 @@
+# Isi dengan handle GitHub nyata lalu hapus tanda '#' (tugas T-061). Baris yang cocok TERAKHIR yang berlaku.
+# GitHub menandai CODEOWNERS yang menyebut akun tidak valid sebagai error, jadi templat ini sengaja dikomentari.
+#
+# /backend/src/cerna/kb/        @handle-kb
+# /backend/src/cerna/engine/    @handle-engine
+# /backend/src/cerna/nlp/       @handle-nlp
+# /backend/src/cerna/safety/    @handle-keselamatan
+# /backend/src/cerna/dialog/    @handle-dialog
+# /backend/src/cerna/api/       @handle-backend
+# /frontend/                    @handle-frontend
+# /data/                        @handle-kb @handle-peninjau-klinis
+# /.agents/ /AGENTS.md          @handle-pemilik

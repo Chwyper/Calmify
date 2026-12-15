@@ -1,0 +1,233 @@
+{
+  "diagnosa": "P04",
+  "gejala": {
+    "G32": [
+      {
+        "kata": "down",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "jelek",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "meremehkan diri",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "merendah",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "ngatain diri",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "ngehina diri sendiri",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "ngerasa gak berharga",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "ngerasa gak worth it",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "pesimis",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "remeh",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      }
+    ],
+    "G33": [
+      {
+        "kata": "down talk diri sendiri",
+        "bobot": 0.8,
+        "asal": "inject1"
+      },
+      {
+        "kata": "negatif",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "negative self-talk",
+        "bobot": 0.8,
+        "asal": "inject1"
+      },
+      {
+        "kata": "negative vibes",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "ngeluh",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "ngeluh mulu",
+        "bobot": 0.8,
+        "asal": "slang"
+      },
+      {
+        "kata": "ngeluh tentang diri",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "pesimis",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "pesimis parah",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "sambat",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "sambat terus",
+        "bobot": 0.8,
+        "asal": "slang"
+      },
+      {
+        "kata": "selalu ngerasa gak bisa",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "self-deprecating terus",
+        "bobot": 0.8,
+        "asal": "slang"
+      },
+      {
+        "kata": "sering bilang gak bisa",
+        "bobot": 0.85,
+        "asal": "inject1"
+      }
+    ],
+    "G34": [
+      {
+        "kata": "aku yang salah",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "evaluas",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "guilt trip",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "guilt trip diri sendiri",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "merasa berdosa",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "merasa bersalah atas masalah",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "nyalahin diri",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "nyalahin diri sendiri",
+        "bobot": 0.95,
+        "asal": "inject1"
+      },
+      {
+        "kata": "positif",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "salah",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "semua salah aku",
+        "bobot": 0.9,
+        "asal": "inject1"
+      }
+    ],
+    "G35": [
+      {
+        "kata": "bimbang",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "gak berani milih",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "gak bisa mutusin",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "galau pilihan",
+        "bobot": 0.8,
+        "asal": "inject1"
+      },
+      {
+        "kata": "overthink",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "putus",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "sulit",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "takut salah",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "takut salah pilih",
+        "bobot": 0.8,
+        "asal": "inject1"
+      }
+    ]
+  }
+}

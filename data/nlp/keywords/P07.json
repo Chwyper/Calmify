@@ -1,0 +1,313 @@
+{
+  "diagnosa": "P07",
+  "gejala": {
+    "G49": [
+      {
+        "kata": "besar",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "curiga",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "delusi",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "halu",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "kesurupan",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "keyakinan ganjil",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "merasa hebat",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "merasa spesial",
+        "bobot": 0.75,
+        "asal": "inject1"
+      },
+      {
+        "kata": "ngaku nabi",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "ngaku orang penting",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "ngaku-ngaku jadi orang penting",
+        "bobot": 0.9,
+        "asal": "slang"
+      },
+      {
+        "kata": "ngerasa dipilih tuhan",
+        "bobot": 0.9,
+        "asal": "slang"
+      },
+      {
+        "kata": "ngerasa istimewa banget",
+        "bobot": 0.8,
+        "asal": "slang"
+      },
+      {
+        "kata": "ngomong hal gak masuk akal",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "realita",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "sua",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "yakin",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "yakin hal absurd",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "yakin hal aneh",
+        "bobot": 0.85,
+        "asal": "inject1"
+      }
+    ],
+    "G50": [
+      {
+        "kata": "curiga",
+        "bobot": 0.8,
+        "asal": "inject2"
+      },
+      {
+        "kata": "curiga berlebihan",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "curiga semua orang",
+        "bobot": 0.9,
+        "asal": "slang"
+      },
+      {
+        "kata": "gak percaya orang",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "gak percaya siapapun",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "merasa diawasi",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "merasa diintai",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "ngerasa dimata-matai",
+        "bobot": 0.9,
+        "asal": "slang"
+      },
+      {
+        "kata": "ngerasa ditungguin",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "orang",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "paranoid",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "parno",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "parno abis",
+        "bobot": 0.9,
+        "asal": "slang"
+      },
+      {
+        "kata": "suudzon",
+        "bobot": 0.85,
+        "asal": "inject2"
+      }
+    ],
+    "G51": [
+      {
+        "kata": "bawel",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "bicara",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "cerewet",
+        "bobot": 0.7,
+        "asal": "inject1"
+      },
+      {
+        "kata": "cerita gak nyambung",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "cerita ngidul",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "cerita random mulu",
+        "bobot": 0.8,
+        "asal": "slang"
+      },
+      {
+        "kata": "hyper",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "lompat",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "loncat topik mulu",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "ngelantur",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "ngelantur terus",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "ngomong gak nyambung",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "ngomong melompat-lompat",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "ngomongin banyak hal sekaligus",
+        "bobot": 0.8,
+        "asal": "inject1"
+      },
+      {
+        "kata": "obrolan gak jelas",
+        "bobot": 0.8,
+        "asal": "slang"
+      },
+      {
+        "kata": "topik",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      }
+    ],
+    "G52": [
+      {
+        "kata": "ekspres",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "ekspresi aneh",
+        "bobot": 0.8,
+        "asal": "inject1"
+      },
+      {
+        "kata": "konteks",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "melotot",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "muka kaku",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "muka tegang",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "raut gak sesuai",
+        "bobot": 0.8,
+        "asal": "inject1"
+      },
+      {
+        "kata": "seram",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "sua",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "tegang",
+        "bobot": 0.8,
+        "asal": "inject2"
+      },
+      {
+        "kata": "wajah",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      }
+    ]
+  }
+}

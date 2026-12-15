@@ -1,0 +1,71 @@
+{
+  "kode": "P04",
+  "nama": "HARGA DIRI RENDAH SITUASIONAL",
+  "kategori": "persepsi_diri",
+  "kerangka_acuan": "SDKI",
+  "deskripsi": "Harga diri rendah situasional adalah penilaian diri yang negatif yang muncul sebagai respons terhadap situasi tertentu — misalnya kehilangan pekerjaan, kegagalan, atau penolakan. Berbeda dengan harga diri rendah kronis, kondisi ini bersifat sementara dan biasanya dapat pulih ketika situasi membaik. Tandanya adalah pola menyalahkan diri secara episodik pada individu yang sebelumnya memiliki evaluasi diri yang positif.",
+  "urgensi": "low",
+  "kritis": false,
+  "min_mayor": null,
+  "durasi_min": null,
+  "rekomendasi": {
+    "ringkas": "Membangun kembali harga diri melalui aktivitas positif",
+    "detail": [
+      "Identifikasi kekuatan dan pencapaian yang pernah diraih, tulis dalam jurnal.",
+      "Tetapkan tujuan realistis dan rayakan setiap pencapaian kecil.",
+      "Praktikkan self-compassion: perlakukan diri sendiri dengan kebaikan yang sama seperti pada teman.",
+      "Cari aktivitas yang memberikan rasa kompeten dan keberhasilan.",
+      "Batasi waktu dengan orang atau lingkungan yang cenderung merendahkan."
+    ],
+    "hubungi": [
+      {
+        "siapa": "Psikolog Klinis",
+        "alasan": "Pendampingan dalam mengenali pola pikir self-defeating dan membangun strategi koping."
+      },
+      {
+        "siapa": "Konselor Kampus/Kerja",
+        "alasan": "Sumber daya yang mudah diakses untuk dukungan situasional."
+      },
+      {
+        "siapa": "Sejiwa Foundation",
+        "alasan": "Hotline: 119 ext 8 — dukungan kesehatan jiwa nasional."
+      }
+    ]
+  },
+  "gejala": [
+    {
+      "kode": "G32",
+      "nama": "Menjelek-jelekkan atau meremehkan diri sendiri",
+      "cf_pakar": 0.98,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G33",
+      "nama": "Mengucapkan hal-hal negatif tentang diri",
+      "cf_pakar": 0.9,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G34",
+      "nama": "Menyalahkan diri atas masalah (sebelumnya evaluasi diri positif)",
+      "cf_pakar": 1.0,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G35",
+      "nama": "Kesulitan membuat keputusan",
+      "cf_pakar": 0.98,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    }
+  ],
+  "sumber": "legacy:seed_data.py",
+  "status_verifikasi": "belum_tervalidasi"
+}

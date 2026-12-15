@@ -1,0 +1,340 @@
+{
+  "diagnosa": "P09",
+  "gejala": {
+    "G57": [
+      {
+        "kata": "bungkuk",
+        "bobot": 0.8,
+        "asal": "inject1"
+      },
+      {
+        "kata": "ciut",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "gak tegak",
+        "bobot": 0.75,
+        "asal": "inject1"
+      },
+      {
+        "kata": "jal",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "jalan nunduk",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "lemah",
+        "bobot": 0.8,
+        "asal": "inject2"
+      },
+      {
+        "kata": "lemes",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "nunduk",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "postur",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "postur lemah",
+        "bobot": 0.8,
+        "asal": "inject1"
+      },
+      {
+        "kata": "tubuh",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "tunduk",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      }
+    ],
+    "G58": [
+      {
+        "kata": "buang muka",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "gak berani kontak mata",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "gak berani liat",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "hindar",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "hindari tatapan",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "kontak",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "malu",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "malu mata",
+        "bobot": 0.8,
+        "asal": "inject1"
+      },
+      {
+        "kata": "mata",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "minimal",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "nunduk waktu ngobrol",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "takut natep",
+        "bobot": 0.85,
+        "asal": "inject2"
+      }
+    ],
+    "G59": [
+      {
+        "kata": "bicara",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "bisik-bisik",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "gak jelas",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "gak tegas bicara",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "gumam",
+        "bobot": 0.8,
+        "asal": "inject1"
+      },
+      {
+        "kata": "lirih",
+        "bobot": 0.8,
+        "asal": "inject2"
+      },
+      {
+        "kata": "ngomong pelan",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "pel",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "suara lirih",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "suara pelan",
+        "bobot": 0.85,
+        "asal": "inject2"
+      }
+    ],
+    "G60": [
+      {
+        "kata": "bergantung pendapat orang",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "budak",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "gak bisa mutusin sendiri",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "gantung",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "ikut kata orang terus",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "minta validasi terus",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "ngekor",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "ngikut aja",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "orang",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "penuh",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "plakat",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "putus",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      }
+    ],
+    "G61": [
+      {
+        "kata": "beban keluarga",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "gak ada harganya",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "gak ada nilainya",
+        "bobot": 0.9,
+        "asal": "slang"
+      },
+      {
+        "kata": "gak ada yang perlu aku",
+        "bobot": 0.9,
+        "asal": "slang"
+      },
+      {
+        "kata": "gak guna",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "hidup percuma",
+        "bobot": 0.9,
+        "asal": "slang"
+      },
+      {
+        "kata": "kronis",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "mati pun gak ada yang kehilangan",
+        "bobot": 0.95,
+        "asal": "slang"
+      },
+      {
+        "kata": "minder kronis",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "negatif",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "ngerasa gak berguna",
+        "bobot": 0.95,
+        "asal": "inject1"
+      },
+      {
+        "kata": "ngerasa paling gak berguna",
+        "bobot": 0.9,
+        "asal": "slang"
+      },
+      {
+        "kata": "ngerasa worthless",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "nila",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "payah",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "pecundang",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "rgu",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "sampah",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "self-worth rendah",
+        "bobot": 0.85,
+        "asal": "inject1"
+      }
+    ]
+  }
+}

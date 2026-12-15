@@ -1,0 +1,87 @@
+{
+  "kode": "P06",
+  "nama": "HALUSINASI",
+  "kategori": "psikosis",
+  "kerangka_acuan": "SDKI",
+  "deskripsi": "Halusinasi adalah persepsi sensorik yang terjadi tanpa adanya stimulus eksternal nyata. Penderita dapat mendengar suara, melihat bayangan, merasakan sentuhan, atau mencium bau yang tidak ada. Halusinasi merupakan gejala khas pada gangguan psikotik seperti skizofrenia, namun juga dapat muncul akibat demam tinggi, penggunaan obat-obatan, atau kondisi neurologis tertentu. Kondisi ini memerlukan evaluasi medis segera.",
+  "urgensi": "high",
+  "kritis": false,
+  "min_mayor": null,
+  "durasi_min": null,
+  "rekomendasi": {
+    "ringkas": "Latihan menghardik, aktivitas terjadwal, patuh obat",
+    "detail": [
+      "Teknik menghardik: saat suara muncul, katakan tegas 'Pergi! Kamu tidak nyata!' sambil menutup telinga.",
+      "Alihkan perhatian ke aktivitas fisik atau sosial segera saat halusinasi muncul.",
+      "Buat jadwal harian yang terstruktur untuk meminimalkan waktu 'kosong' yang memperparah halusinasi.",
+      "Catat waktu dan pemicu halusinasi dalam buku harian untuk dibawa ke dokter.",
+      "Pastikan kepatuhan minum obat antipsikotik sesuai resep dokter."
+    ],
+    "hubungi": [
+      {
+        "siapa": "Psikiater (SEGERA)",
+        "alasan": "Halusinasi adalah gejala psikotik yang WAJIB dievaluasi oleh dokter spesialis jiwa sesegera mungkin."
+      },
+      {
+        "siapa": "IGD RS Jiwa terdekat",
+        "alasan": "Jika halusinasi menyebabkan perilaku berbahaya — bawa segera ke IGD."
+      },
+      {
+        "siapa": "RSJ Provinsi terdekat",
+        "alasan": "Di Jawa Barat: RSJ Provinsi Jawa Barat, Jl. Kolonel Masturi No.7, Cimahi — Telp: (022) 6650871."
+      }
+    ]
+  },
+  "gejala": [
+    {
+      "kode": "G43",
+      "nama": "Mendengar suara bisikan tanpa sumber nyata",
+      "cf_pakar": 0.98,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G44",
+      "nama": "Melihat bayangan atau objek yang tidak ada",
+      "cf_pakar": 0.95,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G45",
+      "nama": "Berbicara sendiri tanpa lawan bicara nyata",
+      "cf_pakar": 0.96,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G46",
+      "nama": "Mondar-mandir atau gelisah tanpa tujuan jelas",
+      "cf_pakar": 0.9,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G47",
+      "nama": "Menatap satu arah tanpa alasan",
+      "cf_pakar": 0.93,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    },
+    {
+      "kode": "G48",
+      "nama": "Konsentrasi buruk, mudah teralihkan",
+      "cf_pakar": 0.88,
+      "tipe": "belum_ditentukan",
+      "sumber": "legacy:seed_data.py",
+      "status_verifikasi": "belum_tervalidasi"
+    }
+  ],
+  "sumber": "legacy:seed_data.py",
+  "status_verifikasi": "belum_tervalidasi"
+}

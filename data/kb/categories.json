@@ -1,0 +1,44 @@
+[
+  {
+    "id": "mood",
+    "label": "Gangguan Suasana Hati & Emosi",
+    "icon": "M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-13h2v6h-2zm0 8h2v2h-2z",
+    "deskripsi": "Mencakup kondisi seperti kecemasan berlebihan, keputusasaan, dan ketidakberdayaan.",
+    "warna": "amber"
+  },
+  {
+    "id": "persepsi_diri",
+    "label": "Gangguan Persepsi & Harga Diri",
+    "icon": "M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z",
+    "deskripsi": "Mencakup masalah citra tubuh, harga diri rendah, dan persepsi negatif terhadap diri sendiri.",
+    "warna": "rose"
+  },
+  {
+    "id": "psikosis",
+    "label": "Gejala Psikotik",
+    "icon": "M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5",
+    "deskripsi": "Mencakup halusinasi, waham, dan gangguan persepsi realita. Memerlukan penanganan segera.",
+    "warna": "purple"
+  },
+  {
+    "id": "sosial",
+    "label": "Gangguan Fungsi Sosial",
+    "icon": "M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8z",
+    "deskripsi": "Mencakup isolasi sosial dan kesulitan dalam membangun atau mempertahankan hubungan.",
+    "warna": "blue"
+  },
+  {
+    "id": "perilaku",
+    "label": "Gangguan Perilaku",
+    "icon": "M13 2L3 14h9l-1 8 10-12h-9l1-8z",
+    "deskripsi": "Mencakup perilaku kekerasan dan defisit perawatan diri.",
+    "warna": "orange"
+  },
+  {
+    "id": "kritis",
+    "label": "Kondisi Darurat",
+    "icon": "M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0zM12 9v4M12 17h.01",
+    "deskripsi": "Kondisi yang memerlukan penanganan darurat segera dari profesional medis.",
+    "warna": "red"
+  }
+]

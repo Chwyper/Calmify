@@ -1,0 +1,429 @@
+{
+  "diagnosa": "P05",
+  "gejala": {
+    "G36": [
+      {
+        "kata": "buat apa ada",
+        "bobot": 0.9,
+        "asal": "slang"
+      },
+      {
+        "kata": "capek banget hidup",
+        "bobot": 0.9,
+        "asal": "slang"
+      },
+      {
+        "kata": "dunia terasa gelap",
+        "bobot": 0.9,
+        "asal": "slang"
+      },
+      {
+        "kata": "gak ada harapan",
+        "bobot": 0.95,
+        "asal": "inject1"
+      },
+      {
+        "kata": "gak ada masa depan",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "gak ada yang nunggu",
+        "bobot": 0.9,
+        "asal": "slang"
+      },
+      {
+        "kata": "gelap",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "hampa",
+        "bobot": 0.8,
+        "asal": "inject1"
+      },
+      {
+        "kata": "harap",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "hidup",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "hidup gak ada artinya",
+        "bobot": 0.95,
+        "asal": "inject1"
+      },
+      {
+        "kata": "hopeless",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "kosong",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "ngerasa sendiri banget",
+        "bobot": 0.85,
+        "asal": "slang"
+      }
+    ],
+    "G37": [
+      {
+        "kata": "galau",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "gloomy",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "keluh",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "manyun",
+        "bobot": 0.75,
+        "asal": "inject1"
+      },
+      {
+        "kata": "murung",
+        "bobot": 0.8,
+        "asal": "inject1"
+      },
+      {
+        "kata": "nangis",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "sedih",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "sedih terus",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "sering ngeluh",
+        "bobot": 0.85,
+        "asal": "inject1"
+      }
+    ],
+    "G38": [
+      {
+        "kata": "bicara",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "bisu",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "bungkam",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "diam",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "diem",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "gak mau ngobrol",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "gak mau ngomong",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "pendiam mendadak",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "sariawan",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "tutup mulut",
+        "bobot": 0.8,
+        "asal": "inject1"
+      }
+    ],
+    "G39": [
+      {
+        "kata": "afek",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "blank",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "datar",
+        "bobot": 0.8,
+        "asal": "inject2"
+      },
+      {
+        "kata": "ekspres",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "ekspresi kosong",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "muka datar",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "muka tembok",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "tumpul",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "wajah",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "wajah tanpa emosi",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "zombie",
+        "bobot": 0.85,
+        "asal": "inject2"
+      }
+    ],
+    "G40": [
+      {
+        "kata": "gak mau ketemu orang",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "ghosting",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "ilang",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "isolasi diri",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "lingkungan",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "menghindar",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "menjauh",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "menyendiri",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "sosial",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "tarik",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "tutup diri",
+        "bobot": 0.85,
+        "asal": "inject2"
+      }
+    ],
+    "G41": [
+      {
+        "kata": "binge eating",
+        "bobot": 0.75,
+        "asal": "inject1"
+      },
+      {
+        "kata": "gak nafsu",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "gak nafsu makan",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "lupa makan",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "makan",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "makan berlebihan",
+        "bobot": 0.8,
+        "asal": "inject1"
+      },
+      {
+        "kata": "makan gak teratur",
+        "bobot": 0.75,
+        "asal": "inject1"
+      },
+      {
+        "kata": "rakus",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "selera",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      }
+    ],
+    "G42": [
+      {
+        "kata": "aktivitas",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "burnout",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "capek mental",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "dead inside",
+        "bobot": 0.9,
+        "asal": "slang"
+      },
+      {
+        "kata": "gak ada gairah",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "gak ada motivasi",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "gak mood",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "gak semangat",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "hidup autopilot",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "lemas",
+        "bobot": 0.8,
+        "asal": "inject1"
+      },
+      {
+        "kata": "lemes",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "lesu banget",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "loyo",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "males-malesan",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "pasif",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "semangat",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "sikap",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "zombie mode on",
+        "bobot": 0.85,
+        "asal": "slang"
+      }
+    ]
+  }
+}

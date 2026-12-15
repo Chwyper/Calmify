@@ -1,0 +1,335 @@
+{
+  "diagnosa": "P11",
+  "gejala": {
+    "G66": [
+      {
+        "kata": "bau",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "cuek sama kebersihan",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "dekil",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "gak ingat terakhir mandi",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "gak keramas",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "gak mau mandi",
+        "bobot": 0.95,
+        "asal": "inject1"
+      },
+      {
+        "kata": "gak peduli kebersihan",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "gak sempet mandi",
+        "bobot": 0.8,
+        "asal": "slang"
+      },
+      {
+        "kata": "jarang mandi",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "jorok",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "malas",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "malas bersih-bersih",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "males mandi",
+        "bobot": 0.95,
+        "asal": "inject1"
+      },
+      {
+        "kata": "mandi",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "rawat",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "skip shower",
+        "bobot": 0.85,
+        "asal": "slang"
+      }
+    ],
+    "G67": [
+      {
+        "kata": "badan bau aja gapapa",
+        "bobot": 0.8,
+        "asal": "slang"
+      },
+      {
+        "kata": "bau badan",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "dak",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "gak jaga kebersihan",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "gigi",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "gigi gak disikat",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "gigi kotor",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "jorok males ngurus",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "ketombean",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "kotor",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "kulit",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "kulit berdaki",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "kulit kusam",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "penampilan gak keurus",
+        "bobot": 0.85,
+        "asal": "slang"
+      },
+      {
+        "kata": "rambut",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "rambut kotor",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "rambut lepek",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "rambut lepek gak peduli",
+        "bobot": 0.8,
+        "asal": "slang"
+      }
+    ],
+    "G68": [
+      {
+        "kata": "gak potong kuku",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "jijik",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "kotor",
+        "bobot": 0.8,
+        "asal": "inject2"
+      },
+      {
+        "kata": "kuku",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "kuku hitam",
+        "bobot": 0.8,
+        "asal": "inject1"
+      },
+      {
+        "kata": "kuku item",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "kuku panjang",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "kuku panjang kotor",
+        "bobot": 0.9,
+        "asal": "inject1"
+      }
+    ],
+    "G69": [
+      {
+        "kata": "acak-acakan",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "baju bau",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "baju kotor",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "baju lecek",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "gak ganti baju",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "gembel",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "kotor",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "lusuh",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "pakai",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "pakaian berantakan",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "penampilan acak-acakan",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "rap",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "sua",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      }
+    ],
+    "G70": [
+      {
+        "kata": "belepotan",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "berantakan",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "cecer",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "gak bisa makan sendiri",
+        "bobot": 0.9,
+        "asal": "inject1"
+      },
+      {
+        "kata": "makan",
+        "bobot": 0.8,
+        "asal": "tidak_terlacak"
+      },
+      {
+        "kata": "makan berantakan",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "makan jorok",
+        "bobot": 0.85,
+        "asal": "inject2"
+      },
+      {
+        "kata": "makanan berceceran",
+        "bobot": 0.85,
+        "asal": "inject1"
+      },
+      {
+        "kata": "rakus",
+        "bobot": 0.85,
+        "asal": "inject2"
+      }
+    ]
+  }
+}
