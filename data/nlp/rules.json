@@ -1,0 +1,39 @@
+{
+  "negasi": [
+    "tidak",
+    "bukan",
+    "kurang",
+    "gak",
+    "enggak",
+    "ndak",
+    "nggak",
+    "belum",
+    "belom",
+    "tdk",
+    "ngga",
+    "gk",
+    "nggk",
+    "nggakk",
+    "nggakkk",
+    "kaga",
+    "kagak",
+    "nda",
+    "tak",
+    "jangan"
+  ],
+  "batas_konteks": [
+    ".",
+    ",",
+    "?",
+    "!",
+    ";",
+    "tapi",
+    "tetapi",
+    "dan",
+    "lalu",
+    "kemudian",
+    "namun",
+    "sedangkan",
+    "meskipun"
+  ]
+}

@@ -78,3 +78,8 @@ class KataKunci(BaseModel):
 class KataKunciDiagnosa(BaseModel):
     diagnosa: str = Field(pattern=KODE_DIAGNOSA)
     gejala: dict[str, list[KataKunci]]
+
+
+class NlpRules(BaseModel):
+    negasi: list[str] = Field(default_factory=list)
+    batas_konteks: list[str] = Field(default_factory=list)

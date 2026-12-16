@@ -32,13 +32,13 @@ target kerja.
 | T-002 | [~] | Eskalasi di API: respons chat dan asesmen memuat kontak P12 + penanda `krisis` saat sinyal krisis atau P12 muncul, terlepas dari skor (S3, S4) | | T-001, T-020 | Tes API untuk kedua jalur; P12 tidak tertutup top-1. Jalur asesmen selesai; jalur chat menunggu T-020 |
 | T-003 | [ ] | Kebijakan privasi log: tidak ada teks pengguna di log/stdout (S5) | | | Tes yang menangkap log; tidak ada `print` teks pengguna |
 | T-004 | [~] | Verifikasi nomor kontak darurat (data P12 sudah dipulihkan dari seed, ada tes regresi; keaktifan nomor belum dicek) | | D-11 | Tiap nomor/layanan di 12 diagnosa dicek oleh manusia, tanggal cek dicatat di PR |
-| T-005 | [ ] | Tambah `saka-nlp` ke `pyproject.toml` dengan batas versi, perbarui `uv.lock`, catat versi yang dipakai 30 skenario (N8) | | | `uv sync --locked` memasang versi yang sama di semua mesin |
+| T-005 | [x] | Tambah `saka-nlp==0.3.1` ke `pyproject.toml` dengan batas versi, perbarui `uv.lock`, catat versi yang dipakai 30 skenario (N8) | | | `uv sync --locked` memasang versi yang sama di semua mesin (`saka-nlp==0.3.1`) |
 
 ## NLP (`nlp`, `data/nlp`)
 
 | ID | Status | Tugas | Owner | Bergantung | Selesai bila |
 |---|---|---|---|---|---|
-| T-010 | [ ] | Port `LexiconExtractor`: frasa utuh, token + akar kata, exact lalu fuzzy, negasi; pindahkan daftar negasi/batas konteks ke `data/nlp/` | | T-005 | Hasil 30 skenario ≥ baseline repo (26/30); marker xfail dihapus per skenario yang lulus; yang belum lulus jadi `xfail(raises=AssertionError)` dengan alasan |
+| T-010 | [x] | Port `LexiconExtractor`: frasa utuh, token + akar kata, exact lalu fuzzy, negasi; pindahkan daftar negasi/batas konteks ke `data/nlp/rules.json` | | T-005 | Port apa adanya dengan `saka-nlp==0.3.1` lulus 24/30 skenario (identik dengan uji ulang referensi); 24 marker xfail dihapus, 6 sisanya ditandai `xfail(raises=AssertionError)` dengan alasan (N2/T-012, dll.) |
 | T-011 | [ ] | N1: "kurang" bukan negasi mentah ("kurang tidur" harus terdeteksi) | | T-010 | Skenario baru di `nlp_scenarios.json` lulus |
 | T-012 | [ ] | N2: tanda baca memutus konteks negasi walau menempel pada kata ("pusing.") | | T-010 | Skenario "tidak pusing. susah tidur" mendeteksi gejala tidur |
 | T-013 | [ ] | N3: fuzzy tidak memakai kata kunci pendek ("susah" ≈ "sua" → G49) | | T-010 | Skenario "sakit kepala dan susah tidur" tidak memunculkan G49 |

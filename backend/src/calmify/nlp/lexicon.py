@@ -1,15 +1,121 @@
-"""Ekstraktor berbasis kamus kata kunci (port dari nlp_engine.py lama). BELUM DIPORT.
-
-Tugas: T-010 di .agents/docs/task.md. Perilaku yang wajib dipertahankan dan diperbaiki tercantum di
-backend/tests/data/nlp_scenarios.json (30 skenario lama) dan tes xfail di tests/nlp/.
-"""
+"""Ekstraktor berbasis kamus kata kunci (port dari nlp_engine.py lama, T-010)."""
 
 from __future__ import annotations
 
+import os
+import re
+from difflib import SequenceMatcher
+from pathlib import Path
+
+import saka
+
+from calmify.kb.loader import KnowledgeBase, load_kb
+
+_FUZZY_THRESHOLD = 0.75
+_MIN_FUZZY_TOKEN_LEN = 5
+
+
+def _default_data_dir() -> Path:
+    env = os.environ.get("CALMIFY_DATA_DIR")
+    return Path(env) if env else Path(__file__).resolve().parents[4] / "data"
+
 
 class LexiconExtractor:
-    def __init__(self, keywords_dir: str | None = None) -> None:
-        self.keywords_dir = keywords_dir
+    """Ekstraktor gejala berbasis kamus kata kunci, akar kata `saka-nlp`, fuzzy match, dan negasi konteks."""
+
+    def __init__(
+        self,
+        keywords_dir: str | Path | None = None,
+        *,
+        kb: KnowledgeBase | None = None,
+    ) -> None:
+        self.keywords_dir = str(keywords_dir) if keywords_dir is not None else None
+        if kb is None:
+            if keywords_dir is not None:
+                p = Path(keywords_dir)
+                data_dir = p.parent.parent if p.name == "keywords" else p
+            else:
+                data_dir = _default_data_dir()
+            kb = load_kb(data_dir)
+
+        self._negasi = {w.lower() for w in kb.nlp_rules.negasi}
+        self._batas_konteks = {w.lower() for w in kb.nlp_rules.batas_konteks}
+        self._stopwords = {w.lower() for w in saka.get_stopwords("id")}
+
+        self._all_entries: list[tuple[str, str, float, re.Pattern[str]]] = []
+        self._single_word_map: dict[str, list[tuple[str, float]]] = {}
+        self._single_word_entries: list[tuple[str, str, float]] = []
+
+        for kw_diag in kb.keywords.values():
+            for kode_gejala, items in kw_diag.gejala.items():
+                for item in items:
+                    kata = item.kata.lower().strip()
+                    if not kata:
+                        continue
+                    pattern = re.compile(rf"(?<!\w){re.escape(kata)}(?!\w)")
+                    self._all_entries.append((kode_gejala, kata, item.bobot, pattern))
+                    if " " not in kata:
+                        self._single_word_map.setdefault(kata, []).append((kode_gejala, item.bobot))
+                        self._single_word_entries.append((kode_gejala, kata, item.bobot))
+
+    def _is_negated_in_context(self, teks: str, pos: int) -> bool:
+        words = teks[:pos].strip().split()
+        for word in reversed(words):
+            if word in self._batas_konteks:
+                return False
+            if word in self._negasi:
+                return True
+        return False
 
     def extract(self, text: str) -> dict[str, float]:
-        raise NotImplementedError("Port nlp_engine.py lama: lihat T-010")
+        """Ekstrak kode gejala dan CF_user dari teks bebas bahasa Indonesia."""
+        if not text or not text.strip():
+            return {}
+
+        teks_norm = saka.normalize(text.lower())
+        detected: dict[str, float] = {}
+
+        # Tahap A: pencocokan frasa utuh berbatas kata
+        for kode, _kata, bobot, pattern in self._all_entries:
+            for match in pattern.finditer(teks_norm):
+                if not self._is_negated_in_context(teks_norm, match.start()):
+                    detected[kode] = max(detected.get(kode, 0.0), bobot)
+
+        # Tahap B: per token (stopword, akar kata, exact lalu fuzzy)
+        tokens = saka.tokenize(teks_norm)
+        cursor = 0
+        for token in tokens:
+            idx = teks_norm.find(token, cursor)
+            if idx != -1:
+                pos = idx
+                cursor = idx + len(token)
+            else:
+                pos = cursor
+
+            tok = token.lower()
+            if not tok.isalnum() or tok in self._stopwords:
+                continue
+            if self._is_negated_in_context(teks_norm, pos):
+                continue
+
+            analysis = saka.analyze(tok)
+            akar = (analysis.get("root") if isinstance(analysis, dict) else None) or tok
+
+            matched_exact = False
+            for candidate in dict.fromkeys((tok, akar)):
+                hits = self._single_word_map.get(candidate)
+                if hits:
+                    matched_exact = True
+                    for kode, bobot in hits:
+                        detected[kode] = max(detected.get(kode, 0.0), bobot)
+
+            if matched_exact:
+                continue
+
+            if len(tok) >= _MIN_FUZZY_TOKEN_LEN:
+                for kode, kata, bobot in self._single_word_entries:
+                    ratio = SequenceMatcher(None, tok, kata).ratio()
+                    if ratio >= _FUZZY_THRESHOLD:
+                        detected[kode] = max(detected.get(kode, 0.0), bobot * ratio)
+
+        return detected
