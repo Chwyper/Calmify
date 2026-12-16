@@ -14,9 +14,9 @@ from pathlib import Path
 
 from fastapi import FastAPI
 
-from cerna import __version__, config
-from cerna.api import routers
-from cerna.kb import load_kb
+from calmify import __version__, config
+from calmify.api import routers
+from calmify.kb import load_kb
 
 
 def create_app(data_dir: Path | None = None) -> FastAPI:
@@ -27,7 +27,7 @@ def create_app(data_dir: Path | None = None) -> FastAPI:
         app.state.kb = load_kb(directory)  # gagal cepat bila KB tidak valid
         yield
 
-    app = FastAPI(title="CERNA API", version=__version__, lifespan=lifespan)
+    app = FastAPI(title="Calmify API", version=__version__, lifespan=lifespan)
     for info in pkgutil.iter_modules(routers.__path__):
         module = importlib.import_module(f"{routers.__name__}.{info.name}")
         app.include_router(module.router)  # berkas tanpa `router` = error yang jelas saat startup

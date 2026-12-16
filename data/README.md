@@ -1,7 +1,7 @@
 # data/
 
-Data CERNA yang berada di git. Dibaca backend saat startup (`CERNA_DATA_DIR` dapat menggantinya) dan divalidasi oleh
-`backend/src/cerna/kb/`. Server tidak mau start bila data tidak valid.
+Data Calmify yang berada di git. Dibaca backend saat startup (`CALMIFY_DATA_DIR` dapat menggantinya) dan divalidasi oleh
+`backend/src/calmify/kb/`. Server tidak mau start bila data tidak valid.
 
 ```text
 kb/categories.json            6 kategori asesmen

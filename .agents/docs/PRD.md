@@ -1,4 +1,4 @@
-# CERNA — Product Requirements (rebuild)
+# Calmify — Product Requirements (rebuild)
 
 > Dokumen ini menjawab **apa** yang dibangun dan **mengapa**. Cara membangunnya ada di `architecture.md`, daftar kerja
 > di `task.md`. Kondisi sistem lama dan dasar analisisnya ada di `reference/`.
@@ -6,7 +6,7 @@
 
 ## 1. Ringkasan
 
-CERNA adalah aplikasi web **sistem pakar berbasis aturan** untuk *screening* awal kesehatan mental dalam bahasa Indonesia.
+Calmify adalah aplikasi web **sistem pakar berbasis aturan** untuk *screening* awal kesehatan mental dalam bahasa Indonesia.
 Pengguna menjawab kuesioner atau bercerita bebas ke chatbot; sistem menghitung tingkat keyakinan 12 diagnosa keperawatan
 jiwa (70 gejala) dengan **Certainty Factor**, lalu menampilkan hasil, rekomendasi swadaya, dan kontak profesional.
 
@@ -68,7 +68,7 @@ Hasilnya adalah *screening*, **bukan diagnosis medis**. Konteks proyek: tugas ma
 | FR-12 | **Panel admin** untuk KB dan kamus NLP. Bentuknya menunggu D-7. | Could | T-054 | Perilaku lama |
 | FR-13 | **Pencarian semantik (embedding)** untuk metafora; opsional di belakang antarmuka ekstraktor. | Could | T-017 | I4 |
 
-Keterangan: rincian tiap peningkatan I1–I9 beserta tinjauannya ada di `reference/CERNA_REBUILD_IMPROVEMENTS.md`.
+Keterangan: rincian tiap peningkatan I1–I9 beserta tinjauannya ada di `reference/CALMIFY_REBUILD_IMPROVEMENTS.md`.
 
 ### 5.2 Kebutuhan non-fungsional
 

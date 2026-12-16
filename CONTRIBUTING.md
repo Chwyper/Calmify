@@ -13,7 +13,7 @@
 
 | Situasi | Lakukan |
 |---|---|
-| Menambah endpoint | Satu berkas baru di `backend/src/cerna/api/routers/` (ditemukan otomatis) |
+| Menambah endpoint | Satu berkas baru di `backend/src/calmify/api/routers/` (ditemukan otomatis) |
 | Menambah halaman | Satu folder baru di `frontend/src/features/` dengan `routes.tsx` (ditemukan otomatis) |
 | Menyunting data | Satu berkas diagnosa per PR; jaga urutan field dan indentasi 2 spasi |
 | `uv.lock` / `package-lock.json` konflik | Jangan merge manual: ambil versi `main`, lalu `uv lock` / `npm install` |

@@ -1,20 +1,21 @@
-# CERNA — Papan Tugas
+# Calmify — Papan Tugas
 
-Diperbarui: 2026-12-12. Aturan penyuntingan ada di skill `task-board`; ringkasnya: **ubah hanya baris Anda, di PR yang sama
+Diperbarui: 2026-12-16. Aturan penyuntingan ada di skill `task-board`; ringkasnya: **ubah hanya baris Anda, di PR yang sama
 dengan pekerjaannya.** Penanda: `[ ]` belum · `[~]` sebagian/sedang · `[x]` selesai · `[!]` terblokir keputusan (tabel D-x).
-Rujukan temuan: S1–S5 dan N1–N8 di `reference/CERNA_PROJECT_CONTEXT.md` (Bagian 14); usulan I1–I9 di `reference/CERNA_REBUILD_IMPROVEMENTS.md`.
+Rujukan temuan: S1–S5 dan N1–N8 di `reference/CALMIFY_PROJECT_CONTEXT.md` (Bagian 14); usulan I1–I9 di `reference/CALMIFY_REBUILD_IMPROVEMENTS.md`.
 
 ## Ringkasan kondisi
 
 Fondasi selesai: skema + data KB (12 diagnosa, 70 gejala, 922 kata kunci), mesin CF dengan tes paritas, API baca +
-asesmen manual, kerangka frontend, folder `.agents`, CI. **Belum ada:** chatbot (NLP, dialog), lapisan krisis, admin,
-UI asesmen/chat. Tes `xfail` di `backend/tests/nlp` dan `backend/tests/safety` adalah daftar target kerja.
+asesmen manual dengan penanda krisis, kerangka frontend, folder `.agents`, CI. **Belum ada:** chatbot (NLP, dialog),
+eskalasi krisis di jalur chat, admin, UI asesmen/chat. Tes `xfail` yang tersisa di `backend/tests/nlp` adalah daftar
+target kerja.
 
 ## Selesai (fondasi)
 
 | ID | Status | Tugas | Bukti |
 |---|---|---|---|
-| T-090 | [x] | Skema KB v2, loader, validator | `backend/src/cerna/kb/`, `tests/kb/` |
+| T-090 | [x] | Skema KB v2, loader, validator | `backend/src/calmify/kb/`, `tests/kb/` |
 | T-091 | [x] | Ekspor data sistem lama ke JSON (6 kategori, 12 diagnosa, 70 gejala, 922 kata kunci); kontak dari `seed_data.py` (S1) | `scripts/legacy_export.py`, `data/` |
 | T-092 | [x] | Port mesin CF, paritas dengan sistem lama | `tests/golden/` |
 | T-093 | [x] | API baca + `/api/assessment/diagnose` (422 untuk input salah); router ditemukan otomatis | `tests/api/` |
@@ -27,8 +28,8 @@ UI asesmen/chat. Tes `xfail` di `backend/tests/nlp` dan `backend/tests/safety` a
 
 | ID | Status | Tugas | Owner | Bergantung | Selesai bila |
 |---|---|---|---|---|---|
-| T-001 | [ ] | Implementasi `deteksi_krisis` (S2, S3) | | D-11 | Tes xfail di `tests/safety` lulus dan marker dihapus; tes false positive ditambah; berjalan pada teks asli tanpa jaringan |
-| T-002 | [ ] | Eskalasi di API: respons chat dan asesmen memuat kontak P12 + penanda `krisis` saat sinyal krisis atau P12 muncul, terlepas dari skor (S3, S4) | | T-001, T-020 | Tes API untuk kedua jalur; P12 tidak tertutup top-1 |
+| T-001 | [x] | Implementasi `deteksi_krisis` (S2, S3) | | D-11 | Tes xfail di `tests/safety` lulus dan marker dihapus; tes false positive ditambah; berjalan pada teks asli tanpa jaringan |
+| T-002 | [~] | Eskalasi di API: respons chat dan asesmen memuat kontak P12 + penanda `krisis` saat sinyal krisis atau P12 muncul, terlepas dari skor (S3, S4) | | T-001, T-020 | Tes API untuk kedua jalur; P12 tidak tertutup top-1. Jalur asesmen selesai; jalur chat menunggu T-020 |
 | T-003 | [ ] | Kebijakan privasi log: tidak ada teks pengguna di log/stdout (S5) | | | Tes yang menangkap log; tidak ada `print` teks pengguna |
 | T-004 | [~] | Verifikasi nomor kontak darurat (data P12 sudah dipulihkan dari seed, ada tes regresi; keaktifan nomor belum dicek) | | D-11 | Tiap nomor/layanan di 12 diagnosa dicek oleh manusia, tanggal cek dicatat di PR |
 | T-005 | [ ] | Tambah `saka-nlp` ke `pyproject.toml` dengan batas versi, perbarui `uv.lock`, catat versi yang dipakai 30 skenario (N8) | | | `uv sync --locked` memasang versi yang sama di semua mesin |
@@ -100,8 +101,8 @@ Default sementara dipakai agar pekerjaan tidak berhenti; **ubah di sini** bila p
 | D-1 | Dasar klasifikasi mayor/minor tanpa sumber baru: label dari materi SDKI bawaan, keputusan tim, turunan `cf_pakar`, atau tunda? (I2) | T-031, T-040 | Tunda (tidak dikerjakan) |
 | D-2 | Apakah jawaban "tidak" eksplisit dihitung sebagai bukti negatif? (I3) | T-032 | Tidak (I3 tidak dikerjakan) |
 | D-3 | Konfirmasi skala intensitas tunggal 0,4 / 0,6 / 0,8 / 1,0 untuk manual dan chatbot (I5) | T-015 | Ya |
-| D-4 | Peran LLM: hanya koreksi typo, atau juga ekstraksi gejala? (K1) | T-016 | Hanya koreksi typo |
-| D-5 | Penyedia/model LLM, batas pemakaian, teks persetujuan, kebijakan retensi data | T-016, T-062 | Belum ada; LLM nonaktif |
+| D-4 | Peran LLM: hanya koreksi typo, atau juga ekstraksi gejala? (K1) | T-016 | Hanya koreksi typo (PRD FR-06) |
+| D-5 | Penyedia/model LLM, batas pemakaian, teks persetujuan, kebijakan retensi data | T-016, T-062 | Penyedia: Groq (diputuskan). Model, batas pemakaian, teks persetujuan, dan retensi belum ditetapkan; LLM nonaktif |
 | D-6 | Durasi: informasi opsional atau ditiadakan? (I9) | T-041 | Ditiadakan |
 | D-7 | Model admin: CRUD langsung (butuh penyimpanan + autentikasi) atau KB hanya berubah lewat PR di git? | T-054 | Lewat PR; admin ditunda |
 | D-8 | State chat: stateless di klien atau cookie sesi bertanda tangan? | T-020 | Stateless di klien |

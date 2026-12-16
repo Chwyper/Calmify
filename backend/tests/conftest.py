@@ -3,9 +3,9 @@ from __future__ import annotations
 import pytest
 from fastapi.testclient import TestClient
 
-from cerna import config
-from cerna.api.app import create_app
-from cerna.kb import KnowledgeBase, load_kb
+from calmify import config
+from calmify.api.app import create_app
+from calmify.kb import KnowledgeBase, load_kb
 
 
 @pytest.fixture(scope="session")

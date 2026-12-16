@@ -1,20 +1,20 @@
 ---
 name: legacy-reference
-description: Panduan memindahkan perilaku dari sistem CERNA lama (Flask, app.py, engine.py, nlp_engine.py) ke struktur baru, termasuk peta berkas lama ke modul baru dan lokasi dokumen referensi. Gunakan saat mengerjakan port seperti T-010 (LexiconExtractor) atau T-020 (dialog chatbot), atau saat perlu tahu perilaku sistem lama.
+description: Panduan memindahkan perilaku dari sistem lama (Flask, app.py, engine.py, nlp_engine.py) ke struktur baru, termasuk peta berkas lama ke modul baru dan lokasi dokumen referensi. Gunakan saat mengerjakan port seperti T-010 (LexiconExtractor) atau T-020 (dialog chatbot), atau saat perlu tahu perilaku sistem lama.
 ---
 
 # Referensi sistem lama
 
 Dokumen lengkap (kondisi sistem lama, temuan, dan backlog peningkatan) ada di `.agents/docs/reference/`:
 
-- `CERNA_PROJECT_CONTEXT.md`: arsitektur lama, rumus, pipeline NLP (Bagian 9), alur chatbot (Bagian 10), temuan S1–S5 dan N1–N8 (Bagian 14).
-- `CERNA_REBUILD_IMPROVEMENTS.md`: usulan peningkatan I1–I9, keputusan K1/K2, dan tinjauannya.
+- `CALMIFY_PROJECT_CONTEXT.md`: arsitektur lama, rumus, pipeline NLP (Bagian 9), alur chatbot (Bagian 10), temuan S1–S5 dan N1–N8 (Bagian 14).
+- `CALMIFY_REBUILD_IMPROVEMENTS.md`: usulan peningkatan I1–I9, keputusan K1/K2, dan tinjauannya.
 
 ## Peta berkas
 
 | Lama | Baru |
 |---|---|
-| `app.py` (route, dialog chatbot, admin) | `backend/src/cerna/api/routers/`, `dialog/` (T-020), admin menunggu D-7 |
+| `app.py` (route, dialog chatbot, admin) | `backend/src/calmify/api/routers/`, `dialog/` (T-020), admin menunggu D-7 |
 | `engine.py` | `engine/` (selesai, ada tes paritas) |
 | `models.py` + `cerna.db` + `seed_data.py` | `data/kb/*.json` + `kb/models.py` (selesai) |
 | `nlp_engine.py` | `nlp/lexicon.py` (T-010) dan `safety/crisis.py` (T-001) |

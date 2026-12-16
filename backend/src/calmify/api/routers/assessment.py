@@ -6,10 +6,17 @@ from typing import Annotated
 
 from fastapi import APIRouter, Depends, HTTPException
 
-from cerna.api.deps import get_kb
-from cerna.api.schemas import DiagnoseIn, DiagnoseOut, HasilOut, RekomendasiOut
-from cerna.engine import jalankan_diagnosa
-from cerna.kb import KnowledgeBase
+from calmify.api.deps import get_kb
+from calmify.api.schemas import (
+    DiagnoseIn,
+    DiagnoseOut,
+    HasilOut,
+    KontakOut,
+    KrisisOut,
+    RekomendasiOut,
+)
+from calmify.engine import jalankan_diagnosa
+from calmify.kb import KnowledgeBase
 
 router = APIRouter(prefix="/api/assessment", tags=["assessment"])
 
@@ -26,8 +33,9 @@ def diagnose(body: DiagnoseIn, kb: Annotated[KnowledgeBase, Depends(get_kb)]) ->
             raise HTTPException(404, f"Kategori '{body.kategori}' tidak ditemukan")
         scope = [d.kode for d in kb.diagnoses_in(body.kategori)]
 
+    hasil_mentah = jalankan_diagnosa(kb, body.jawaban, scope)
     hasil = []
-    for h in jalankan_diagnosa(kb, body.jawaban, scope):
+    for h in hasil_mentah:
         d = kb.diagnoses[h.kode]
         hasil.append(
             HasilOut(
@@ -41,4 +49,12 @@ def diagnose(body: DiagnoseIn, kb: Annotated[KnowledgeBase, Depends(get_kb)]) ->
                 status_verifikasi=d.status_verifikasi,
             )
         )
-    return DiagnoseOut(hasil=hasil)
+
+    krisis = None
+    if any(h.kode == "P12" for h in hasil_mentah):
+        p12 = kb.diagnoses["P12"]
+        krisis = KrisisOut(
+            diagnosa="P12",
+            kontak=[KontakOut(**k.model_dump()) for k in p12.rekomendasi.hubungi],
+        )
+    return DiagnoseOut(hasil=hasil, krisis=krisis)

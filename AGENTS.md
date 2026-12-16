@@ -1,6 +1,6 @@
-# CERNA — panduan untuk AI agent
+# Calmify — panduan untuk AI agent
 
-CERNA adalah sistem pakar (Certainty Factor) untuk **screening awal kesehatan mental** dalam bahasa Indonesia. Hasilnya
+Calmify adalah sistem pakar (Certainty Factor) untuk **screening awal kesehatan mental** dalam bahasa Indonesia. Hasilnya
 bukan diagnosis medis. Repo ini adalah rebuild dari aplikasi Flask lama. Berkas ini dibaca otomatis oleh opencode, Zed,
 Antigravity, dan (lewat `CLAUDE.md`) Claude Code.
 
@@ -33,7 +33,7 @@ Antigravity, dan (lewat `CLAUDE.md`) Claude Code.
 uv sync                                   # pasang dependensi sesuai uv.lock
 uv run pytest                             # semua tes
 uv run ruff check . && uv run ruff format --check .
-uv run uvicorn cerna.api.app:app --reload # http://127.0.0.1:8000  (docs: /docs)
+uv run uvicorn calmify.api.app:app --reload # http://127.0.0.1:8000  (docs: /docs)
 
 # Frontend (dari frontend/)
 npm install
@@ -47,7 +47,7 @@ python scripts/sync_agent_skills.py              # untuk Claude Code: buat .clau
 
 ## Peta repo
 
-`backend/src/cerna/{kb,engine,nlp,safety,dialog,api,config.py}` · `frontend/src/features/<fitur>/` · `data/{kb,nlp}/` ·
+`backend/src/calmify/{kb,engine,nlp,safety,dialog,api,config.py}` · `frontend/src/features/<fitur>/` · `data/{kb,nlp}/` ·
 `.agents/{docs,skills}/` · `scripts/`. Router baru = satu berkas di `api/routers/`; halaman baru = satu folder di
 `frontend/src/features/`; keduanya terdaftar otomatis.
 

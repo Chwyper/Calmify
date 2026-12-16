@@ -1,6 +1,6 @@
-# CERNA — Konteks Proyek (Sistem Lama v2.0)
+# Calmify — Konteks Proyek (Sistem Lama CERNA v2.0)
 
-> **Fungsi dokumen ini:** menjelaskan proyek CERNA *yang sudah ada* secara lengkap, supaya manusia maupun AI agent yang bekerja di Project ini punya pemahaman yang sama sebelum melakukan rebuild.
+> **Fungsi dokumen ini:** menjelaskan sistem lama CERNA *yang sudah ada* secara lengkap, supaya manusia maupun AI agent yang bekerja di Project ini punya pemahaman yang sama sebelum melakukan rebuild.
 > **Bukan** PRD dan bukan rencana arsitektur baru. Keduanya dibuat terpisah (`PRD.md`, `architecture.md`, `task.md`).
 
 | Item | Isi |
@@ -514,10 +514,10 @@ Akibatnya, **isi DB berbeda dari `seed_data.py`** (khususnya kontak), dan seedin
 2. Frontend memakai **Vite + Tailwind CSS**.
 3. Python memakai **uv**.
 4. Ada **folder khusus AI agent** berisi skill dan dokumentasi (`PRD.md`, `architecture.md`, `task.md`) yang bisa dibaca Claude, opencode, Zed agent, dan Antigravity.
-5. **LLM dipakai untuk mengatasi typo pengguna**, dijalankan lewat **cloud dengan API key**. Syarat dan rancangannya ada di `CERNA_REBUILD_IMPROVEMENTS.md` (Bagian 0 dan I6).
+5. **LLM dipakai untuk mengatasi typo pengguna**, dijalankan lewat **cloud dengan API key**. Syarat dan rancangannya ada di `CALMIFY_REBUILD_IMPROVEMENTS.md` (Bagian 0 dan I6).
 6. **Sumber gejala dan diagnosa tetap bawaan** (12 diagnosa, 70 gejala, nilai `cf_pakar` apa adanya), tanpa menambahkan sumber baru.
 
-Usulan peningkatan sistem (mayor/minor, CF negatif, CF_user dinamis, dsb.) beserta hasil tinjauannya ada di `CERNA_REBUILD_IMPROVEMENTS.md`.
+Usulan peningkatan sistem (mayor/minor, CF negatif, CF_user dinamis, dsb.) beserta hasil tinjauannya ada di `CALMIFY_REBUILD_IMPROVEMENTS.md`.
 
 **Hal yang sebaiknya dipertahankan (nilai inti sistem lama):**
 
@@ -535,7 +535,7 @@ Usulan peningkatan sistem (mayor/minor, CF negatif, CF_user dinamis, dsb.) beser
 
 **Keputusan terbuka untuk tim (belum dijawab di arsip):**
 
-> Butir 1–7 di bawah masih terbuka. Keputusan terbuka yang lahir dari usulan peningkatan ada di Bagian 6 `CERNA_REBUILD_IMPROVEMENTS.md`.
+> Butir 1–7 di bawah masih terbuka. Keputusan terbuka yang lahir dari usulan peningkatan ada di Bagian 6 `CALMIFY_REBUILD_IMPROVEMENTS.md`.
 
 1. **Backend:** tetap Flask atau pindah (mis. FastAPI)? Vite hanya mengurus frontend, jadi harus ada API JSON yang jelas dan batas yang tegas antara frontend dan backend.
 2. **Algoritma:** implementasikan DFS/forward chaining secara nyata atau ubah klaimnya (Bagian 8.4)? Ini berdampak pada nilai tugas dan arsitektur engine.

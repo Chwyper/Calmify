@@ -6,7 +6,7 @@ Jika rumus sengaja diubah (T-031/T-032), perbarui tes ini DAN architecture.md, b
 
 import pytest
 
-from cerna.engine import jalankan_diagnosa
+from calmify.engine import jalankan_diagnosa
 
 P01_ALL = ["G01", "G02", "G03", "G04", "G09", "G10", "G11"]
 

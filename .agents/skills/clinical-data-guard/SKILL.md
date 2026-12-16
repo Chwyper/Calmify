@@ -1,11 +1,11 @@
 ---
 name: clinical-data-guard
-description: Baca SEBELUM mengubah atau menambah data klinis CERNA, yaitu apa pun di data/kb/ dan data/nlp/, nilai cf_pakar, tipe mayor/minor, ambang durasi, kontak darurat, teks rekomendasi, atau frasa krisis. Berisi aturan sumber bawaan (keputusan K2) dan jejak verifikasi. Gunakan juga saat diminta menambah diagnosa atau gejala baru.
+description: Baca SEBELUM mengubah atau menambah data klinis Calmify, yaitu apa pun di data/kb/ dan data/nlp/, nilai cf_pakar, tipe mayor/minor, ambang durasi, kontak darurat, teks rekomendasi, atau frasa krisis. Berisi aturan sumber bawaan (keputusan K2) dan jejak verifikasi. Gunakan juga saat diminta menambah diagnosa atau gejala baru.
 ---
 
 # Penjaga data klinis
 
-CERNA adalah alat screening kesehatan mental. Data klinis yang salah dapat merugikan pengguna, jadi data ini
+Calmify adalah alat screening kesehatan mental. Data klinis yang salah dapat merugikan pengguna, jadi data ini
 diperlakukan berbeda dari kode.
 
 ## Aturan keras

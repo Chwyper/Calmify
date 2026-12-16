@@ -65,6 +65,23 @@ def test_diagnose_rejects_bad_input_with_422(client):
     )
 
 
+def test_diagnose_flags_crisis_even_when_p12_is_not_first(client):
+    p01 = dict.fromkeys(["G01", "G02", "G03", "G04", "G09", "G10", "G11"], 0.8)
+    r = client.post("/api/assessment/diagnose", json={"jawaban": {**p01, "G71": 1.0}})
+    assert r.status_code == 200
+    body = r.json()
+    assert body["hasil"][0]["kode"] == "P01"
+    assert any(h["kode"] == "P12" for h in body["hasil"])
+    assert body["krisis"]["diagnosa"] == "P12"
+    assert body["krisis"]["kontak"][0]["siapa"].startswith("119")
+
+
+def test_diagnose_without_p12_symptom_has_no_crisis_marker(client):
+    r = client.post("/api/assessment/diagnose", json={"jawaban": {"G01": 1.0}})
+    assert r.status_code == 200
+    assert r.json()["krisis"] is None
+
+
 def test_diagnose_unknown_category_is_404(client):
     r = client.post("/api/assessment/diagnose", json={"jawaban": {"G01": 1.0}, "kategori": "nope"})
     assert r.status_code == 404

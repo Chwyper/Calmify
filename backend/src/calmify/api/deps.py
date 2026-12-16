@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from fastapi import Request
 
-from cerna.kb import KnowledgeBase
+from calmify.kb import KnowledgeBase
 
 
 def get_kb(request: Request) -> KnowledgeBase:

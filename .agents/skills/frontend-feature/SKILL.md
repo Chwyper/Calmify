@@ -1,6 +1,6 @@
 ---
 name: frontend-feature
-description: Cara menambah halaman atau fitur frontend CERNA (Vite, React, TypeScript, Tailwind v4) dengan rute otomatis per fitur, token desain, dan klien API. Gunakan sebelum membuat berkas di frontend/src/.
+description: Cara menambah halaman atau fitur frontend Calmify (Vite, React, TypeScript, Tailwind v4) dengan rute otomatis per fitur, token desain, dan klien API. Gunakan sebelum membuat berkas di frontend/src/.
 ---
 
 # Fitur frontend

@@ -6,7 +6,9 @@ import json
 from dataclasses import dataclass, field
 from pathlib import Path
 
-from cerna.kb.models import Diagnosa, KataKunciDiagnosa, Kategori
+from pydantic import BaseModel, ValidationError
+
+from calmify.kb.models import Diagnosa, KataKunciDiagnosa, Kategori
 
 
 class KBError(ValueError):
@@ -45,22 +47,31 @@ def _read(path: Path):
         raise KBError(f"Gagal membaca {path}: {exc}") from exc
 
 
-def load_kb(data_dir: Path, *, with_keywords: bool = True) -> KnowledgeBase:
+def _parse(model: type[BaseModel], data: object, path: Path):
+    try:
+        return model.model_validate(data)
+    except ValidationError as exc:
+        raise KBError(f"{path.name}: data tidak valid: {exc}") from exc
+
+
+def load_kb(data_dir: Path) -> KnowledgeBase:
     kb_dir = data_dir / "kb"
-    categories = {c["id"]: Kategori(**c) for c in _read(kb_dir / "categories.json")}
+    categories_path = kb_dir / "categories.json"
+    categories = {c["id"]: _parse(Kategori, c, categories_path) for c in _read(categories_path)}
 
     diagnoses: dict[str, Diagnosa] = {}
     for path in sorted((kb_dir / "diagnoses").glob("P*.json")):
-        d = Diagnosa(**_read(path))
+        d = _parse(Diagnosa, _read(path), path)
         if path.stem != d.kode:
             raise KBError(f"{path.name}: nama berkas harus sama dengan kode '{d.kode}'")
         diagnoses[d.kode] = d
 
     keywords: dict[str, KataKunciDiagnosa] = {}
-    if with_keywords:
-        for path in sorted((data_dir / "nlp" / "keywords").glob("P*.json")):
-            k = KataKunciDiagnosa(**_read(path))
-            keywords[k.diagnosa] = k
+    for path in sorted((data_dir / "nlp" / "keywords").glob("P*.json")):
+        k = _parse(KataKunciDiagnosa, _read(path), path)
+        if path.stem != k.diagnosa:
+            raise KBError(f"{path.name}: nama berkas harus sama dengan diagnosa '{k.diagnosa}'")
+        keywords[k.diagnosa] = k
 
     kb = KnowledgeBase(categories=categories, diagnoses=diagnoses, keywords=keywords)
     validate(kb)
@@ -82,6 +93,10 @@ def validate(kb: KnowledgeBase) -> None:
                 errors.append(
                     f"{g.kode}: nama gejala berbeda antar diagnosa ('{names[g.kode]}' vs '{g.nama}')"
                 )
+            if g.cf_pakar <= 0:
+                errors.append(
+                    f"{d.kode}/{g.kode}: cf_pakar harus > 0 (bukti negatif belum diimplementasikan, T-032)"
+                )
         mayor = sum(1 for g in d.gejala if g.tipe == "mayor")
         if d.min_mayor is not None and d.min_mayor > mayor:
             errors.append(
@@ -96,6 +111,9 @@ def validate(kb: KnowledgeBase) -> None:
         for g in kw.gejala:
             if g not in valid:
                 errors.append(f"keywords/{code}.json: gejala {g} bukan milik {code}")
+
+    for code in sorted(set(kb.diagnoses) - set(kb.keywords)):
+        errors.append(f"keywords/{code}.json: tidak ada")
 
     if errors:
         raise KBError("KB tidak valid:\n- " + "\n- ".join(errors))

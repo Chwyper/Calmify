@@ -1,6 +1,6 @@
 ---
 name: nlp-keywords
-description: Menambah, mengubah, atau membersihkan kata kunci NLP chatbot CERNA (data/nlp/keywords/P01.json sampai P12.json), serta menambah skenario uji di backend/tests/data/nlp_scenarios.json. Gunakan saat memperbaiki false positive atau false negative deteksi gejala.
+description: Menambah, mengubah, atau membersihkan kata kunci NLP chatbot Calmify (data/nlp/keywords/P01.json sampai P12.json), serta menambah skenario uji di backend/tests/data/nlp_scenarios.json. Gunakan saat memperbaiki false positive atau false negative deteksi gejala.
 ---
 
 # Kata kunci NLP

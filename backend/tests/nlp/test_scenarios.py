@@ -9,7 +9,7 @@ from pathlib import Path
 
 import pytest
 
-from cerna.nlp import LexiconExtractor
+from calmify.nlp import LexiconExtractor
 
 SCENARIOS = json.loads(
     (Path(__file__).parent.parent / "data" / "nlp_scenarios.json").read_text(encoding="utf-8")

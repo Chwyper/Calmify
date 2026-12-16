@@ -6,15 +6,15 @@ from typing import Annotated
 
 from fastapi import APIRouter, Depends, HTTPException
 
-from cerna.api.deps import get_kb
-from cerna.api.schemas import (
+from calmify.api.deps import get_kb
+from calmify.api.schemas import (
     DiagnosaDetailOut,
     GejalaOut,
     KategoriOut,
     PertanyaanOut,
     RekomendasiOut,
 )
-from cerna.kb import KnowledgeBase
+from calmify.kb import KnowledgeBase
 
 router = APIRouter(prefix="/api", tags=["catalog"])
 KB = Annotated[KnowledgeBase, Depends(get_kb)]

@@ -1,4 +1,4 @@
-# CERNA — Arsitektur (rebuild)
+# Calmify — Arsitektur (rebuild)
 
 > Dokumen ini menjelaskan **bagaimana** sistem dibangun dan aturan yang menjaga kerja paralel. Kebutuhan ada di
 > `PRD.md`, daftar kerja di `task.md`. Bagian bertanda **[ada]** sudah diimplementasikan dan dites; **[rencana]**
@@ -46,7 +46,7 @@ AGENTS.md, CLAUDE.md             # pintu masuk AI agent (CLAUDE.md hanya "@AGENT
   skills/<nama>/SKILL.md                 # skill agent (sumber tunggal)
 backend/
   pyproject.toml, uv.lock
-  src/cerna/
+  src/calmify/
     config.py                    # satu-satunya pembaca environment variable
     kb/                          # models.py (skema), loader.py (muat + validasi)
     engine/                      # cf.py, inference.py (fungsi murni)
@@ -72,7 +72,7 @@ scripts/
 Aturan ini dites oleh `backend/tests/architecture/test_boundaries.py`. Menambah paket baru wajib menambah barisnya di
 tes **dan** di tabel ini.
 
-| Modul | Tanggung jawab | Boleh mengimpor modul cerna |
+| Modul | Tanggung jawab | Boleh mengimpor modul calmify |
 |---|---|---|
 | `kb` | Skema + pemuat + validator KB | — |
 | `safety` | Deteksi sinyal krisis, tanpa dependensi | — |
@@ -86,7 +86,7 @@ Aturan tambahan: `fastapi`/`starlette`/`uvicorn` hanya di `api`; logika bisnis t
 
 ## 5. Data dan skema KB v2 **[ada]**
 
-Skema di `backend/src/cerna/kb/models.py`. Nama berkas diagnosa **harus** sama dengan `kode`.
+Skema di `backend/src/calmify/kb/models.py`. Nama berkas diagnosa **harus** sama dengan `kode`.
 
 | Entitas | Field | Catatan |
 |---|---|---|
@@ -97,9 +97,12 @@ Skema di `backend/src/cerna/kb/models.py`. Nama berkas diagnosa **harus** sama d
 | Kata kunci | `diagnosa`, `gejala{G: [{kata, bobot (0,1], asal}]}` | `asal`: `inject1`, `inject2`, `slang`, `tidak_terlacak` (202 entri kandidat noise), `tim` (entri baru) |
 
 Validator (`kb.loader.validate`) menolak: kategori tidak dikenal, kode gejala ganda, nama gejala berbeda antar diagnosa,
-`min_mayor` > jumlah gejala mayor, nama berkas ≠ kode, kata kunci untuk gejala yang bukan milik diagnosanya.
+`min_mayor` > jumlah gejala mayor, nama berkas ≠ kode, kata kunci untuk gejala yang bukan milik diagnosanya,
+`cf_pakar` ≤ 0 (bukti negatif belum diimplementasikan), diagnosa tanpa berkas kata kunci, dan nama berkas kata kunci
+≠ `diagnosa`. Berkas yang tidak lolos skema pydantic dilaporkan sebagai `KBError` beserta nama berkasnya.
 
-Catatan keputusan K2: `durasi_min` dan `cf_pakar` negatif sudah ada di skema tetapi **belum dipakai**; T-041 menyelaraskannya.
+Catatan keputusan K2: `durasi_min` dan `cf_pakar` negatif sudah ada di skema tetapi **belum dipakai**; validator
+sementara menolak nilai ≤ 0 sampai T-032 (D-2) mengizinkan bukti negatif. T-041 menyelaraskan `durasi_min`.
 Sumber nilai: `seed_data.py` sistem lama; kontak diambil dari seed, bukan dari `cerna.db` (di DB lama kontak P12 salah, S1).
 
 ## 6. Mesin inferensi **[ada: perilaku lama]**
@@ -133,7 +136,7 @@ teks asli
 
 - `SymptomExtractor` (Protocol, `nlp/base.py`) **[ada]**: `extract(text) -> {kode_gejala: cf_user ∈ (0,1]}`.
   `LexiconExtractor` belum diport (T-010): phrase match berbatas kata, token + akar kata, exact lalu fuzzy (≥ 0,75),
-  negasi berbasis konteks. Daftar negasi/batas konteks ada di `reference/CERNA_PROJECT_CONTEXT.md` Bagian 9.
+  negasi berbasis konteks. Daftar negasi/batas konteks ada di `reference/CALMIFY_PROJECT_CONTEXT.md` Bagian 9.
 - `Normalizer` (Protocol baru, T-016): `normalize(text) -> str`. Implementasi `noop` (default dan fallback) dan `llm`.
 - **LLM (K1)** hanya untuk koreksi typo, **tidak** menentukan gejala/diagnosa (D-4). Syarat wajib: key di environment backend;
   opt-in pengguna; hanya pesan saat ini yang dikirim; tidak di-log; prompt tetap, teks pengguna diperlakukan sebagai data
@@ -144,7 +147,7 @@ teks asli
 
 ## 8. Dialog chatbot **[rencana, T-020]**
 
-Perilaku acuan = sistem lama (`reference/CERNA_PROJECT_CONTEXT.md` Bagian 10): sapaan/basa-basi, sinyal "selesai",
+Perilaku acuan = sistem lama (`reference/CALMIFY_PROJECT_CONTEXT.md` Bagian 10): sapaan/basa-basi, sinyal "selesai",
 memori gejala (CF maksimum), diagnosa top-1, verifikasi bila `keyakinan < 85` atau `gejala_cocok < 3` dengan maksimal
 2 pertanyaan, jawaban "ya" = CF 0,8. Perbaikan: memori dibersihkan setelah hasil final (N6).
 
@@ -165,7 +168,7 @@ Kontrak ada di `api/schemas.py`; dokumentasi interaktif di `/docs`, skema di `/o
 | GET | `/api/categories` | Kategori + `jumlah_pertanyaan` + daftar diagnosa | [ada] |
 | GET | `/api/categories/{id}/questions` | Gejala unik kategori, urut kode | [ada] |
 | GET | `/api/diagnoses/{kode}` | Detail diagnosa + rekomendasi + kontak | [ada] |
-| POST | `/api/assessment/diagnose` | `{jawaban:{G..: 0–1}, kategori?}` → hasil terurut; 422 untuk input tidak valid | [ada] |
+| POST | `/api/assessment/diagnose` | `{jawaban:{G..: 0–1}, kategori?}` → hasil terurut + `krisis` (kontak P12) bila P12 muncul, tanpa bergantung skor; 422 untuk input tidak valid | [ada] |
 | POST | `/api/chat` | Chatbot (sekarang 501) | [rencana] T-020 |
 | POST | `/api/chat/reset` | Reset topik | [rencana/usulan] |
 | — | `/api/admin/*` | Bentuk menunggu D-7 | [usulan] |
@@ -209,9 +212,9 @@ Tes memakai data asli di `data/` (bukan fixture palsu), sehingga perubahan data 
 
 | Variabel | Fungsi | Status |
 |---|---|---|
-| `CERNA_DATA_DIR` | Lokasi folder `data/` (dipakai tes) | [ada] |
-| `CERNA_LLM_PROVIDER`, `CERNA_LLM_MODEL`, `CERNA_LLM_API_KEY` | Normalizer LLM (K1) | [rencana] T-016, D-5 |
-| `CERNA_SESSION_SECRET` | Hanya bila D-8 memilih cookie sesi | [usulan] |
+| `CALMIFY_DATA_DIR` | Lokasi folder `data/` (dipakai tes) | [ada] |
+| `CALMIFY_LLM_PROVIDER`, `CALMIFY_LLM_MODEL`, `CALMIFY_LLM_API_KEY` | Normalizer LLM (K1) | [rencana] T-016, D-5 |
+| `CALMIFY_SESSION_SECRET` | Hanya bila D-8 memilih cookie sesi | [usulan] |
 
 Semua dibaca hanya di `config.py`. File `.env` di-gitignore; sediakan `.env.example` tanpa nilai rahasia saat T-016.
 

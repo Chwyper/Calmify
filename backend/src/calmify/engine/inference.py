@@ -10,8 +10,8 @@ from __future__ import annotations
 from collections.abc import Iterable, Mapping
 from dataclasses import dataclass
 
-from cerna.engine.cf import combine_positive
-from cerna.kb import KnowledgeBase
+from calmify.engine.cf import combine_positive
+from calmify.kb import KnowledgeBase
 
 
 @dataclass(frozen=True)

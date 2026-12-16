@@ -1,6 +1,6 @@
 ---
 name: kb-edit
-description: Cara menyunting Knowledge Base CERNA di data/kb/ (kategori, diagnosa, gejala, rekomendasi) dengan skema pydantic dan validator. Gunakan saat mengubah berkas P01.json sampai P12.json, categories.json, atau skema di backend/src/cerna/kb/models.py.
+description: Cara menyunting Knowledge Base Calmify di data/kb/ (kategori, diagnosa, gejala, rekomendasi) dengan skema pydantic dan validator. Gunakan saat mengubah berkas P01.json sampai P12.json, categories.json, atau skema di backend/src/calmify/kb/models.py.
 ---
 
 # Menyunting KB
@@ -12,7 +12,7 @@ data/kb/categories.json            # 6 kategori
 data/kb/diagnoses/P01.json … P12   # nama berkas HARUS sama dengan "kode" di dalamnya
 ```
 
-Skema ada di `backend/src/cerna/kb/models.py`; validasi semantik di `backend/src/cerna/kb/loader.py` (`validate`).
+Skema ada di `backend/src/calmify/kb/models.py`; validasi semantik di `backend/src/calmify/kb/loader.py` (`validate`).
 Server gagal start bila KB tidak valid, jadi kesalahan terlihat segera.
 
 ## Langkah

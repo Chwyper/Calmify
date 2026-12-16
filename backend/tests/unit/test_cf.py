@@ -2,7 +2,7 @@ import itertools
 
 import pytest
 
-from cerna.engine import combine_positive
+from calmify.engine import combine_positive
 
 
 def test_empty_is_zero():

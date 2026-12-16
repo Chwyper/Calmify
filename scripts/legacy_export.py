@@ -1,4 +1,4 @@
-"""Satu kali jalan: ekspor data CERNA lama (seed_data.py + cerna.db) ke berkas JSON v2.
+"""Satu kali jalan: ekspor data aplikasi Flask lama (seed_data.py + cerna.db) ke berkas JSON v2.
 
 Pemakaian:
     python scripts/legacy_export.py <path-repo-lama> [<path-repo-baru>]

@@ -1,8 +1,8 @@
-# CERNA — Backlog Peningkatan Rebuild (usulan pemilik + hasil tinjauan)
+# Calmify — Backlog Peningkatan Rebuild (usulan pemilik + hasil tinjauan)
 
-> **Fungsi dokumen ini:** mencatat sembilan usulan peningkatan sistem untuk rebuild, lalu membandingkannya dengan **kode dan data asli** yang sudah dianalisis di `CERNA_PROJECT_CONTEXT.md`. Setiap item memuat: apa yang benar, apa yang perlu dikoreksi, prasyarat, rancangan yang disarankan, dan kriteria selesai yang bisa diuji.
+> **Fungsi dokumen ini:** mencatat sembilan usulan peningkatan sistem untuk rebuild, lalu membandingkannya dengan **kode dan data asli** yang sudah dianalisis di `CALMIFY_PROJECT_CONTEXT.md`. Setiap item memuat: apa yang benar, apa yang perlu dikoreksi, prasyarat, rancangan yang disarankan, dan kriteria selesai yang bisa diuji.
 > **Bukan** PRD. Dokumen ini menjadi bahan baku untuk `PRD.md`, `architecture.md`, dan `task.md`.
-> Dokumen pendamping: `CERNA_PROJECT_CONTEXT.md` (kondisi sistem lama). Istilah dan kode temuan (S1–S5, N1–N8) mengacu ke dokumen itu.
+> Dokumen pendamping: `CALMIFY_PROJECT_CONTEXT.md` (kondisi sistem lama). Istilah dan kode temuan (S1–S5, N1–N8) mengacu ke dokumen itu.
 
 **Label yang dipakai:**
 

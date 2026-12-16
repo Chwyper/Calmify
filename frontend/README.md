@@ -1,4 +1,4 @@
-# CERNA Frontend
+# Calmify Frontend
 
 Vite + React + TypeScript + Tailwind CSS v4.
 

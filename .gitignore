@@ -14,7 +14,6 @@ frontend/dist/
 .env
 .env.*
 !.env.example
-baca.md
 # Database lama (KB sekarang berupa JSON di data/)
 *.db
 

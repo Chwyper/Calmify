@@ -4,9 +4,9 @@ from typing import Annotated
 
 from fastapi import APIRouter, Depends
 
-from cerna.api.deps import get_kb
-from cerna.api.schemas import HealthOut
-from cerna.kb import KnowledgeBase
+from calmify.api.deps import get_kb
+from calmify.api.schemas import HealthOut
+from calmify.kb import KnowledgeBase
 
 router = APIRouter(prefix="/api", tags=["health"])
 

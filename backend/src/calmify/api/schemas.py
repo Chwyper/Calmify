@@ -6,7 +6,7 @@ from typing import Annotated
 
 from pydantic import BaseModel, Field
 
-from cerna.kb.models import KODE_GEJALA, Status, Urgensi
+from calmify.kb.models import KODE_GEJALA, Status, Urgensi
 
 
 class KategoriOut(BaseModel):
@@ -27,6 +27,13 @@ class PertanyaanOut(BaseModel):
 class KontakOut(BaseModel):
     siapa: str
     alasan: str
+
+
+class KrisisOut(BaseModel):
+    """Penanda krisis independen dari skor: selalu ada bila P12 muncul di hasil."""
+
+    diagnosa: str
+    kontak: list[KontakOut]
 
 
 class RekomendasiOut(BaseModel):
@@ -74,6 +81,7 @@ class HasilOut(BaseModel):
 
 class DiagnoseOut(BaseModel):
     hasil: list[HasilOut]
+    krisis: KrisisOut | None = None
 
 
 class HealthOut(BaseModel):

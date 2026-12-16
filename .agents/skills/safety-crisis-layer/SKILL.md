@@ -1,6 +1,6 @@
 ---
 name: safety-crisis-layer
-description: Aturan dan alur kerja untuk lapisan keselamatan CERNA, yaitu deteksi krisis (backend/src/cerna/safety/), eskalasi ke kontak darurat P12, dan hal apa pun yang menyentuh risiko bunuh diri atau menyakiti diri. Gunakan untuk tugas T-001, T-002, T-003 atau saat mengubah urutan hasil, pemangkasan diagnosa, atau pesan hasil.
+description: Aturan dan alur kerja untuk lapisan keselamatan Calmify, yaitu deteksi krisis (backend/src/calmify/safety/), eskalasi ke kontak darurat P12, dan hal apa pun yang menyentuh risiko bunuh diri atau menyakiti diri. Gunakan untuk tugas T-001, T-002, T-003 atau saat mengubah urutan hasil, pemangkasan diagnosa, atau pesan hasil.
 ---
 
 # Lapisan keselamatan
@@ -28,6 +28,6 @@ eskalasi tanpa melihat skor (temuan S1–S5 di `.agents/docs/reference/`). Atura
 ## Alur untuk T-001
 
 1. Jalankan `uv run pytest tests/safety -q`; semua kasus xfail adalah target.
-2. Implementasikan `deteksi_krisis` di `safety/crisis.py` (modul ini tidak boleh mengimpor modul cerna lain).
+2. Implementasikan `deteksi_krisis` di `safety/crisis.py` (modul ini tidak boleh mengimpor modul calmify lain).
 3. Hapus marker `xfail` pada tes yang lulus (strict: tes yang tiba-tiba lulus akan gagal sampai marker dihapus).
 4. Tambahkan tes false positive (kalimat biasa yang tidak boleh memicu eskalasi), diajukan ke peninjau.

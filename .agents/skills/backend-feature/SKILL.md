@@ -1,6 +1,6 @@
 ---
 name: backend-feature
-description: Cara menambah fitur backend CERNA (FastAPI) dengan batas modul yang dijaga tes, yaitu endpoint baru, logika engine, NLP, dialog, atau safety. Gunakan sebelum membuat berkas baru di backend/src/cerna/ atau mengubah kontrak API.
+description: Cara menambah fitur backend Calmify (FastAPI) dengan batas modul yang dijaga tes, yaitu endpoint baru, logika engine, NLP, dialog, atau safety. Gunakan sebelum membuat berkas baru di backend/src/calmify/ atau mengubah kontrak API.
 ---
 
 # Fitur backend
@@ -11,7 +11,7 @@ Stack: Python 3.12+, FastAPI, Pydantic v2, dikelola **uv**. Semua perintah dari 
 
 | Modul | Boleh mengimpor |
 |---|---|
-| `kb`, `safety`, `config` | tidak ada modul cerna lain |
+| `kb`, `safety`, `config` | tidak ada modul calmify lain |
 | `engine`, `nlp` | `kb` |
 | `dialog` | `engine`, `nlp`, `safety`, `kb` |
 | `api` | semuanya |
@@ -21,7 +21,7 @@ router hanya menerjemahkan HTTP ke pemanggilan fungsi itu.
 
 ## Menambah endpoint
 
-1. Buat **satu berkas** `src/cerna/api/routers/<nama>.py` yang mengekspos `router = APIRouter(prefix="/api/...")`.
+1. Buat **satu berkas** `src/calmify/api/routers/<nama>.py` yang mengekspos `router = APIRouter(prefix="/api/...")`.
    Router ditemukan otomatis; jangan mengedit `app.py`.
 2. Model request/response ditaruh di `api/schemas.py` (kontrak OpenAPI → tipe TypeScript).
 3. Validasi input lewat Pydantic; kembalikan 4xx yang jelas, jangan 500.

@@ -4,8 +4,8 @@ from pathlib import Path
 
 import pytest
 
-from cerna import config
-from cerna.kb import KBError, load_kb
+from calmify import config
+from calmify.kb import KBError, load_kb
 
 
 def test_counts_match_legacy(kb):
@@ -107,4 +107,29 @@ def test_keyword_for_foreign_symptom_is_rejected(data_copy):
         lambda o: o["gejala"].update(G71=[{"kata": "x", "bobot": 0.5, "asal": "t"}]),
     )
     with pytest.raises(KBError, match="bukan milik P01"):
+        load_kb(data_copy)
+
+
+@pytest.mark.parametrize("nilai", [0.0, -0.5])
+def test_non_positive_expert_weight_is_rejected(data_copy, nilai):
+    _edit(data_copy / "kb/diagnoses/P01.json", lambda o: o["gejala"][0].update(cf_pakar=nilai))
+    with pytest.raises(KBError, match="cf_pakar harus > 0"):
+        load_kb(data_copy)
+
+
+def test_invalid_field_type_names_the_file(data_copy):
+    _edit(data_copy / "kb/diagnoses/P03.json", lambda o: o["gejala"][0].update(cf_pakar="abc"))
+    with pytest.raises(KBError, match="P03.json"):
+        load_kb(data_copy)
+
+
+def test_keyword_filename_must_match_diagnosa(data_copy):
+    (data_copy / "nlp/keywords/P01.json").rename(data_copy / "nlp/keywords/P99.json")
+    with pytest.raises(KBError, match="nama berkas harus sama dengan diagnosa"):
+        load_kb(data_copy)
+
+
+def test_missing_keyword_file_is_rejected(data_copy):
+    (data_copy / "nlp/keywords/P01.json").unlink()
+    with pytest.raises(KBError, match="keywords/P01.json"):
         load_kb(data_copy)

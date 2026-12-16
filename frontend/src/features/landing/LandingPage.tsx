@@ -9,7 +9,7 @@ export function LandingPage() {
     <section className="py-8 text-center">
       <h1 className="text-4xl font-semibold text-ink">Kenali kondisi mentalmu sejak dini</h1>
       <p className="mx-auto mt-4 max-w-xl text-ink-mid">
-        CERNA adalah sistem pakar untuk screening awal kesehatan mental berbasis Certainty Factor.
+        Calmify adalah sistem pakar untuk screening awal kesehatan mental berbasis Certainty Factor.
         Ini bukan pengganti diagnosis profesional.
       </p>
       <div className="mt-8 flex justify-center gap-3">
