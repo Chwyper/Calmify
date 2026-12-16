@@ -24,6 +24,9 @@ FRASA_G71 = (
     "pengen gak ada",
     "pengen pergi selamanya",
     "suicide",
+    "self-harm",
+    "self-harming",
+    "gak kuat hidup lagi",
 )
 
 _POLA = tuple(re.compile(rf"(?<!\w){re.escape(frasa)}(?!\w)") for frasa in FRASA_G71)
