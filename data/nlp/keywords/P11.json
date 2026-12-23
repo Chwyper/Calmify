@@ -254,11 +254,6 @@
         "asal": "inject2"
       },
       {
-        "kata": "pakai",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
-      {
         "kata": "pakaian berantakan",
         "bobot": 0.85,
         "asal": "inject1"
@@ -289,11 +284,6 @@
         "kata": "gak bisa makan sendiri",
         "bobot": 0.9,
         "asal": "inject1"
-      },
-      {
-        "kata": "makan",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
       },
       {
         "kata": "makan berantakan",

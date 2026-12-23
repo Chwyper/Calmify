@@ -3,16 +3,6 @@
   "gejala": {
     "G22": [
       {
-        "kata": "akibat",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
-      {
-        "kata": "amputas",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
-      {
         "kata": "amputasi",
         "bobot": 0.95,
         "asal": "inject1"
@@ -55,19 +45,9 @@
     ],
     "G23": [
       {
-        "kata": "anggota",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
-      {
         "kata": "bekas operasi",
         "bobot": 0.8,
         "asal": "inject1"
-      },
-      {
-        "kata": "bentuk",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
       },
       {
         "kata": "bentuk tubuh berubah",
@@ -90,11 +70,6 @@
         "asal": "inject1"
       },
       {
-        "kata": "fungs",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
-      {
         "kata": "kendor",
         "bobot": 0.85,
         "asal": "inject2"
@@ -108,11 +83,6 @@
         "kata": "melar",
         "bobot": 0.85,
         "asal": "inject2"
-      },
-      {
-        "kata": "ubah",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
       }
     ],
     "G24": [
@@ -527,11 +497,6 @@
         "kata": "ragu",
         "bobot": 0.85,
         "asal": "inject2"
-      },
-      {
-        "kata": "sulit",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
       },
       {
         "kata": "susah ambil keputusan",

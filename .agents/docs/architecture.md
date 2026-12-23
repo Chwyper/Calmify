@@ -94,7 +94,7 @@ Skema di `backend/src/calmify/kb/models.py`. Nama berkas diagnosa **harus** sama
 | Diagnosa | `kode` (`P\d{2}`), `nama`, `kategori`, `kerangka_acuan`, `deskripsi`, `urgensi` (`low/medium/high/critical`), `kritis`, `min_mayor`, `rekomendasi`, `gejala[]`, `sumber`, `status_verifikasi` | `kritis=true` = tidak boleh dipangkas (P12) |
 | Rekomendasi | `ringkas`, `detail[]`, `hubungi[{siapa, alasan}]` | Teks bawaan sistem lama |
 | Gejala (relasi) | `kode` (`G\d{2}`), `nama`, `cf_pakar` (−1..1), `tipe` (`mayor/minor/belum_ditentukan`), `sumber`, `status_verifikasi` | Bawaan: `tipe=belum_ditentukan`, `status=belum_tervalidasi` |
-| Kata kunci | `diagnosa`, `gejala{G: [{kata, bobot (0,1], asal}]}` | `asal`: `inject1`, `inject2`, `slang`, `tidak_terlacak` (157 entri sisa setelah T-014), `tim` (entri baru) |
+| Kata kunci | `diagnosa`, `gejala{G: [{kata, bobot (0,1], asal}]}` | `asal`: `inject1`, `inject2`, `slang`, `tidak_terlacak` (99 entri sisa setelah T-014 tahap 2), `tim` (entri baru) |
 
 Validator (`kb.loader.validate`) menolak: kategori tidak dikenal, kode gejala ganda, nama gejala berbeda antar diagnosa,
 `min_mayor` > jumlah gejala mayor, nama berkas ≠ kode, kata kunci untuk gejala yang bukan milik diagnosanya,
