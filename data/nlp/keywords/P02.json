@@ -162,11 +162,6 @@
     ],
     "G14": [
       {
-        "kata": "aktivitas",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
-      {
         "kata": "bete",
         "bobot": 0.75,
         "asal": "inject1"
@@ -388,11 +383,6 @@
         "asal": "inject2"
       },
       {
-        "kata": "car",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
-      {
         "kata": "cuek",
         "bobot": 0.85,
         "asal": "inject2"
@@ -463,11 +453,6 @@
         "kata": "pasif",
         "bobot": 0.8,
         "asal": "inject1"
-      },
-      {
-        "kata": "putus",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
       },
       {
         "kata": "terima aja",
@@ -639,27 +624,12 @@
         "asal": "inject2"
       },
       {
-        "kata": "orang",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
-      {
         "kata": "sensitif",
         "bobot": 0.75,
         "asal": "inject1"
-      },
-      {
-        "kata": "serta",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
       }
     ],
     "G21": [
-      {
-        "kata": "dapat",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
       {
         "kata": "gagal",
         "bobot": 0.8,

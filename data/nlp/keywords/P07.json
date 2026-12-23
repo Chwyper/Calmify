@@ -3,11 +3,6 @@
   "gejala": {
     "G49": [
       {
-        "kata": "besar",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
-      {
         "kata": "curiga",
         "bobot": 0.8,
         "asal": "tidak_terlacak"
@@ -78,16 +73,6 @@
         "asal": "tidak_terlacak"
       },
       {
-        "kata": "sua",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
-      {
-        "kata": "yakin",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
-      {
         "kata": "yakin hal absurd",
         "bobot": 0.85,
         "asal": "slang"
@@ -145,11 +130,6 @@
         "asal": "slang"
       },
       {
-        "kata": "orang",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
-      {
         "kata": "paranoid",
         "bobot": 0.9,
         "asal": "inject1"
@@ -175,11 +155,6 @@
         "kata": "bawel",
         "bobot": 0.85,
         "asal": "inject2"
-      },
-      {
-        "kata": "bicara",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
       },
       {
         "kata": "cerewet",
@@ -292,11 +267,6 @@
         "kata": "seram",
         "bobot": 0.85,
         "asal": "inject2"
-      },
-      {
-        "kata": "sua",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
       },
       {
         "kata": "tegang",

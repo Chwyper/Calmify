@@ -100,11 +100,6 @@
         "asal": "inject1"
       },
       {
-        "kata": "orang",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
-      {
         "kata": "rusak",
         "bobot": 0.8,
         "asal": "tidak_terlacak"
@@ -222,11 +217,6 @@
         "kata": "tegang banget",
         "bobot": 0.85,
         "asal": "inject1"
-      },
-      {
-        "kata": "tubuh",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
       }
     ]
   }

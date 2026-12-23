@@ -12,7 +12,7 @@ def test_counts_match_legacy(kb):
     assert len(kb.categories) == 6
     assert len(kb.diagnoses) == 12
     assert len(kb.gejala_names) == 70
-    assert sum(len(v) for k in kb.keywords.values() for v in k.gejala.values()) == 925
+    assert sum(len(v) for k in kb.keywords.values() for v in k.gejala.values()) == 880
 
 
 def test_question_counts_per_category(kb):

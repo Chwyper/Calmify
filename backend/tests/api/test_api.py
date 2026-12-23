@@ -1,7 +1,7 @@
 def test_health(client):
     r = client.get("/api/health")
     assert r.status_code == 200
-    assert r.json() == {"status": "ok", "diagnosa": 12, "gejala": 70, "kata_kunci": 925}
+    assert r.json() == {"status": "ok", "diagnosa": 12, "gejala": 70, "kata_kunci": 880}
 
 
 def test_categories(client):

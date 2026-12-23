@@ -18,11 +18,6 @@
         "asal": "slang"
       },
       {
-        "kata": "bisi",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
-      {
         "kata": "bisikan",
         "bobot": 0.85,
         "asal": "inject2"
@@ -176,11 +171,6 @@
       }
     ],
     "G45": [
-      {
-        "kata": "bicara",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
       {
         "kata": "bicara sendiri",
         "bobot": 0.95,

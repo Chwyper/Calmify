@@ -122,11 +122,6 @@
     ],
     "G38": [
       {
-        "kata": "bicara",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
-      {
         "kata": "bisu",
         "bobot": 0.85,
         "asal": "inject2"
@@ -334,11 +329,6 @@
       }
     ],
     "G42": [
-      {
-        "kata": "aktivitas",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
       {
         "kata": "burnout",
         "bobot": 0.85,

@@ -48,11 +48,6 @@
         "asal": "tidak_terlacak"
       },
       {
-        "kata": "tubuh",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
-      {
         "kata": "tubuh tidak utuh",
         "bobot": 0.85,
         "asal": "inject1"
@@ -115,22 +110,12 @@
         "asal": "inject2"
       },
       {
-        "kata": "tubuh",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
-      {
         "kata": "ubah",
         "bobot": 0.8,
         "asal": "tidak_terlacak"
       }
     ],
     "G24": [
-      {
-        "kata": "amer",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
       {
         "kata": "insecure fisik",
         "bobot": 0.85,
@@ -145,11 +130,6 @@
         "kata": "malu sama tubuh",
         "bobot": 0.9,
         "asal": "inject1"
-      },
-      {
-        "kata": "masa",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
       },
       {
         "kata": "minder",
@@ -180,11 +160,6 @@
         "kata": "sengaja pamer luka",
         "bobot": 0.7,
         "asal": "inject1"
-      },
-      {
-        "kata": "tubuh",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
       }
     ],
     "G25": [
@@ -225,11 +200,6 @@
       },
       {
         "kata": "tolak",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
-      {
-        "kata": "tubuh",
         "bobot": 0.8,
         "asal": "tidak_terlacak"
       }
@@ -279,19 +249,9 @@
         "kata": "trauma",
         "bobot": 0.85,
         "asal": "inject2"
-      },
-      {
-        "kata": "tubuh",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
       }
     ],
     "G27": [
-      {
-        "kata": "aktivitas",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
       {
         "kata": "ansos",
         "bobot": 0.85,
@@ -440,19 +400,9 @@
         "asal": "inject2"
       },
       {
-        "kata": "rsa",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
-      {
         "kata": "salah",
         "bobot": 0.85,
         "asal": "inject2"
-      },
-      {
-        "kata": "tubuh",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
       }
     ],
     "G30": [
@@ -559,11 +509,6 @@
         "asal": "slang"
       },
       {
-        "kata": "har",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
-      {
         "kata": "labil",
         "bobot": 0.85,
         "asal": "inject2"
@@ -577,11 +522,6 @@
         "kata": "overthinking",
         "bobot": 0.8,
         "asal": "inject1"
-      },
-      {
-        "kata": "putus",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
       },
       {
         "kata": "ragu",

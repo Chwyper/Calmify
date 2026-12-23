@@ -95,11 +95,6 @@
         "asal": "inject1"
       },
       {
-        "kata": "dak",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
-      {
         "kata": "gak jaga kebersihan",
         "bobot": 0.85,
         "asal": "inject1"
@@ -272,16 +267,6 @@
         "kata": "penampilan acak-acakan",
         "bobot": 0.85,
         "asal": "inject1"
-      },
-      {
-        "kata": "rap",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
-      {
-        "kata": "sua",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
       }
     ],
     "G70": [

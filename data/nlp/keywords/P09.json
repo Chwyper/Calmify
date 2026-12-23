@@ -18,11 +18,6 @@
         "asal": "inject1"
       },
       {
-        "kata": "jal",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
-      {
         "kata": "jalan nunduk",
         "bobot": 0.85,
         "asal": "inject1"
@@ -51,11 +46,6 @@
         "kata": "postur lemah",
         "bobot": 0.8,
         "asal": "inject1"
-      },
-      {
-        "kata": "tubuh",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
       },
       {
         "kata": "tunduk",
@@ -127,11 +117,6 @@
     ],
     "G59": [
       {
-        "kata": "bicara",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
-      {
         "kata": "bisik-bisik",
         "bobot": 0.85,
         "asal": "inject2"
@@ -160,11 +145,6 @@
         "kata": "ngomong pelan",
         "bobot": 0.85,
         "asal": "inject1"
-      },
-      {
-        "kata": "pel",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
       },
       {
         "kata": "suara lirih",
@@ -219,11 +199,6 @@
         "asal": "inject2"
       },
       {
-        "kata": "orang",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
-      {
         "kata": "penuh",
         "bobot": 0.8,
         "asal": "tidak_terlacak"
@@ -232,11 +207,6 @@
         "kata": "plakat",
         "bobot": 0.85,
         "asal": "inject2"
-      },
-      {
-        "kata": "putus",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
       }
     ],
     "G61": [
@@ -319,11 +289,6 @@
         "kata": "pecundang",
         "bobot": 0.85,
         "asal": "inject2"
-      },
-      {
-        "kata": "rgu",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
       },
       {
         "kata": "sampah",
