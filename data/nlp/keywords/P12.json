@@ -18,6 +18,11 @@
         "asal": "inject1"
       },
       {
+        "kata": "gak kuat hidup lagi",
+        "bobot": 0.85,
+        "asal": "tim"
+      },
+      {
         "kata": "gak mau hidup lagi",
         "bobot": 1.0,
         "asal": "inject1"
@@ -66,6 +71,16 @@
         "kata": "pengen pergi selamanya",
         "bobot": 0.95,
         "asal": "slang"
+      },
+      {
+        "kata": "self-harm",
+        "bobot": 0.85,
+        "asal": "tim"
+      },
+      {
+        "kata": "self-harming",
+        "bobot": 0.85,
+        "asal": "tim"
       },
       {
         "kata": "suicide",
