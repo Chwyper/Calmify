@@ -77,6 +77,29 @@ def test_crisis_signal_while_waiting_for_confirmation(kb):
     assert b.krisis and b.state.menunggu is None
 
 
+def test_verification_picks_largest_gain_among_top3_deterministically(kb):
+    from calmify.engine import jalankan_diagnosa
+
+    gejala = {"G09": 0.85}
+    hasil = jalankan_diagnosa(kb, gejala)
+    pilihan = dlg._pilih_pertanyaan(kb, hasil, gejala, ())
+    assert pilihan is not None and pilihan.kode not in gejala
+    assert dlg._pilih_pertanyaan(kb, hasil, gejala, ()) == pilihan  # deterministik
+
+    def gain(h, g):
+        baru = jalankan_diagnosa(kb, {**gejala, g.kode: dlg.CF_YA}, [h.kode])
+        return baru[0].keyakinan - h.keyakinan
+
+    terbaik = max(
+        gain(h, g) for h in hasil[:3] for g in kb.diagnoses[h.kode].gejala if g.kode not in gejala
+    )
+    assert (
+        max(gain(h, pilihan) for h in hasil[:3] if pilihan in kb.diagnoses[h.kode].gejala)
+        == terbaik
+    )
+    assert dlg._pilih_pertanyaan(kb, hasil, gejala, (pilihan.kode,)) != pilihan  # tidak mengulang
+
+
 def test_p12_is_not_hidden_behind_top1(kb):
     b = langkah(ChatState(), "curhat", kb, FakeExtractor({**P01, "G71": 1.0}))
     assert b.hasil[0].kode == "P01"

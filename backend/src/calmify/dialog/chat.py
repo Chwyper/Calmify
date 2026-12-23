@@ -86,6 +86,25 @@ def _final(hasil: list[HasilDiagnosa], krisis: bool) -> Balasan:
     return Balasan(teks, ChatState(), tuple(tampil), krisis)  # N6: memori dikosongkan
 
 
+def _pilih_pertanyaan(
+    kb: KnowledgeBase,
+    hasil: list[HasilDiagnosa],
+    gejala: dict[str, float],
+    ditanya: tuple[str, ...],
+):
+    """T-021: gejala belum diketahui dengan kenaikan keyakinan terbesar bagi 3 kandidat teratas (I7)."""
+    terbaik, gain_terbaik = None, 0.0
+    for h in hasil[:3]:
+        for g in kb.diagnoses[h.kode].gejala:
+            if g.kode in gejala or g.kode in ditanya:
+                continue
+            baru = jalankan_diagnosa(kb, {**gejala, g.kode: CF_YA}, [h.kode])
+            gain = baru[0].keyakinan - h.keyakinan
+            if gain > gain_terbaik:  # strict: seri dimenangkan urutan peringkat, lalu urutan gejala
+                terbaik, gain_terbaik = g, gain
+    return terbaik
+
+
 def langkah(
     state: ChatState, pesan: str, kb: KnowledgeBase, extractor: SymptomExtractor
 ) -> Balasan:
@@ -125,14 +144,7 @@ def langkah(
     top = hasil[0]
     perlu_tanya = top.keyakinan < AMBANG_KEYAKINAN or top.gejala_cocok < MIN_COCOK
     if perlu_tanya and not sinyal and not selesai and state.jumlah_verifikasi < MAKS_VERIFIKASI:
-        kandidat = next(
-            (
-                g
-                for g in kb.diagnoses[top.kode].gejala
-                if g.kode not in gejala and g.kode not in state.sudah_ditanya
-            ),
-            None,
-        )
+        kandidat = _pilih_pertanyaan(kb, hasil, gejala, state.sudah_ditanya)
         if kandidat:
             tanya = ChatState(
                 gejala,

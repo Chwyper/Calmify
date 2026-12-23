@@ -52,7 +52,7 @@ target kerja.
 | ID | Status | Tugas | Owner | Bergantung | Selesai bila |
 |---|---|---|---|---|---|
 | T-020 | [x] | State machine chatbot + `/api/chat` + `/api/chat/reset` (port perilaku lama; perbaiki N6 memori setelah hasil final) | | T-010, T-001, D-8 | Tes dialog tanpa HTTP + tes API; tes 501 diganti |
-| T-021 | [ ] | Pertanyaan verifikasi aktif: pilih gejala dengan potensi kenaikan skor terbesar bagi 2–3 kandidat teratas (I7 jalur 2) | | T-020, T-030 | Pemilihan deterministik; tidak menanyakan gejala yang sudah ada; batas pertanyaan |
+| T-021 | [x] | Pertanyaan verifikasi aktif: pilih gejala dengan potensi kenaikan skor terbesar bagi 2–3 kandidat teratas (I7 jalur 2) | | T-020, T-030 | Pemilihan deterministik; tidak menanyakan gejala yang sudah ada; batas pertanyaan |
 
 ## Engine (`engine`)
 
