@@ -42,6 +42,16 @@ class LexiconExtractor:
 
         self._negasi = {w.lower() for w in kb.nlp_rules.negasi}
         self._batas_konteks = {w.lower() for w in kb.nlp_rules.batas_konteks}
+        self._intensitas_default = kb.nlp_rules.intensitas_default
+        # sertakan bentuk hasil saka.normalize (mis. "terus-menerus" -> "terus - menerus")
+        self._modifier_patterns = [
+            (re.compile(rf"(?<!\w){re.escape(varian)}(?!\w)"), nilai)
+            for frasa, nilai in sorted(
+                kb.nlp_rules.modifier_intensitas.items(),
+                key=lambda kv: -len(kv[0]),
+            )
+            for varian in dict.fromkeys((frasa.lower(), saka.normalize(frasa.lower())))
+        ]
         self._stopwords = {w.lower() for w in saka.get_stopwords("id")}
 
         self._all_entries: list[tuple[str, str, float, re.Pattern[str]]] = []
@@ -90,6 +100,23 @@ class LexiconExtractor:
                 return True
         return False
 
+    def _intensitas_klausa(self, teks: str, pos: int) -> float:
+        """Skala intensitas (T-015, D-3) dalam klausa yang memuat `pos`; default bila tidak ada modifier."""
+        if not self._modifier_patterns:
+            return self._intensitas_default
+        mulai, akhir = 0, len(teks)
+        for m in re.finditer(r"[.,?!;]|[^\s.,?!;]+", teks):
+            if m.group(0) not in self._batas_konteks:
+                continue
+            if m.end() <= pos:
+                mulai = m.end()
+            elif m.start() >= pos:
+                akhir = m.start()
+                break
+        klausa = teks[mulai:akhir]
+        cocok = [nilai for pola, nilai in self._modifier_patterns if pola.search(klausa)]
+        return max(cocok) if cocok else self._intensitas_default
+
     def extract(self, text: str) -> dict[str, float]:
         """Ekstrak kode gejala dan CF_user dari teks bebas bahasa Indonesia."""
         if not text or not text.strip():
@@ -107,7 +134,8 @@ class LexiconExtractor:
         for kode, _kata, bobot, pattern in self._all_entries:
             for match in pattern.finditer(teks_norm):
                 if not self._is_negated_in_context(teks_norm, match.start()):
-                    detected[kode] = max(detected.get(kode, 0.0), bobot)
+                    cf = round(bobot * self._intensitas_klausa(teks_norm, match.start()), 4)
+                    detected[kode] = max(detected.get(kode, 0.0), cf)
 
         # Tahap B: per token (stopword, akar kata, exact lalu fuzzy)
         tokens = saka.tokenize(teks_norm)
@@ -126,6 +154,7 @@ class LexiconExtractor:
             if self._is_negated_in_context(teks_norm, pos):
                 continue
 
+            intensitas = self._intensitas_klausa(teks_norm, pos)
             analysis = saka.analyze(tok)
             akar = (analysis.get("root") if isinstance(analysis, dict) else None) or tok
 
@@ -135,7 +164,8 @@ class LexiconExtractor:
                 if hits:
                     matched_exact = True
                     for kode, bobot in hits:
-                        detected[kode] = max(detected.get(kode, 0.0), bobot)
+                        cf = round(bobot * intensitas, 4)
+                        detected[kode] = max(detected.get(kode, 0.0), cf)
 
             if matched_exact:
                 continue
@@ -144,6 +174,7 @@ class LexiconExtractor:
                 for kode, kata, bobot in self._single_word_entries:
                     ratio = SequenceMatcher(None, tok, kata).ratio()
                     if ratio >= _FUZZY_THRESHOLD:
-                        detected[kode] = max(detected.get(kode, 0.0), bobot * ratio)
+                        cf = round(bobot * ratio * intensitas, 4)
+                        detected[kode] = max(detected.get(kode, 0.0), cf)
 
         return detected

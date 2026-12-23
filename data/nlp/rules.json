@@ -34,5 +34,34 @@
     "namun",
     "sedangkan",
     "meskipun"
-  ]
+  ],
+  "intensitas_default": 0.6,
+  "modifier_intensitas": {
+    "kadang": 0.4,
+    "kadang-kadang": 0.4,
+    "terkadang": 0.4,
+    "sesekali": 0.4,
+    "jarang": 0.4,
+    "agak": 0.4,
+    "sedikit": 0.4,
+    "cukup": 0.6,
+    "sering": 0.6,
+    "lumayan": 0.6,
+    "banget": 0.8,
+    "sangat": 0.8,
+    "sekali": 0.8,
+    "berat": 0.8,
+    "hampir setiap hari": 0.8,
+    "hampir tiap hari": 0.8,
+    "sering banget": 0.8,
+    "terus-menerus": 1.0,
+    "terus menerus": 1.0,
+    "setiap hari": 1.0,
+    "tiap hari": 1.0,
+    "parah": 1.0,
+    "parah banget": 1.0,
+    "ekstrem": 1.0,
+    "selalu": 1.0,
+    "sangat parah": 1.0
+  }
 }

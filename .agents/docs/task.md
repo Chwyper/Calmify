@@ -43,7 +43,7 @@ target kerja.
 | T-012 | [x] | N2: tanda baca memutus konteks negasi walau menempel pada kata ("pusing.") | | T-010 | Skenario "tidak pusing. susah tidur" mendeteksi gejala tidur |
 | T-013 | [x] | N3: fuzzy tidak memakai kata kunci pendek ("susah" ≈ "sua" → G49) | | T-010 | Skenario "sakit kepala dan susah tidur" tidak memunculkan G49 |
 | T-014 | [x] | N4: tinjau dan bersihkan 202 kata kunci `tidak_terlacak` (kata umum seperti "serta", "orang", "tubuh") | | | Daftar yang dibuang/dipertahankan beserta alasan; 30 skenario tidak turun |
-| T-015 | [!] | CF_user dinamis dari modifier intensitas/frekuensi, bobot dipisah jadi keyakinan_cocok × intensitas (I5) | | D-3, T-011 | Tabel modifier di `data/nlp/`; tes monoton: intensitas lebih tinggi → CF lebih tinggi |
+| T-015 | [x] | CF_user dinamis dari modifier intensitas/frekuensi, bobot dipisah jadi keyakinan_cocok × intensitas (I5) | | D-3, T-011 | Tabel modifier di `data/nlp/rules.json` (default 0,6); tes monoton: intensitas lebih tinggi → CF lebih tinggi |
 | T-016 | [x] | Normalizer LLM cloud untuk koreksi typo (K1): antarmuka + `noop` + `llm`, opt-in, fallback, validasi keluaran, tanpa log teks | | D-4, D-5, T-001 | LLM di-mock di tes; timeout → fallback; krisis terdeteksi tanpa LLM; tidak ada key di `frontend/dist`. Batas pemakaian/teks persetujuan/retensi (D-5) masih perlu ditetapkan sebelum produksi |
 | T-017 | [ ] | Ekstraktor embedding (I4), opsional | | T-010 | Himpunan uji metafora berlabel; fallback ke lexicon saat model tidak ada |
 
@@ -102,7 +102,7 @@ Default sementara dipakai agar pekerjaan tidak berhenti; **ubah di sini** bila p
 |---|---|---|---|
 | D-1 | Dasar klasifikasi mayor/minor tanpa sumber baru: label dari materi SDKI bawaan, keputusan tim, turunan `cf_pakar`, atau tunda? (I2) | T-031, T-040 | Tunda (tidak dikerjakan) |
 | D-2 | Apakah jawaban "tidak" eksplisit dihitung sebagai bukti negatif? (I3) | T-032 | Tidak (I3 tidak dikerjakan) |
-| D-3 | Konfirmasi skala intensitas tunggal 0,4 / 0,6 / 0,8 / 1,0 untuk manual dan chatbot (I5) | T-015 | Ya |
+| D-3 | Konfirmasi skala intensitas tunggal 0,4 / 0,6 / 0,8 / 1,0 untuk manual dan chatbot (I5) | T-015 | Ya (diputuskan 2026-12-23; default 0,6 bila tanpa kata intensitas) |
 | D-4 | Peran LLM: hanya koreksi typo, atau juga ekstraksi gejala? (K1) | T-016 | Hanya koreksi typo (PRD FR-06) |
 | D-5 | Penyedia/model LLM, batas pemakaian, teks persetujuan, kebijakan retensi data | T-016, T-062 | Penyedia: Groq (diputuskan). Model, batas pemakaian, teks persetujuan, dan retensi belum ditetapkan; LLM nonaktif |
 | D-6 | Durasi: informasi opsional atau ditiadakan? (I9) | T-041 | Ditiadakan |

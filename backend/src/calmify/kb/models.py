@@ -5,7 +5,7 @@ Aturan: field klinis yang belum divalidasi pakar dibiarkan `belum_*`/None, tidak
 
 from __future__ import annotations
 
-from typing import Literal
+from typing import Annotated, Literal
 
 from pydantic import BaseModel, Field
 
@@ -76,3 +76,7 @@ class KataKunciDiagnosa(BaseModel):
 class NlpRules(BaseModel):
     negasi: list[str] = Field(default_factory=list)
     batas_konteks: list[str] = Field(default_factory=list)
+    intensitas_default: float = Field(default=0.6, gt=0.0, le=1.0)
+    modifier_intensitas: dict[str, Annotated[float, Field(gt=0.0, le=1.0)]] = Field(
+        default_factory=dict
+    )
