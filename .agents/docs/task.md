@@ -39,9 +39,9 @@ target kerja.
 | ID | Status | Tugas | Owner | Bergantung | Selesai bila |
 |---|---|---|---|---|---|
 | T-010 | [x] | Port `LexiconExtractor`: frasa utuh, token + akar kata, exact lalu fuzzy, negasi; pindahkan daftar negasi/batas konteks ke `data/nlp/rules.json` | | T-005 | Port apa adanya dengan `saka-nlp==0.3.1` lulus 24/30 skenario (identik dengan uji ulang referensi); 24 marker xfail dihapus, 6 sisanya ditandai `xfail(raises=AssertionError)` dengan alasan (N2/T-012, dll.) |
-| T-011 | [ ] | N1: "kurang" bukan negasi mentah ("kurang tidur" harus terdeteksi) | | T-010 | Skenario baru di `nlp_scenarios.json` lulus |
-| T-012 | [ ] | N2: tanda baca memutus konteks negasi walau menempel pada kata ("pusing.") | | T-010 | Skenario "tidak pusing. susah tidur" mendeteksi gejala tidur |
-| T-013 | [ ] | N3: fuzzy tidak memakai kata kunci pendek ("susah" ≈ "sua" → G49) | | T-010 | Skenario "sakit kepala dan susah tidur" tidak memunculkan G49 |
+| T-011 | [x] | N1: "kurang" bukan negasi mentah ("kurang tidur" harus terdeteksi) | | T-010 | Skenario baru di `nlp_scenarios.json` lulus |
+| T-012 | [x] | N2: tanda baca memutus konteks negasi walau menempel pada kata ("pusing.") | | T-010 | Skenario "tidak pusing. susah tidur" mendeteksi gejala tidur |
+| T-013 | [x] | N3: fuzzy tidak memakai kata kunci pendek ("susah" ≈ "sua" → G49) | | T-010 | Skenario "sakit kepala dan susah tidur" tidak memunculkan G49 |
 | T-014 | [ ] | N4: tinjau dan bersihkan 202 kata kunci `tidak_terlacak` (kata umum seperti "serta", "orang", "tubuh") | | | Daftar yang dibuang/dipertahankan beserta alasan; 30 skenario tidak turun |
 | T-015 | [!] | CF_user dinamis dari modifier intensitas/frekuensi, bobot dipisah jadi keyakinan_cocok × intensitas (I5) | | D-3, T-011 | Tabel modifier di `data/nlp/`; tes monoton: intensitas lebih tinggi → CF lebih tinggi |
 | T-016 | [!] | Normalizer LLM cloud untuk koreksi typo (K1): antarmuka + `noop` + `llm`, opt-in, fallback, validasi keluaran, tanpa log teks | | D-4, D-5, T-001 | LLM di-mock di tes; timeout → fallback; krisis terdeteksi tanpa LLM; tidak ada key di `frontend/dist` |

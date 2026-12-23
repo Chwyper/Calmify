@@ -56,10 +56,13 @@ class LexiconExtractor:
                     self._all_entries.append((kode_gejala, kata, item.bobot, pattern))
                     if " " not in kata:
                         self._single_word_map.setdefault(kata, []).append((kode_gejala, item.bobot))
-                        self._single_word_entries.append((kode_gejala, kata, item.bobot))
+                        # kata kunci pendek ("sua") terlalu longgar untuk fuzzy
+                        if len(kata) >= _MIN_FUZZY_TOKEN_LEN:
+                            self._single_word_entries.append((kode_gejala, kata, item.bobot))
 
     def _is_negated_in_context(self, teks: str, pos: int) -> bool:
-        words = teks[:pos].strip().split()
+        # tanda baca dipisah dari kata supaya jadi batas konteks walau menempel ("pusing.")
+        words = re.findall(r"[.,?!;]|[^\s.,?!;]+", teks[:pos])
         for word in reversed(words):
             if word in self._batas_konteks:
                 return False
