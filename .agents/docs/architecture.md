@@ -121,7 +121,8 @@ diagnosa tanpa gejala cocok tidak dikembalikan
 - **Keterbatasan yang diketahui** (jangan "diperbaiki" diam-diam): pengali `rasio` menganggap semua gejala sama penting
   (P12 satu gejala eksplisit = 20%); tidak ada bukti negatif; urgensi tidak memengaruhi skor; tidak ada gejala bersama
   antar diagnosa; tidak ada DFS/forward chaining eksplisit meski klaim lama menyebutnya.
-- **Rencana**: `trace` per diagnosa (T-030) → mayor/minor (T-031, D-1) → bukti negatif (T-032, D-2) → pohon + DFS (T-033).
+- **Pohon + DFS [ada, T-033]**: `engine/tree.py` `jalankan_pohon` menelusuri Kategori → Diagnosa dan memangkas kategori tanpa gejala terjawab, kecuali yang memuat diagnosa `kritis` (P12). Peringkat identik dengan pindai datar (dites); hasil tambahannya jejak kunjungan. Gating mayor/minor menunggu D-1.
+- **Rencana**: mayor/minor (T-031, D-1) → bukti negatif (T-032, D-2).
   Setiap perubahan rumus memperbarui tes golden **dan** bagian ini dalam PR yang sama.
 
 ## 7. Pipeline teks chatbot **[rencana]**
