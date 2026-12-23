@@ -32,7 +32,9 @@ returns the new state (decision D-8). Nothing the user types is logged or printe
 | `51b9902` | T-021 | Verification question chosen by largest score gain |
 | `7ccb6a2` | T-033 | Category tree + DFS with gating |
 | `9bc4479` | T-041 | `durasi_min` removed (D-6) |
-| later | T-042, T-014, T-063 | README limits, keyword noise review, warnings check (see `git log`) |
+| `eb7adcd` | T-042 (README part) | README limits section |
+| `d0aef6a` | T-014 | 45 noise keywords removed |
+| `26b49ea` | T-063 | Warnings check, this document, task board |
 
 ## T-001: crisis phrase list vs KB (`3703bfa`)
 
