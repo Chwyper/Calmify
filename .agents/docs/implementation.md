@@ -35,6 +35,15 @@ returns the new state (decision D-8). Nothing the user types is logged or printe
 | `eb7adcd` | T-042 (README part) | README limits section |
 | `d0aef6a` | T-014 | 45 noise keywords removed |
 | `26b49ea` | T-063 | Warnings check, this document, task board |
+| `d7cb470` | D-11 | Recorded clinical reviewer (same doctor) and 119 hotline |
+| `f1c72ee` | T-016 | Opt-in Groq typo normalizer (`NoopNormalizer` + `GroqNormalizer`) |
+| `f56992e` | T-016 | `User-Agent` header so Groq/Cloudflare does not return 403 |
+| `d903e98` | T-016 | Health-complaint prompt context and `qwen/qwen3.8-27b` default model |
+| `af0f549` | S27, S11 | Collapse >=3 repeated letters and split joined 2-word KB phrases |
+| `6fccafc` | T-016 | Expand vowelless abbreviations (`trs -> terus`) in Groq prompt |
+| `edd844f` | T-015, D-3 | Clause-scoped intensity modifiers (`0.4/0.6/0.8/1.0`, default `0.6`) |
+| `f60c4a0` | T-014 | Removed 58 broken-stem and generic `tidak_terlacak` keywords (880 -> 822) |
+| `da29030` | D-5 | 20 req/min per-IP in-memory LLM rate limiter with lexicon fallback |
 
 ## T-001: crisis phrase list vs KB (`3703bfa`)
 
@@ -138,22 +147,41 @@ was lost.
 - T-063: `pytest -W default` on the API tests shows no deprecation warnings with the locked versions, so there was nothing
   to suppress. Re-check when `fastapi`, `starlette` or `httpx` are upgraded.
 
+## Later additions (T-016, S27, S11, T-015, T-014 phase 2, D-5)
+
+- **T-016 (`f1c72ee`, `f56992e`, `d903e98`, `6fccafc`):** `nlp/normalizer.py` adds `NoopNormalizer` and `GroqNormalizer`
+  (stdlib `urllib.request`, `User-Agent: calmify/0.1`, fixed prompt wrapping user text in `<teks>`, length validation,
+  fallback on any error). Opt-in per request via `ChatIn.pakai_llm = False`. `deteksi_krisis` runs on raw text first
+  and again if normalized text differs. Default model: `qwen/qwen3.8-27b`.
+- **S27 & S11 (`af0f549`):** `LexiconExtractor` collapses >=3 repeated letters (`([a-z])\1{2,}`) before
+  `saka.normalize()` and splits joined 2-word alphabetic KB phrases (len >= 7, no collision with single keywords) before
+  Phase A. Only `S10` remains `xfail` because it conflicts with `S28`.
+- **T-015 (`edd844f`):** `data/nlp/rules.json` adds `intensitas_default: 0.6` and `modifier_intensitas` mapped to the
+  manual scale (`0.4 / 0.6 / 0.8 / 1.0`). `LexiconExtractor._intensitas_klausa` scopes modifiers to the local clause
+  between context boundaries and multiplies `bobot * intensitas` (including `saka.normalize` variants for hyphenated
+  phrases like `terus-menerus`).
+- **T-014 phase 2 (`f60c4a0`):** Removed 58 owner-approved broken-stem and generic `tidak_terlacak` entries across
+  `P01`–`P12` (including `P12` noise like `orang`, `surat`, `car`, `iod`; built-in `G71` crisis phrases untouched).
+  Total keywords: `880 -> 822` (99 `tidak_terlacak` remaining).
+- **D-5 rate limit (`da29030`):** `api/deps.py` adds an in-memory `RateLimiter(limit=20, window=60.0)` per client IP
+  applied only when `pakai_llm=True`. When exhausted, `/api/chat` falls back silently to lexicon so chat and crisis
+  detection never break (NFR-04).
+
 ## Not done, and why
 
 | Task | Reason |
 |---|---|
-| T-004 | Needs a human to call or check each emergency number, and a named reviewer (D-11) |
-| T-015, T-016, T-031, T-032, T-040, T-054 | Blocked on open decisions D-1 to D-5 and D-7; the rules forbid inventing clinical or provider values |
+| T-004 | Needs a human to check non-119 contacts across the 12 diagnoses |
+| T-031, T-032, T-040, T-054 | Blocked on open decisions D-1, D-2, D-7; rules forbid inventing clinical values |
 | T-017 | Optional embedding extractor; adds a model dependency nobody asked for |
 | T-050 to T-056 | Frontend is being built by other team members (note in `task.md`) |
-| T-060 | CI only runs on GitHub after a push or PR; nothing was pushed |
-| T-061, T-062 | Need real GitHub handles and a hosting decision (D-5) |
+| T-060, T-061, T-062 | Need GitHub CI run, real GitHub handles, and hosting setup |
 
 ## How to verify
 
 ```bash
 cd backend
-uv run pytest            # 138 passed, 3 xfailed (S10, S11, S27)
+uv run pytest            # 157 passed, 1 xfailed (S10)
 uv run ruff check . && uv run ruff format --check .
 uv run uvicorn calmify.api.app:app --reload   # then POST http://127.0.0.1:8000/api/chat
 ```
