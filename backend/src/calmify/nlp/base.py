@@ -11,3 +11,9 @@ from typing import Protocol
 
 class SymptomExtractor(Protocol):
     def extract(self, text: str) -> dict[str, float]: ...
+
+
+class Normalizer(Protocol):
+    """Normalisasi teks sebelum ekstraksi gejala (K1, T-016): teks -> teks."""
+
+    def normalize(self, text: str) -> str: ...

@@ -7,11 +7,11 @@ from typing import Annotated
 from fastapi import APIRouter, Depends, HTTPException
 
 from calmify.api.convert import hasil_out, krisis_out
-from calmify.api.deps import get_extractor, get_kb
+from calmify.api.deps import get_extractor, get_kb, get_normalizer
 from calmify.api.schemas import ChatIn, ChatOut, ChatStateModel
 from calmify.dialog import ChatState, langkah
 from calmify.kb import KnowledgeBase
-from calmify.nlp import SymptomExtractor
+from calmify.nlp import Normalizer, SymptomExtractor
 
 router = APIRouter(prefix="/api/chat", tags=["chat"])
 
@@ -30,9 +30,10 @@ def chat(
     body: ChatIn,
     kb: Annotated[KnowledgeBase, Depends(get_kb)],
     extractor: Annotated[SymptomExtractor, Depends(get_extractor)],
+    normalizer: Annotated[Normalizer, Depends(get_normalizer)],
 ) -> ChatOut:
     state = _validasi(kb, body.state) if body.state else ChatState()
-    b = langkah(state, body.pesan, kb, extractor)
+    b = langkah(state, body.pesan, kb, extractor, normalizer if body.pakai_llm else None)
     return ChatOut(
         balasan=b.teks,
         state=ChatStateModel(

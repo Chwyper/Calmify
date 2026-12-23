@@ -14,7 +14,7 @@ from dataclasses import dataclass, field
 
 from calmify.engine import HasilDiagnosa, jalankan_diagnosa
 from calmify.kb import KnowledgeBase
-from calmify.nlp import SymptomExtractor
+from calmify.nlp import Normalizer, SymptomExtractor
 from calmify.safety import deteksi_krisis
 
 CF_YA = 0.8  # jawaban "ya" pada verifikasi = CF_user 0,8 (perilaku lama)
@@ -106,7 +106,11 @@ def _pilih_pertanyaan(
 
 
 def langkah(
-    state: ChatState, pesan: str, kb: KnowledgeBase, extractor: SymptomExtractor
+    state: ChatState,
+    pesan: str,
+    kb: KnowledgeBase,
+    extractor: SymptomExtractor,
+    normalizer: Normalizer | None = None,
 ) -> Balasan:
     sinyal = deteksi_krisis(pesan) is not None  # selalu pertama, pada teks asli, tanpa jaringan
     teks = pesan.strip()
@@ -126,7 +130,10 @@ def langkah(
 
     selesai = False
     if not dijawab:
-        baru = extractor.extract(teks)
+        teks_bersih = normalizer.normalize(teks) if normalizer is not None else teks
+        if teks_bersih != teks:
+            sinyal = sinyal or (deteksi_krisis(teks_bersih) is not None)
+        baru = extractor.extract(teks_bersih)
         for kode, cf in baru.items():
             gejala[kode] = max(gejala.get(kode, 0.0), cf)
         if not baru and not sinyal:

@@ -138,7 +138,7 @@ teks asli
 - `SymptomExtractor` (Protocol, `nlp/base.py`) **[ada]**: `extract(text) -> {kode_gejala: cf_user ∈ (0,1]}`.
   `LexiconExtractor` belum diport (T-010): phrase match berbatas kata, token + akar kata, exact lalu fuzzy (≥ 0,75),
   negasi berbasis konteks. Daftar negasi/batas konteks ada di `reference/CALMIFY_PROJECT_CONTEXT.md` Bagian 9.
-- `Normalizer` (Protocol baru, T-016): `normalize(text) -> str`. Implementasi `noop` (default dan fallback) dan `llm`.
+- `Normalizer` (Protocol, `nlp/base.py`) **[ada, T-016]**: `normalize(text) -> str`. Implementasi `NoopNormalizer` (default dan fallback) dan `GroqNormalizer` (`nlp/normalizer.py`, opt-in lewat `pakai_llm: true` pada `POST /api/chat`).
 - **LLM (K1)** hanya untuk koreksi typo, **tidak** menentukan gejala/diagnosa (D-4). Syarat wajib: key di environment backend;
   opt-in pengguna; hanya pesan saat ini yang dikirim; tidak di-log; prompt tetap, teks pengguna diperlakukan sebagai data
   (anti prompt injection); keluaran divalidasi (hanya teks, rasio panjang wajar, menyimpang jauh → pakai teks asli);
@@ -214,7 +214,7 @@ Tes memakai data asli di `data/` (bukan fixture palsu), sehingga perubahan data 
 | Variabel | Fungsi | Status |
 |---|---|---|
 | `CALMIFY_DATA_DIR` | Lokasi folder `data/` (dipakai tes) | [ada] |
-| `CALMIFY_LLM_PROVIDER`, `CALMIFY_LLM_MODEL`, `CALMIFY_LLM_API_KEY` | Normalizer LLM (K1) | [rencana] T-016, D-5 |
+| `CALMIFY_LLM_PROVIDER`, `CALMIFY_LLM_MODEL`, `CALMIFY_LLM_API_KEY`, `CALMIFY_LLM_TIMEOUT` | Normalizer LLM Groq (K1, opsional) | [ada] T-016, D-5 |
 | `CALMIFY_SESSION_SECRET` | Hanya bila D-8 memilih cookie sesi | [usulan] |
 
 Semua dibaca hanya di `config.py`. File `.env` di-gitignore; sediakan `.env.example` tanpa nilai rahasia saat T-016.

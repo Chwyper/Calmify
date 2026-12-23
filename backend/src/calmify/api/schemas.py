@@ -111,6 +111,7 @@ class ChatStateModel(BaseModel):
 class ChatIn(BaseModel):
     pesan: str = Field(max_length=1000)
     state: ChatStateModel | None = None
+    pakai_llm: bool = False  # opt-in eksplisit pengguna (K1, T-016)
 
 
 class ChatOut(BaseModel):

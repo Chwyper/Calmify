@@ -44,7 +44,7 @@ target kerja.
 | T-013 | [x] | N3: fuzzy tidak memakai kata kunci pendek ("susah" ≈ "sua" → G49) | | T-010 | Skenario "sakit kepala dan susah tidur" tidak memunculkan G49 |
 | T-014 | [x] | N4: tinjau dan bersihkan 202 kata kunci `tidak_terlacak` (kata umum seperti "serta", "orang", "tubuh") | | | Daftar yang dibuang/dipertahankan beserta alasan; 30 skenario tidak turun |
 | T-015 | [!] | CF_user dinamis dari modifier intensitas/frekuensi, bobot dipisah jadi keyakinan_cocok × intensitas (I5) | | D-3, T-011 | Tabel modifier di `data/nlp/`; tes monoton: intensitas lebih tinggi → CF lebih tinggi |
-| T-016 | [!] | Normalizer LLM cloud untuk koreksi typo (K1): antarmuka + `noop` + `llm`, opt-in, fallback, validasi keluaran, tanpa log teks | | D-4, D-5, T-001 | LLM di-mock di tes; timeout → fallback; krisis terdeteksi tanpa LLM; tidak ada key di `frontend/dist` |
+| T-016 | [x] | Normalizer LLM cloud untuk koreksi typo (K1): antarmuka + `noop` + `llm`, opt-in, fallback, validasi keluaran, tanpa log teks | | D-4, D-5, T-001 | LLM di-mock di tes; timeout → fallback; krisis terdeteksi tanpa LLM; tidak ada key di `frontend/dist`. Batas pemakaian/teks persetujuan/retensi (D-5) masih perlu ditetapkan sebelum produksi |
 | T-017 | [ ] | Ekstraktor embedding (I4), opsional | | T-010 | Himpunan uji metafora berlabel; fallback ke lexicon saat model tidak ada |
 
 ## Dialog dan chat (`dialog`, `api/routers/chat.py`)

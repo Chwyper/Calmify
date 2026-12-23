@@ -62,3 +62,26 @@ def test_source_has_no_print_calls():
 @pytest.mark.parametrize("path", ["/api/chat", "/api/chat/reset"])
 def test_chat_routes_are_registered(client, path):
     assert path in client.get("/openapi.json").json()["paths"]
+
+
+def test_chat_llm_normalizer_is_opt_in(client):
+    calls: list[str] = []
+
+    class SpyNormalizer:
+        def normalize(self, text: str) -> str:
+            calls.append(text)
+            return "kepala pusing"
+
+    original = client.app.state.normalizer
+    client.app.state.normalizer = SpyNormalizer()
+    try:
+        r_default = client.post("/api/chat", json={"pesan": "kpala pusng"})
+        assert r_default.status_code == 200
+        assert calls == []
+
+        r_opt_in = client.post("/api/chat", json={"pesan": "kpala pusng", "pakai_llm": True})
+        assert r_opt_in.status_code == 200
+        assert calls == ["kpala pusng"]
+        assert r_opt_in.json()["state"]["gejala"]
+    finally:
+        client.app.state.normalizer = original
