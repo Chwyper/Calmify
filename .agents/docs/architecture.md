@@ -91,7 +91,7 @@ Skema di `backend/src/calmify/kb/models.py`. Nama berkas diagnosa **harus** sama
 | Entitas | Field | Catatan |
 |---|---|---|
 | Kategori | `id`, `label`, `icon` (path SVG), `deskripsi`, `warna` | 6 kategori; `warna` memetakan ke token `cat-*` frontend |
-| Diagnosa | `kode` (`P\d{2}`), `nama`, `kategori`, `kerangka_acuan`, `deskripsi`, `urgensi` (`low/medium/high/critical`), `kritis`, `min_mayor`, `durasi_min`, `rekomendasi`, `gejala[]`, `sumber`, `status_verifikasi` | `kritis=true` = tidak boleh dipangkas (P12) |
+| Diagnosa | `kode` (`P\d{2}`), `nama`, `kategori`, `kerangka_acuan`, `deskripsi`, `urgensi` (`low/medium/high/critical`), `kritis`, `min_mayor`, `rekomendasi`, `gejala[]`, `sumber`, `status_verifikasi` | `kritis=true` = tidak boleh dipangkas (P12) |
 | Rekomendasi | `ringkas`, `detail[]`, `hubungi[{siapa, alasan}]` | Teks bawaan sistem lama |
 | Gejala (relasi) | `kode` (`G\d{2}`), `nama`, `cf_pakar` (−1..1), `tipe` (`mayor/minor/belum_ditentukan`), `sumber`, `status_verifikasi` | Bawaan: `tipe=belum_ditentukan`, `status=belum_tervalidasi` |
 | Kata kunci | `diagnosa`, `gejala{G: [{kata, bobot (0,1], asal}]}` | `asal`: `inject1`, `inject2`, `slang`, `tidak_terlacak` (202 entri kandidat noise), `tim` (entri baru) |
@@ -101,8 +101,8 @@ Validator (`kb.loader.validate`) menolak: kategori tidak dikenal, kode gejala ga
 `cf_pakar` ≤ 0 (bukti negatif belum diimplementasikan), diagnosa tanpa berkas kata kunci, dan nama berkas kata kunci
 ≠ `diagnosa`. Berkas yang tidak lolos skema pydantic dilaporkan sebagai `KBError` beserta nama berkasnya.
 
-Catatan keputusan K2: `durasi_min` dan `cf_pakar` negatif sudah ada di skema tetapi **belum dipakai**; validator
-sementara menolak nilai ≤ 0 sampai T-032 (D-2) mengizinkan bukti negatif. T-041 menyelaraskan `durasi_min`.
+Catatan keputusan K2: `cf_pakar` negatif ada di skema tetapi **belum dipakai**; validator sementara menolak nilai ≤ 0
+sampai T-032 (D-2) mengizinkan bukti negatif. `durasi_min` dihapus dari skema dan data (D-6 = ditiadakan, T-041).
 Sumber nilai: `seed_data.py` sistem lama; kontak diambil dari seed, bukan dari `cerna.db` (di DB lama kontak P12 salah, S1).
 
 ## 6. Mesin inferensi **[ada: perilaku lama]**

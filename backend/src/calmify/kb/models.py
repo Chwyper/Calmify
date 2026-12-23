@@ -12,7 +12,6 @@ from pydantic import BaseModel, Field
 Tipe = Literal["mayor", "minor", "belum_ditentukan"]
 Status = Literal["belum_tervalidasi", "tervalidasi"]
 Urgensi = Literal["low", "medium", "high", "critical"]
-SatuanDurasi = Literal["hari", "minggu", "bulan"]
 
 KODE_DIAGNOSA = r"^P\d{2}$"
 KODE_GEJALA = r"^G\d{2}$"
@@ -27,11 +26,6 @@ class Rekomendasi(BaseModel):
     ringkas: str
     detail: list[str]
     hubungi: list[Kontak]
-
-
-class Durasi(BaseModel):
-    nilai: int = Field(gt=0)
-    satuan: SatuanDurasi
 
 
 class GejalaRelasi(BaseModel):
@@ -54,7 +48,6 @@ class Diagnosa(BaseModel):
     urgensi: Urgensi
     kritis: bool = False  # True = tidak boleh dipangkas oleh logika apa pun (lihat Prinsip 2)
     min_mayor: int | None = Field(default=None, ge=1)
-    durasi_min: Durasi | None = None
     rekomendasi: Rekomendasi
     gejala: list[GejalaRelasi] = Field(min_length=1)
     sumber: str

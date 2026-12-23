@@ -68,7 +68,7 @@ target kerja.
 | ID | Status | Tugas | Owner | Bergantung | Selesai bila |
 |---|---|---|---|---|---|
 | T-040 | [!] | Isi `tipe` mayor/minor dan `min_mayor` sesuai keputusan D-1 | | D-1 | Validator lulus; semua nilai tetap `belum_tervalidasi` |
-| T-041 | [ ] | Selaraskan skema dengan K2: `durasi_min` → informasi saja atau dihapus (D-6); `cf_pakar` negatif hanya bila D-2 mengizinkan | | D-6 | Skema, data, tes, dan `architecture.md` Bagian 5 konsisten |
+| T-041 | [x] | Selaraskan skema dengan K2: `durasi_min` → informasi saja atau dihapus (D-6); `cf_pakar` negatif hanya bila D-2 mengizinkan | | D-6 | Skema, data, tes, dan `architecture.md` Bagian 5 konsisten |
 | T-042 | [ ] | Catat keterbatasan nilai CF bawaan (I8) di README dan UI; tanpa klaim validasi pakar | | | Teks ditinjau pemilik |
 
 ## Frontend
