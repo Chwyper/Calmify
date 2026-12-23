@@ -13,6 +13,8 @@ from calmify.kb.loader import KnowledgeBase, load_kb
 
 _FUZZY_THRESHOLD = 0.75
 _MIN_FUZZY_TOKEN_LEN = 5
+_MIN_JOINED_PHRASE_LEN = 7
+_REPEAT_CHAR_RE = re.compile(r"([a-z])\1{2,}")
 
 
 def _default_data_dir() -> Path:
@@ -45,6 +47,7 @@ class LexiconExtractor:
         self._all_entries: list[tuple[str, str, float, re.Pattern[str]]] = []
         self._single_word_map: dict[str, list[tuple[str, float]]] = {}
         self._single_word_entries: list[tuple[str, str, float]] = []
+        raw_joined: dict[str, str] = {}
 
         for kw_diag in kb.keywords.values():
             for kode_gejala, items in kw_diag.gejala.items():
@@ -59,6 +62,23 @@ class LexiconExtractor:
                         # kata kunci pendek ("sua") terlalu longgar untuk fuzzy
                         if len(kata) >= _MIN_FUZZY_TOKEN_LEN:
                             self._single_word_entries.append((kode_gejala, kata, item.bobot))
+                    else:
+                        parts = kata.split()
+                        if len(parts) == 2 and all(p.isalpha() for p in parts):
+                            joined = "".join(parts)
+                            if len(joined) >= _MIN_JOINED_PHRASE_LEN:
+                                raw_joined.setdefault(joined, " ".join(parts))
+
+        self._joined_phrases = {
+            j: p for j, p in raw_joined.items() if j not in self._single_word_map
+        }
+        self._joined_pattern = (
+            re.compile(
+                r"(?<!\w)(" + "|".join(re.escape(j) for j in self._joined_phrases) + r")(?!\w)"
+            )
+            if self._joined_phrases
+            else None
+        )
 
     def _is_negated_in_context(self, teks: str, pos: int) -> bool:
         # tanda baca dipisah dari kata supaya jadi batas konteks walau menempel ("pusing.")
@@ -75,7 +95,12 @@ class LexiconExtractor:
         if not text or not text.strip():
             return {}
 
-        teks_norm = saka.normalize(text.lower())
+        # S27: rapatkan pengulangan huruf >=3x sebelum normalisasi; S11: pisah frasa 2-kata KB menempel
+        teks_norm = saka.normalize(_REPEAT_CHAR_RE.sub(r"\1", text.lower()))
+        if self._joined_pattern is not None:
+            teks_norm = self._joined_pattern.sub(
+                lambda m: self._joined_phrases[m.group(0)], teks_norm
+            )
         detected: dict[str, float] = {}
 
         # Tahap A: pencocokan frasa utuh berbatas kata

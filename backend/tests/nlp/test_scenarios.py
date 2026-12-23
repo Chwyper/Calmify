@@ -1,7 +1,6 @@
-"""30 skenario NLP dari sistem lama (port T-010 pada `saka-nlp==0.3.1`: 27/33 lulus setelah T-011..T-013).
+"""30 skenario NLP dari sistem lama + 3 regresi (32/33 lulus; hanya S10 xfail).
 
-Skenario yang belum lulus pada port apa adanya ditandai `xfail(raises=AssertionError, strict=True)`
-dengan alasan masing-masing (kontradiksi waktu, kata majemuk, spam huruf).
+Skenario yang belum lulus ditandai `xfail(raises=AssertionError, strict=True)` (S10 berkonflik dengan S28).
 """
 
 import json
@@ -16,9 +15,7 @@ SCENARIOS = json.loads(
 )
 
 EXPECTED_FAILURES: dict[int, str] = {
-    10: "kontradiksi waktu (dulu vs sekarang) belum ditangani",
-    11: "Kata majemuk tanpa spasi ('sakitkepala') belum dipisah di port legacy",
-    27: "Spam huruf ('pusinggggggg') di bawah ambang fuzzy SequenceMatcher 0.75",
+    10: "kontradiksi waktu (dulu vs sekarang) belum ditangani (konflik dengan S28)",
 }
 
 

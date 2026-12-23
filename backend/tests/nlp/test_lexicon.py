@@ -21,3 +21,15 @@ def test_context_boundary_resets_negation():
     res = ext.extract("saya tidak pusing tapi dada berdebar")
     assert "G09" not in res
     assert "G02" in res
+
+
+def test_repeated_letters_preserve_negation_and_detect_symptom():
+    ext = LexiconExtractor()
+    assert "G09" in ext.extract("pusinggggggg bangettt")
+    assert "G09" not in ext.extract("saya nggakkk pusinggggggg")
+
+
+def test_joined_compound_keyword_respects_negation():
+    ext = LexiconExtractor()
+    assert "G09" in ext.extract("sakitkepala banget")
+    assert "G09" not in ext.extract("saya tidak sakitkepala")
