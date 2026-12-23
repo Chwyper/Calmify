@@ -169,8 +169,8 @@ Kontrak ada di `api/schemas.py`; dokumentasi interaktif di `/docs`, skema di `/o
 | GET | `/api/categories/{id}/questions` | Gejala unik kategori, urut kode | [ada] |
 | GET | `/api/diagnoses/{kode}` | Detail diagnosa + rekomendasi + kontak | [ada] |
 | POST | `/api/assessment/diagnose` | `{jawaban:{G..: 0–1}, kategori?}` → hasil terurut + `krisis` (kontak P12) bila P12 muncul, tanpa bergantung skor; 422 untuk input tidak valid | [ada] |
-| POST | `/api/chat` | Chatbot (sekarang 501) | [rencana] T-020 |
-| POST | `/api/chat/reset` | Reset topik | [rencana/usulan] |
+| POST | `/api/chat` | `{pesan, state?}` → `{balasan, state, hasil[], krisis?}`; state dibawa klien, divalidasi (422) | [ada] T-020 |
+| POST | `/api/chat/reset` | Mengembalikan state kosong | [ada] T-020 |
 | — | `/api/admin/*` | Bentuk menunggu D-7 | [usulan] |
 
 Error: 404 untuk kategori/diagnosa tidak ada, 422 untuk input tidak valid, tidak pernah 500 karena input pengguna.

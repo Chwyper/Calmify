@@ -90,8 +90,3 @@ def test_diagnose_without_p12_symptom_has_no_crisis_marker(client):
 def test_diagnose_unknown_category_is_404(client):
     r = client.post("/api/assessment/diagnose", json={"jawaban": {"G01": 1.0}, "kategori": "nope"})
     assert r.status_code == 404
-
-
-def test_chat_is_not_implemented_yet(client):
-    """Kontrak sementara. T-020 mengganti tes ini."""
-    assert client.post("/api/chat").status_code == 501

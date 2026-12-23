@@ -29,8 +29,8 @@ target kerja.
 | ID | Status | Tugas | Owner | Bergantung | Selesai bila |
 |---|---|---|---|---|---|
 | T-001 | [x] | Implementasi `deteksi_krisis` (S2, S3) | | D-11 | Tes xfail di `tests/safety` lulus dan marker dihapus; tes false positive ditambah; berjalan pada teks asli tanpa jaringan |
-| T-002 | [~] | Eskalasi di API: respons chat dan asesmen memuat kontak P12 + penanda `krisis` saat sinyal krisis atau P12 muncul, terlepas dari skor (S3, S4) | | T-001, T-020 | Tes API untuk kedua jalur; P12 tidak tertutup top-1. Jalur asesmen selesai; jalur chat menunggu T-020 |
-| T-003 | [ ] | Kebijakan privasi log: tidak ada teks pengguna di log/stdout (S5) | | | Tes yang menangkap log; tidak ada `print` teks pengguna |
+| T-002 | [x] | Eskalasi di API: respons chat dan asesmen memuat kontak P12 + penanda `krisis` saat sinyal krisis atau P12 muncul, terlepas dari skor (S3, S4) | | T-001, T-020 | Tes API untuk kedua jalur; P12 tidak tertutup top-1. Jalur asesmen selesai; jalur chat menunggu T-020 |
+| T-003 | [x] | Kebijakan privasi log: tidak ada teks pengguna di log/stdout (S5) | | | Tes yang menangkap log; tidak ada `print` teks pengguna |
 | T-004 | [~] | Verifikasi nomor kontak darurat (data P12 sudah dipulihkan dari seed, ada tes regresi; keaktifan nomor belum dicek) | | D-11 | Tiap nomor/layanan di 12 diagnosa dicek oleh manusia, tanggal cek dicatat di PR |
 | T-005 | [x] | Tambah `saka-nlp==0.3.1` ke `pyproject.toml` dengan batas versi, perbarui `uv.lock`, catat versi yang dipakai 30 skenario (N8) | | | `uv sync --locked` memasang versi yang sama di semua mesin (`saka-nlp==0.3.1`) |
 
@@ -51,7 +51,7 @@ target kerja.
 
 | ID | Status | Tugas | Owner | Bergantung | Selesai bila |
 |---|---|---|---|---|---|
-| T-020 | [ ] | State machine chatbot + `/api/chat` + `/api/chat/reset` (port perilaku lama; perbaiki N6 memori setelah hasil final) | | T-010, T-001, D-8 | Tes dialog tanpa HTTP + tes API; tes 501 diganti |
+| T-020 | [x] | State machine chatbot + `/api/chat` + `/api/chat/reset` (port perilaku lama; perbaiki N6 memori setelah hasil final) | | T-010, T-001, D-8 | Tes dialog tanpa HTTP + tes API; tes 501 diganti |
 | T-021 | [ ] | Pertanyaan verifikasi aktif: pilih gejala dengan potensi kenaikan skor terbesar bagi 2–3 kandidat teratas (I7 jalur 2) | | T-020, T-030 | Pemilihan deterministik; tidak menanyakan gejala yang sudah ada; batas pertanyaan |
 
 ## Engine (`engine`)

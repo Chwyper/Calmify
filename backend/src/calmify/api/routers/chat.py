@@ -1,12 +1,51 @@
-"""Chatbot. BELUM DIIMPLEMENTASI (T-020): bergantung pada nlp/lexicon (T-010) dan safety (T-001)."""
+"""Chatbot (T-020). State dibawa klien (D-8); server tidak menyimpan dan tidak mencatat teks pengguna."""
 
 from __future__ import annotations
 
-from fastapi import APIRouter, HTTPException
+from typing import Annotated
+
+from fastapi import APIRouter, Depends, HTTPException
+
+from calmify.api.convert import hasil_out, krisis_out
+from calmify.api.deps import get_extractor, get_kb
+from calmify.api.schemas import ChatIn, ChatOut, ChatStateModel
+from calmify.dialog import ChatState, langkah
+from calmify.kb import KnowledgeBase
+from calmify.nlp import SymptomExtractor
 
 router = APIRouter(prefix="/api/chat", tags=["chat"])
 
 
-@router.post("", status_code=501)
-def chat() -> None:
-    raise HTTPException(501, "Chatbot belum diimplementasi (lihat T-020 di .agents/docs/task.md)")
+def _validasi(kb: KnowledgeBase, s: ChatStateModel) -> ChatState:
+    names = kb.gejala_names
+    kode = [*s.gejala, *s.sudah_ditanya, *([s.menunggu] if s.menunggu else [])]
+    unknown = sorted({k for k in kode if k not in names})
+    if unknown:
+        raise HTTPException(422, f"Kode gejala tidak dikenal: {', '.join(unknown)}")
+    return ChatState(s.gejala, s.menunggu, tuple(s.sudah_ditanya), s.jumlah_verifikasi)
+
+
+@router.post("", response_model=ChatOut)
+def chat(
+    body: ChatIn,
+    kb: Annotated[KnowledgeBase, Depends(get_kb)],
+    extractor: Annotated[SymptomExtractor, Depends(get_extractor)],
+) -> ChatOut:
+    state = _validasi(kb, body.state) if body.state else ChatState()
+    b = langkah(state, body.pesan, kb, extractor)
+    return ChatOut(
+        balasan=b.teks,
+        state=ChatStateModel(
+            gejala=b.state.gejala,
+            menunggu=b.state.menunggu,
+            sudah_ditanya=list(b.state.sudah_ditanya),
+            jumlah_verifikasi=b.state.jumlah_verifikasi,
+        ),
+        hasil=[hasil_out(kb, h) for h in b.hasil],
+        krisis=krisis_out(kb) if b.krisis else None,
+    )
+
+
+@router.post("/reset", response_model=ChatStateModel)
+def reset() -> ChatStateModel:
+    return ChatStateModel()

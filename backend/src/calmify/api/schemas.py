@@ -95,6 +95,31 @@ class DiagnoseOut(BaseModel):
     krisis: KrisisOut | None = None
 
 
+class ChatStateModel(BaseModel):
+    """State chat yang dibawa klien (D-8). Divalidasi: kode gejala valid, nilai 0-1."""
+
+    gejala: dict[
+        Annotated[str, Field(pattern=KODE_GEJALA)], Annotated[float, Field(gt=0.0, le=1.0)]
+    ] = Field(default_factory=dict)
+    menunggu: Annotated[str, Field(pattern=KODE_GEJALA)] | None = None
+    sudah_ditanya: list[Annotated[str, Field(pattern=KODE_GEJALA)]] = Field(
+        default_factory=list, max_length=70
+    )
+    jumlah_verifikasi: int = Field(default=0, ge=0, le=2)
+
+
+class ChatIn(BaseModel):
+    pesan: str = Field(max_length=1000)
+    state: ChatStateModel | None = None
+
+
+class ChatOut(BaseModel):
+    balasan: str
+    state: ChatStateModel
+    hasil: list[HasilOut] = Field(default_factory=list)
+    krisis: KrisisOut | None = None
+
+
 class HealthOut(BaseModel):
     status: str
     diagnosa: int

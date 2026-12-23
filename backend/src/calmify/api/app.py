@@ -17,6 +17,7 @@ from fastapi import FastAPI
 from calmify import __version__, config
 from calmify.api import routers
 from calmify.kb import load_kb
+from calmify.nlp import LexiconExtractor
 
 
 def create_app(data_dir: Path | None = None) -> FastAPI:
@@ -25,6 +26,7 @@ def create_app(data_dir: Path | None = None) -> FastAPI:
     @asynccontextmanager
     async def lifespan(app: FastAPI) -> AsyncIterator[None]:
         app.state.kb = load_kb(directory)  # gagal cepat bila KB tidak valid
+        app.state.extractor = LexiconExtractor(kb=app.state.kb)
         yield
 
     app = FastAPI(title="Calmify API", version=__version__, lifespan=lifespan)
