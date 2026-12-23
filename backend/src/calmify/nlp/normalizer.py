@@ -91,6 +91,7 @@ class GroqNormalizer:
         headers = {
             "Authorization": f"Bearer {self._api_key}",
             "Content-Type": "application/json",
+            "User-Agent": "calmify/0.1",  # Groq/Cloudflare menolak User-Agent default urllib (403)
         }
         try:
             data = self._post(self._endpoint, payload, headers, self._timeout)

@@ -38,6 +38,7 @@ def test_groq_normalizer_sends_fixed_prompt_and_returns_corrected_text():
     norm = GroqNormalizer("secret-key", "openai/gpt-oss-20b", timeout=3.0, post_fn=fake_post)
     assert norm.normalize("kpala pusng dan ssah tdr") == "kepala pusing dan susah tidur"
     assert captured["headers"]["Authorization"] == "Bearer secret-key"
+    assert captured["headers"]["User-Agent"] == "calmify/0.1"
     assert captured["timeout"] == 3.0
     assert captured["payload"]["messages"][0] == {"role": "system", "content": SYSTEM_PROMPT}
     assert captured["payload"]["messages"][1] == {
