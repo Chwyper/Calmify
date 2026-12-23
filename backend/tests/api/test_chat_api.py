@@ -85,3 +85,34 @@ def test_chat_llm_normalizer_is_opt_in(client):
         assert r_opt_in.json()["state"]["gejala"]
     finally:
         client.app.state.normalizer = original
+
+
+def test_chat_llm_rate_limit_falls_back_gracefully(client):
+    from calmify.api.deps import RateLimiter
+
+    assert (client.app.state.llm_limiter.limit, client.app.state.llm_limiter.window) == (20, 60.0)
+    calls: list[str] = []
+
+    class SpyNormalizer:
+        def normalize(self, text: str) -> str:
+            calls.append(text)
+            return "kepala pusing"
+
+    orig_norm = client.app.state.normalizer
+    orig_lim = client.app.state.llm_limiter
+    client.app.state.normalizer = SpyNormalizer()
+    client.app.state.llm_limiter = RateLimiter(limit=2, window=60.0)
+    try:
+        for _ in range(3):
+            r = client.post("/api/chat", json={"pesan": "kpala pusng", "pakai_llm": True})
+            assert r.status_code == 200
+        assert len(calls) == 2
+
+        # krisis tetap terdeteksi walau kuota LLM sudah habis
+        krisis = client.post(
+            "/api/chat", json={"pesan": "aku pengen bunuh diri", "pakai_llm": True}
+        ).json()
+        assert krisis["krisis"]["diagnosa"] == "P12"
+    finally:
+        client.app.state.normalizer = orig_norm
+        client.app.state.llm_limiter = orig_lim

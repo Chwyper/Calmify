@@ -4,10 +4,10 @@ from __future__ import annotations
 
 from typing import Annotated
 
-from fastapi import APIRouter, Depends, HTTPException
+from fastapi import APIRouter, Depends, HTTPException, Request
 
 from calmify.api.convert import hasil_out, krisis_out
-from calmify.api.deps import get_extractor, get_kb, get_normalizer
+from calmify.api.deps import RateLimiter, get_extractor, get_kb, get_llm_limiter, get_normalizer
 from calmify.api.schemas import ChatIn, ChatOut, ChatStateModel
 from calmify.dialog import ChatState, langkah
 from calmify.kb import KnowledgeBase
@@ -28,12 +28,17 @@ def _validasi(kb: KnowledgeBase, s: ChatStateModel) -> ChatState:
 @router.post("", response_model=ChatOut)
 def chat(
     body: ChatIn,
+    request: Request,
     kb: Annotated[KnowledgeBase, Depends(get_kb)],
     extractor: Annotated[SymptomExtractor, Depends(get_extractor)],
     normalizer: Annotated[Normalizer, Depends(get_normalizer)],
+    limiter: Annotated[RateLimiter, Depends(get_llm_limiter)],
 ) -> ChatOut:
     state = _validasi(kb, body.state) if body.state else ChatState()
-    b = langkah(state, body.pesan, kb, extractor, normalizer if body.pakai_llm else None)
+    ip = request.client.host if request.client else "unknown"
+    # bila kuota LLM per IP penuh, jatuh kembali ke lexicon tanpa memblokir chat/krisis (NFR-04)
+    aktif = normalizer if (body.pakai_llm and limiter.allow(ip)) else None
+    b = langkah(state, body.pesan, kb, extractor, aktif)
     return ChatOut(
         balasan=b.teks,
         state=ChatStateModel(

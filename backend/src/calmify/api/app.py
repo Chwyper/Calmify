@@ -16,6 +16,7 @@ from fastapi import FastAPI
 
 from calmify import __version__, config
 from calmify.api import routers
+from calmify.api.deps import RateLimiter
 from calmify.kb import load_kb
 from calmify.nlp import GroqNormalizer, LexiconExtractor, NoopNormalizer
 
@@ -33,6 +34,7 @@ def create_app(data_dir: Path | None = None) -> FastAPI:
             if llm is not None
             else NoopNormalizer()
         )
+        app.state.llm_limiter = RateLimiter(limit=20, window=60.0)
         yield
 
     app = FastAPI(title="Calmify API", version=__version__, lifespan=lifespan)

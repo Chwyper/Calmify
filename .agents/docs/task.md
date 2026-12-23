@@ -104,7 +104,7 @@ Default sementara dipakai agar pekerjaan tidak berhenti; **ubah di sini** bila p
 | D-2 | Apakah jawaban "tidak" eksplisit dihitung sebagai bukti negatif? (I3) | T-032 | Tidak (I3 tidak dikerjakan) |
 | D-3 | Konfirmasi skala intensitas tunggal 0,4 / 0,6 / 0,8 / 1,0 untuk manual dan chatbot (I5) | T-015 | Ya (diputuskan 2026-12-23; default 0,6 bila tanpa kata intensitas) |
 | D-4 | Peran LLM: hanya koreksi typo, atau juga ekstraksi gejala? (K1) | T-016 | Hanya koreksi typo (PRD FR-06) |
-| D-5 | Penyedia/model LLM, batas pemakaian, teks persetujuan, kebijakan retensi data | T-016, T-062 | Penyedia: Groq (diputuskan). Model, batas pemakaian, teks persetujuan, dan retensi belum ditetapkan; LLM nonaktif |
+| D-5 | Penyedia/model LLM, batas pemakaian, teks persetujuan, kebijakan retensi data | T-016, T-062 | Diputuskan 2026-12-23: penyedia Groq, model `qwen/qwen3.8-27b`, batas 20 req/menit per IP (fallback ke lexicon bila penuh), draf teks persetujuan opt-in: *"Aktifkan koreksi salah ketik (pesan saat ini dikirim ke Groq untuk diperbaiki ejaannya, tidak disimpan oleh Calmify)"*. Cek kebijakan retensi akun Groq sebelum produksi |
 | D-6 | Durasi: informasi opsional atau ditiadakan? (I9) | T-041 | Ditiadakan |
 | D-7 | Model admin: CRUD langsung (butuh penyimpanan + autentikasi) atau KB hanya berubah lewat PR di git? | T-054 | Lewat PR; admin ditunda |
 | D-8 | State chat: stateless di klien atau cookie sesi bertanda tangan? | T-020 | Stateless di klien |
