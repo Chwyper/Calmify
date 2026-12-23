@@ -31,7 +31,7 @@ target kerja.
 | T-001 | [x] | Implementasi `deteksi_krisis` (S2, S3) | | D-11 | Tes xfail di `tests/safety` lulus dan marker dihapus; tes false positive ditambah; berjalan pada teks asli tanpa jaringan |
 | T-002 | [x] | Eskalasi di API: respons chat dan asesmen memuat kontak P12 + penanda `krisis` saat sinyal krisis atau P12 muncul, terlepas dari skor (S3, S4) | | T-001, T-020 | Tes API untuk kedua jalur; P12 tidak tertutup top-1. Jalur asesmen selesai; jalur chat menunggu T-020 |
 | T-003 | [x] | Kebijakan privasi log: tidak ada teks pengguna di log/stdout (S5) | | | Tes yang menangkap log; tidak ada `print` teks pengguna |
-| T-004 | [~] | Verifikasi nomor kontak darurat (data P12 sudah dipulihkan dari seed, ada tes regresi; keaktifan nomor belum dicek) | | D-11 | Tiap nomor/layanan di 12 diagnosa dicek oleh manusia, tanggal cek dicatat di PR |
+| T-004 | [~] | Verifikasi nomor kontak darurat (data P12 sudah dipulihkan dari seed, ada tes regresi; hotline 119 dikonfirmasi pemilik 2026-12-23; keaktifan nomor/layanan lain di 12 diagnosa belum dicek) | | D-11 | Tiap nomor/layanan di 12 diagnosa dicek oleh manusia, tanggal cek dicatat di PR |
 | T-005 | [x] | Tambah `saka-nlp==0.3.1` ke `pyproject.toml` dengan batas versi, perbarui `uv.lock`, catat versi yang dipakai 30 skenario (N8) | | | `uv sync --locked` memasang versi yang sama di semua mesin (`saka-nlp==0.3.1`) |
 
 ## NLP (`nlp`, `data/nlp`)
@@ -110,4 +110,4 @@ Default sementara dipakai agar pekerjaan tidak berhenti; **ubah di sini** bila p
 | D-8 | State chat: stateless di klien atau cookie sesi bertanda tangan? | T-020 | Stateless di klien |
 | D-9 | Framework frontend | semua FE | React + TypeScript |
 | D-10 | Backend FastAPI (sudah diimplementasikan) atau kembali ke Flask? | semua BE | FastAPI |
-| D-11 | Siapa peninjau klinis untuk frasa krisis dan kontak darurat? | T-001, T-004 | Belum ditunjuk |
+| D-11 | Siapa peninjau klinis untuk frasa krisis dan kontak darurat? | T-001, T-004 | Sumber pakar yang sama (seorang dokter); kontak darurat: hotline layanan darurat 119 (dicatat 2026-12-23; nama/tanggal tinjauan tiap frasa dan nomor lain masih perlu dilengkapi) |
