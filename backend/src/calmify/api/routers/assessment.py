@@ -10,6 +10,7 @@ from calmify.api.deps import get_kb
 from calmify.api.schemas import (
     DiagnoseIn,
     DiagnoseOut,
+    GejalaKontribusiOut,
     HasilOut,
     KontakOut,
     KrisisOut,
@@ -44,6 +45,17 @@ def diagnose(body: DiagnoseIn, kb: Annotated[KnowledgeBase, Depends(get_kb)]) ->
                 keyakinan=h.keyakinan,
                 gejala_cocok=h.gejala_cocok,
                 total_gejala=h.total_gejala,
+                status=h.status,
+                trace=[
+                    GejalaKontribusiOut(
+                        kode=t.kode,
+                        nama=t.nama,
+                        cf_pakar=t.cf_pakar,
+                        cf_user=t.cf_user,
+                        cf_gejala=t.cf_gejala,
+                    )
+                    for t in h.trace
+                ],
                 urgensi=d.urgensi,
                 rekomendasi=RekomendasiOut(**d.rekomendasi.model_dump()),
                 status_verifikasi=d.status_verifikasi,

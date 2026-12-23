@@ -42,6 +42,11 @@ def test_diagnose_returns_sorted_results(client):
     assert r.status_code == 200
     first = r.json()["hasil"][0]
     assert (first["kode"], first["keyakinan"], first["urgensi"]) == ("P12", 20.0, "critical")
+    assert first["status"] == "rendah"
+    assert len(first["trace"]) == 1
+    assert first["trace"][0]["kode"] == "G71"
+    assert first["trace"][0]["cf_user"] == 1.0
+    assert first["trace"][0]["cf_gejala"] == first["trace"][0]["cf_pakar"]
 
 
 def test_diagnose_category_scope(client):

@@ -1,4 +1,17 @@
 from calmify.engine.cf import combine_positive
-from calmify.engine.inference import HasilDiagnosa, jalankan_diagnosa
+from calmify.engine.inference import (
+    GejalaKontribusi,
+    HasilDiagnosa,
+    StatusKualitatif,
+    jalankan_diagnosa,
+    status_kualitatif,
+)
 
-__all__ = ["HasilDiagnosa", "combine_positive", "jalankan_diagnosa"]
+__all__ = [
+    "GejalaKontribusi",
+    "HasilDiagnosa",
+    "StatusKualitatif",
+    "combine_positive",
+    "jalankan_diagnosa",
+    "status_kualitatif",
+]

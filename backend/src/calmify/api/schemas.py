@@ -6,6 +6,7 @@ from typing import Annotated
 
 from pydantic import BaseModel, Field
 
+from calmify.engine import StatusKualitatif
 from calmify.kb.models import KODE_GEJALA, Status, Urgensi
 
 
@@ -68,12 +69,22 @@ class DiagnoseIn(BaseModel):
     kategori: str | None = None
 
 
+class GejalaKontribusiOut(BaseModel):
+    kode: str
+    nama: str
+    cf_pakar: float
+    cf_user: float
+    cf_gejala: float
+
+
 class HasilOut(BaseModel):
     kode: str
     nama: str
     keyakinan: float
     gejala_cocok: int
     total_gejala: int
+    status: StatusKualitatif
+    trace: list[GejalaKontribusiOut]
     urgensi: Urgensi
     rekomendasi: RekomendasiOut
     status_verifikasi: Status

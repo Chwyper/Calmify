@@ -58,7 +58,7 @@ target kerja.
 
 | ID | Status | Tugas | Owner | Bergantung | Selesai bila |
 |---|---|---|---|---|---|
-| T-030 | [ ] | Hasil engine memuat `trace` (gejala penyumbang, CF tiap gejala) dan status kualitatif; angka tetap sama | | | Tes golden tetap hijau; trace diekspos di API |
+| T-030 | [x] | Hasil engine memuat `trace` (gejala penyumbang, CF tiap gejala) dan status kualitatif; angka tetap sama | | | Tes golden tetap hijau; trace dan status diekspos di API |
 | T-031 | [!] | Skor dengan gejala mayor/minor + `min_mayor` (I2); satu gejala eksplisit P12 tidak lagi "rendah" | | D-1, T-040 | Tes golden diperbarui sadar; tes regresi diagnosa tanpa klasifikasi |
 | T-032 | [!] | Bukti negatif dalam CF (I3), akumulasi CF+ dan CF− terpisah | | D-2 | Tes properti: tidak bergantung urutan, rentang −1..1 |
 | T-033 | [ ] | Pohon Kategori → Diagnosa → Gejala dengan DFS + gating (I1); P12 tidak dipangkas | | T-030 | Urutan kunjungan teruji; P12 selalu dievaluasi; peringkat tidak lebih buruk dari flat scan |
@@ -72,6 +72,8 @@ target kerja.
 | T-042 | [ ] | Catat keterbatasan nilai CF bawaan (I8) di README dan UI; tanpa klaim validasi pakar | | | Teks ditinjau pemilik |
 
 ## Frontend
+
+> Catatan: UI sedang diperbarui / dikerjakan terpisah oleh anggota lain; fokus pekerjaan saat ini ada di backend.
 
 | ID | Status | Tugas | Owner | Bergantung | Selesai bila |
 |---|---|---|---|---|---|
