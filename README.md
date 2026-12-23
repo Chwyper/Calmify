@@ -6,7 +6,17 @@ Sistem pakar berbasis aturan (Certainty Factor) untuk **screening awal kesehatan
 Repo ini adalah rebuild dari aplikasi Flask lama: backend FastAPI + uv, frontend Vite + React + Tailwind, data KB berupa
 berkas JSON per diagnosa, dan folder `.agents/` untuk AI agent.
 
-> Status: kerangka dan fondasi selesai; chatbot, deteksi krisis, dan UI lengkap belum. Lihat `.agents/docs/task.md`.
+> Status: fondasi, chatbot backend (`/api/chat`), deteksi krisis, dan perbaikan NLP selesai; UI asesmen/chat dan admin
+> belum. Lihat `.agents/docs/task.md` dan `.agents/docs/implementation.md`.
+
+## Keterbatasan (baca sebelum memakai hasilnya)
+
+- Calmify adalah alat **screening awal**, bukan diagnosis medis dan bukan pengganti tenaga profesional.
+- Nilai keyakinan pakar (`cf_pakar`) berasal dari sistem lama dan seluruhnya berstatus `belum_tervalidasi`: belum ada
+  validasi pakar. Nilainya seragam tinggi (59 dari 70 gejala bernilai ≥ 0,90, termasuk gejala yang tidak spesifik),
+  jadi skor tidak boleh dibaca sebagai probabilitas klinis.
+- Skor memperlakukan semua gejala sama penting dan belum memakai bukti negatif atau klasifikasi mayor/minor.
+- Daftar frasa krisis dan nomor kontak darurat belum ditinjau peninjau klinis dan belum dicek keaktifannya (D-11, T-004).
 
 ## Mulai cepat
 
