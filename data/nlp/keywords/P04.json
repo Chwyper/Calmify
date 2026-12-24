@@ -132,11 +132,6 @@
         "asal": "inject2"
       },
       {
-        "kata": "evaluas",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
-      {
         "kata": "guilt trip",
         "bobot": 0.85,
         "asal": "inject2"
@@ -165,11 +160,6 @@
         "kata": "nyalahin diri sendiri",
         "bobot": 0.95,
         "asal": "inject1"
-      },
-      {
-        "kata": "positif",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
       },
       {
         "kata": "salah",
@@ -207,16 +197,6 @@
         "kata": "overthink",
         "bobot": 0.85,
         "asal": "inject2"
-      },
-      {
-        "kata": "putus",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
-      {
-        "kata": "sulit",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
       },
       {
         "kata": "takut salah",

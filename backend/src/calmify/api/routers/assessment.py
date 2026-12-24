@@ -6,15 +6,9 @@ from typing import Annotated
 
 from fastapi import APIRouter, Depends, HTTPException
 
+from calmify.api.convert import hasil_out, krisis_out
 from calmify.api.deps import get_kb
-from calmify.api.schemas import (
-    DiagnoseIn,
-    DiagnoseOut,
-    HasilOut,
-    KontakOut,
-    KrisisOut,
-    RekomendasiOut,
-)
+from calmify.api.schemas import DiagnoseIn, DiagnoseOut
 from calmify.engine import jalankan_diagnosa
 from calmify.kb import KnowledgeBase
 
@@ -33,28 +27,6 @@ def diagnose(body: DiagnoseIn, kb: Annotated[KnowledgeBase, Depends(get_kb)]) ->
             raise HTTPException(404, f"Kategori '{body.kategori}' tidak ditemukan")
         scope = [d.kode for d in kb.diagnoses_in(body.kategori)]
 
-    hasil_mentah = jalankan_diagnosa(kb, body.jawaban, scope)
-    hasil = []
-    for h in hasil_mentah:
-        d = kb.diagnoses[h.kode]
-        hasil.append(
-            HasilOut(
-                kode=h.kode,
-                nama=h.nama,
-                keyakinan=h.keyakinan,
-                gejala_cocok=h.gejala_cocok,
-                total_gejala=h.total_gejala,
-                urgensi=d.urgensi,
-                rekomendasi=RekomendasiOut(**d.rekomendasi.model_dump()),
-                status_verifikasi=d.status_verifikasi,
-            )
-        )
-
-    krisis = None
-    if any(h.kode == "P12" for h in hasil_mentah):
-        p12 = kb.diagnoses["P12"]
-        krisis = KrisisOut(
-            diagnosa="P12",
-            kontak=[KontakOut(**k.model_dump()) for k in p12.rekomendasi.hubungi],
-        )
-    return DiagnoseOut(hasil=hasil, krisis=krisis)
+    hasil = jalankan_diagnosa(kb, body.jawaban, scope)
+    krisis = krisis_out(kb) if any(h.kode == "P12" for h in hasil) else None
+    return DiagnoseOut(hasil=[hasil_out(kb, h) for h in hasil], krisis=krisis)

@@ -29,49 +29,51 @@ target kerja.
 | ID | Status | Tugas | Owner | Bergantung | Selesai bila |
 |---|---|---|---|---|---|
 | T-001 | [x] | Implementasi `deteksi_krisis` (S2, S3) | | D-11 | Tes xfail di `tests/safety` lulus dan marker dihapus; tes false positive ditambah; berjalan pada teks asli tanpa jaringan |
-| T-002 | [~] | Eskalasi di API: respons chat dan asesmen memuat kontak P12 + penanda `krisis` saat sinyal krisis atau P12 muncul, terlepas dari skor (S3, S4) | | T-001, T-020 | Tes API untuk kedua jalur; P12 tidak tertutup top-1. Jalur asesmen selesai; jalur chat menunggu T-020 |
-| T-003 | [ ] | Kebijakan privasi log: tidak ada teks pengguna di log/stdout (S5) | | | Tes yang menangkap log; tidak ada `print` teks pengguna |
-| T-004 | [~] | Verifikasi nomor kontak darurat (data P12 sudah dipulihkan dari seed, ada tes regresi; keaktifan nomor belum dicek) | | D-11 | Tiap nomor/layanan di 12 diagnosa dicek oleh manusia, tanggal cek dicatat di PR |
-| T-005 | [ ] | Tambah `saka-nlp` ke `pyproject.toml` dengan batas versi, perbarui `uv.lock`, catat versi yang dipakai 30 skenario (N8) | | | `uv sync --locked` memasang versi yang sama di semua mesin |
+| T-002 | [x] | Eskalasi di API: respons chat dan asesmen memuat kontak P12 + penanda `krisis` saat sinyal krisis atau P12 muncul, terlepas dari skor (S3, S4) | | T-001, T-020 | Tes API untuk kedua jalur; P12 tidak tertutup top-1. Jalur asesmen selesai; jalur chat menunggu T-020 |
+| T-003 | [x] | Kebijakan privasi log: tidak ada teks pengguna di log/stdout (S5) | | | Tes yang menangkap log; tidak ada `print` teks pengguna |
+| T-004 | [~] | Verifikasi nomor kontak darurat (data P12 sudah dipulihkan dari seed, ada tes regresi; hotline 119 dikonfirmasi pemilik 2026-12-23; keaktifan nomor/layanan lain di 12 diagnosa belum dicek) | | D-11 | Tiap nomor/layanan di 12 diagnosa dicek oleh manusia, tanggal cek dicatat di PR |
+| T-005 | [x] | Tambah `saka-nlp==0.3.1` ke `pyproject.toml` dengan batas versi, perbarui `uv.lock`, catat versi yang dipakai 30 skenario (N8) | | | `uv sync --locked` memasang versi yang sama di semua mesin (`saka-nlp==0.3.1`) |
 
 ## NLP (`nlp`, `data/nlp`)
 
 | ID | Status | Tugas | Owner | Bergantung | Selesai bila |
 |---|---|---|---|---|---|
-| T-010 | [ ] | Port `LexiconExtractor`: frasa utuh, token + akar kata, exact lalu fuzzy, negasi; pindahkan daftar negasi/batas konteks ke `data/nlp/` | | T-005 | Hasil 30 skenario ≥ baseline repo (26/30); marker xfail dihapus per skenario yang lulus; yang belum lulus jadi `xfail(raises=AssertionError)` dengan alasan |
-| T-011 | [ ] | N1: "kurang" bukan negasi mentah ("kurang tidur" harus terdeteksi) | | T-010 | Skenario baru di `nlp_scenarios.json` lulus |
-| T-012 | [ ] | N2: tanda baca memutus konteks negasi walau menempel pada kata ("pusing.") | | T-010 | Skenario "tidak pusing. susah tidur" mendeteksi gejala tidur |
-| T-013 | [ ] | N3: fuzzy tidak memakai kata kunci pendek ("susah" ≈ "sua" → G49) | | T-010 | Skenario "sakit kepala dan susah tidur" tidak memunculkan G49 |
-| T-014 | [ ] | N4: tinjau dan bersihkan 202 kata kunci `tidak_terlacak` (kata umum seperti "serta", "orang", "tubuh") | | | Daftar yang dibuang/dipertahankan beserta alasan; 30 skenario tidak turun |
-| T-015 | [!] | CF_user dinamis dari modifier intensitas/frekuensi, bobot dipisah jadi keyakinan_cocok × intensitas (I5) | | D-3, T-011 | Tabel modifier di `data/nlp/`; tes monoton: intensitas lebih tinggi → CF lebih tinggi |
-| T-016 | [!] | Normalizer LLM cloud untuk koreksi typo (K1): antarmuka + `noop` + `llm`, opt-in, fallback, validasi keluaran, tanpa log teks | | D-4, D-5, T-001 | LLM di-mock di tes; timeout → fallback; krisis terdeteksi tanpa LLM; tidak ada key di `frontend/dist` |
+| T-010 | [x] | Port `LexiconExtractor`: frasa utuh, token + akar kata, exact lalu fuzzy, negasi; pindahkan daftar negasi/batas konteks ke `data/nlp/rules.json` | | T-005 | Port apa adanya dengan `saka-nlp==0.3.1` lulus 24/30 skenario (identik dengan uji ulang referensi); 24 marker xfail dihapus, 6 sisanya ditandai `xfail(raises=AssertionError)` dengan alasan (N2/T-012, dll.) |
+| T-011 | [x] | N1: "kurang" bukan negasi mentah ("kurang tidur" harus terdeteksi) | | T-010 | Skenario baru di `nlp_scenarios.json` lulus |
+| T-012 | [x] | N2: tanda baca memutus konteks negasi walau menempel pada kata ("pusing.") | | T-010 | Skenario "tidak pusing. susah tidur" mendeteksi gejala tidur |
+| T-013 | [x] | N3: fuzzy tidak memakai kata kunci pendek ("susah" ≈ "sua" → G49) | | T-010 | Skenario "sakit kepala dan susah tidur" tidak memunculkan G49 |
+| T-014 | [x] | N4: tinjau dan bersihkan 202 kata kunci `tidak_terlacak` (kata umum seperti "serta", "orang", "tubuh") | | | Daftar yang dibuang/dipertahankan beserta alasan; 30 skenario tidak turun |
+| T-015 | [x] | CF_user dinamis dari modifier intensitas/frekuensi, bobot dipisah jadi keyakinan_cocok × intensitas (I5) | | D-3, T-011 | Tabel modifier di `data/nlp/rules.json` (default 0,6); tes monoton: intensitas lebih tinggi → CF lebih tinggi |
+| T-016 | [x] | Normalizer LLM cloud untuk koreksi typo (K1): antarmuka + `noop` + `llm`, opt-in, fallback, validasi keluaran, tanpa log teks | | D-4, D-5, T-001 | LLM di-mock di tes; timeout → fallback; krisis terdeteksi tanpa LLM; tidak ada key di `frontend/dist`. Batas pemakaian/teks persetujuan/retensi (D-5) masih perlu ditetapkan sebelum produksi |
 | T-017 | [ ] | Ekstraktor embedding (I4), opsional | | T-010 | Himpunan uji metafora berlabel; fallback ke lexicon saat model tidak ada |
 
 ## Dialog dan chat (`dialog`, `api/routers/chat.py`)
 
 | ID | Status | Tugas | Owner | Bergantung | Selesai bila |
 |---|---|---|---|---|---|
-| T-020 | [ ] | State machine chatbot + `/api/chat` + `/api/chat/reset` (port perilaku lama; perbaiki N6 memori setelah hasil final) | | T-010, T-001, D-8 | Tes dialog tanpa HTTP + tes API; tes 501 diganti |
-| T-021 | [ ] | Pertanyaan verifikasi aktif: pilih gejala dengan potensi kenaikan skor terbesar bagi 2–3 kandidat teratas (I7 jalur 2) | | T-020, T-030 | Pemilihan deterministik; tidak menanyakan gejala yang sudah ada; batas pertanyaan |
+| T-020 | [x] | State machine chatbot + `/api/chat` + `/api/chat/reset` (port perilaku lama; perbaiki N6 memori setelah hasil final) | | T-010, T-001, D-8 | Tes dialog tanpa HTTP + tes API; tes 501 diganti |
+| T-021 | [x] | Pertanyaan verifikasi aktif: pilih gejala dengan potensi kenaikan skor terbesar bagi 2–3 kandidat teratas (I7 jalur 2) | | T-020, T-030 | Pemilihan deterministik; tidak menanyakan gejala yang sudah ada; batas pertanyaan |
 
 ## Engine (`engine`)
 
 | ID | Status | Tugas | Owner | Bergantung | Selesai bila |
 |---|---|---|---|---|---|
-| T-030 | [ ] | Hasil engine memuat `trace` (gejala penyumbang, CF tiap gejala) dan status kualitatif; angka tetap sama | | | Tes golden tetap hijau; trace diekspos di API |
+| T-030 | [x] | Hasil engine memuat `trace` (gejala penyumbang, CF tiap gejala) dan status kualitatif; angka tetap sama | | | Tes golden tetap hijau; trace dan status diekspos di API |
 | T-031 | [!] | Skor dengan gejala mayor/minor + `min_mayor` (I2); satu gejala eksplisit P12 tidak lagi "rendah" | | D-1, T-040 | Tes golden diperbarui sadar; tes regresi diagnosa tanpa klasifikasi |
 | T-032 | [!] | Bukti negatif dalam CF (I3), akumulasi CF+ dan CF− terpisah | | D-2 | Tes properti: tidak bergantung urutan, rentang −1..1 |
-| T-033 | [ ] | Pohon Kategori → Diagnosa → Gejala dengan DFS + gating (I1); P12 tidak dipangkas | | T-030 | Urutan kunjungan teruji; P12 selalu dievaluasi; peringkat tidak lebih buruk dari flat scan |
+| T-033 | [x] | Pohon Kategori → Diagnosa → Gejala dengan DFS + gating (I1); P12 tidak dipangkas | | T-030 | Urutan kunjungan teruji; P12 selalu dievaluasi; peringkat tidak lebih buruk dari flat scan |
 
 ## KB dan data (`kb`, `data/`)
 
 | ID | Status | Tugas | Owner | Bergantung | Selesai bila |
 |---|---|---|---|---|---|
 | T-040 | [!] | Isi `tipe` mayor/minor dan `min_mayor` sesuai keputusan D-1 | | D-1 | Validator lulus; semua nilai tetap `belum_tervalidasi` |
-| T-041 | [ ] | Selaraskan skema dengan K2: `durasi_min` → informasi saja atau dihapus (D-6); `cf_pakar` negatif hanya bila D-2 mengizinkan | | D-6 | Skema, data, tes, dan `architecture.md` Bagian 5 konsisten |
-| T-042 | [ ] | Catat keterbatasan nilai CF bawaan (I8) di README dan UI; tanpa klaim validasi pakar | | | Teks ditinjau pemilik |
+| T-041 | [x] | Selaraskan skema dengan K2: `durasi_min` → informasi saja atau dihapus (D-6); `cf_pakar` negatif hanya bila D-2 mengizinkan | | D-6 | Skema, data, tes, dan `architecture.md` Bagian 5 konsisten |
+| T-042 | [~] | Catat keterbatasan nilai CF bawaan (I8) di README dan UI; tanpa klaim validasi pakar | | | Teks ditinjau pemilik. README selesai; bagian UI menunggu T-050..T-053 |
 
 ## Frontend
+
+> Catatan: UI sedang diperbarui / dikerjakan terpisah oleh anggota lain; fokus pekerjaan saat ini ada di backend.
 
 | ID | Status | Tugas | Owner | Bergantung | Selesai bila |
 |---|---|---|---|---|---|
@@ -90,7 +92,7 @@ target kerja.
 | T-060 | [ ] | Jalankan CI di push pertama dan perbaiki bila perlu (workflow belum pernah dijalankan) | | | Semua job hijau |
 | T-061 | [ ] | Isi `CODEOWNERS` dengan handle nyata dan aktifkan branch protection | | | PR butuh CI hijau + 1 review |
 | T-062 | [ ] | Rencana deployment: sajikan `frontend/dist`, variabel environment, penyimpanan rahasia | | D-5 | Dokumen + percobaan deploy |
-| T-063 | [ ] | Peringatan deprecation `starlette.testclient` + `httpx` pada pytest | | | Peringatan hilang atau didokumentasikan |
+| T-063 | [x] | Peringatan deprecation `starlette.testclient` + `httpx` pada pytest | | | Peringatan hilang atau didokumentasikan |
 
 ## Keputusan terbuka (D-x)
 
@@ -100,12 +102,12 @@ Default sementara dipakai agar pekerjaan tidak berhenti; **ubah di sini** bila p
 |---|---|---|---|
 | D-1 | Dasar klasifikasi mayor/minor tanpa sumber baru: label dari materi SDKI bawaan, keputusan tim, turunan `cf_pakar`, atau tunda? (I2) | T-031, T-040 | Tunda (tidak dikerjakan) |
 | D-2 | Apakah jawaban "tidak" eksplisit dihitung sebagai bukti negatif? (I3) | T-032 | Tidak (I3 tidak dikerjakan) |
-| D-3 | Konfirmasi skala intensitas tunggal 0,4 / 0,6 / 0,8 / 1,0 untuk manual dan chatbot (I5) | T-015 | Ya |
+| D-3 | Konfirmasi skala intensitas tunggal 0,4 / 0,6 / 0,8 / 1,0 untuk manual dan chatbot (I5) | T-015 | Ya (diputuskan 2026-12-23; default 0,6 bila tanpa kata intensitas) |
 | D-4 | Peran LLM: hanya koreksi typo, atau juga ekstraksi gejala? (K1) | T-016 | Hanya koreksi typo (PRD FR-06) |
-| D-5 | Penyedia/model LLM, batas pemakaian, teks persetujuan, kebijakan retensi data | T-016, T-062 | Penyedia: Groq (diputuskan). Model, batas pemakaian, teks persetujuan, dan retensi belum ditetapkan; LLM nonaktif |
+| D-5 | Penyedia/model LLM, batas pemakaian, teks persetujuan, kebijakan retensi data | T-016, T-062 | Diputuskan 2026-12-23: penyedia Groq, model `qwen/qwen3.8-27b`, batas 20 req/menit per IP (fallback ke lexicon bila penuh), draf teks persetujuan opt-in: *"Aktifkan koreksi salah ketik (pesan saat ini dikirim ke Groq untuk diperbaiki ejaannya, tidak disimpan oleh Calmify)"*. Cek kebijakan retensi akun Groq sebelum produksi |
 | D-6 | Durasi: informasi opsional atau ditiadakan? (I9) | T-041 | Ditiadakan |
 | D-7 | Model admin: CRUD langsung (butuh penyimpanan + autentikasi) atau KB hanya berubah lewat PR di git? | T-054 | Lewat PR; admin ditunda |
 | D-8 | State chat: stateless di klien atau cookie sesi bertanda tangan? | T-020 | Stateless di klien |
 | D-9 | Framework frontend | semua FE | React + TypeScript |
 | D-10 | Backend FastAPI (sudah diimplementasikan) atau kembali ke Flask? | semua BE | FastAPI |
-| D-11 | Siapa peninjau klinis untuk frasa krisis dan kontak darurat? | T-001, T-004 | Belum ditunjuk |
+| D-11 | Siapa peninjau klinis untuk frasa krisis dan kontak darurat? | T-001, T-004 | Sumber pakar yang sama (seorang dokter); kontak darurat: hotline layanan darurat 119 (dicatat 2026-12-23; nama/tanggal tinjauan tiap frasa dan nomor lain masih perlu dilengkapi) |

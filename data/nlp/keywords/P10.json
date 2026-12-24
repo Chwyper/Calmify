@@ -60,11 +60,6 @@
         "asal": "inject1"
       },
       {
-        "kata": "interaks",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
-      {
         "kata": "kabur dari sosial",
         "bobot": 0.85,
         "asal": "inject1"
@@ -88,11 +83,6 @@
         "kata": "nolak temu orang",
         "bobot": 0.9,
         "asal": "inject1"
-      },
-      {
-        "kata": "orang",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
       },
       {
         "kata": "skip",
@@ -132,17 +122,7 @@
         "asal": "inject2"
       },
       {
-        "kata": "interaks",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
-      {
         "kata": "kontak",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
-      {
-        "kata": "mata",
         "bobot": 0.8,
         "asal": "tidak_terlacak"
       },
@@ -158,11 +138,6 @@
       }
     ],
     "G65": [
-      {
-        "kata": "aktivitas",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
       {
         "kata": "alergi orang",
         "bobot": 0.85,
@@ -197,11 +172,6 @@
         "kata": "males keluar",
         "bobot": 0.9,
         "asal": "inject1"
-      },
-      {
-        "kata": "orang",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
       },
       {
         "kata": "phobia sosial",

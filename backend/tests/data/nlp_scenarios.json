@@ -422,5 +422,38 @@
       "repo": "lulus",
       "ulang": "lulus"
     }
+  },
+  {
+    "id": 31,
+    "nama": "N1: kurang bukan negasi",
+    "input": "aku kurang tidur dan kurang nafsu makan",
+    "harus_ada": [
+      "G10",
+      "G04"
+    ],
+    "tidak_boleh_ada": []
+  },
+  {
+    "id": 32,
+    "nama": "N2: titik memutus negasi",
+    "input": "aku tidak pusing. susah tidur banget",
+    "harus_ada": [
+      "G10"
+    ],
+    "tidak_boleh_ada": [
+      "G09"
+    ]
+  },
+  {
+    "id": 33,
+    "nama": "N3: fuzzy tanpa kata kunci pendek",
+    "input": "sakit kepala dan susah tidur",
+    "harus_ada": [
+      "G09",
+      "G10"
+    ],
+    "tidak_boleh_ada": [
+      "G49"
+    ]
   }
 ]

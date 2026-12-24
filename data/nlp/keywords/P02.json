@@ -68,11 +68,6 @@
         "asal": "slang"
       },
       {
-        "kata": "situas",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
-      {
         "kata": "stuck",
         "bobot": 0.85,
         "asal": "inject2"
@@ -125,11 +120,6 @@
         "asal": "inject2"
       },
       {
-        "kata": "hasil",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
-      {
         "kata": "makan aja gak berguna",
         "bobot": 0.8,
         "asal": "slang"
@@ -162,11 +152,6 @@
     ],
     "G14": [
       {
-        "kata": "aktivitas",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
-      {
         "kata": "bete",
         "bobot": 0.75,
         "asal": "inject1"
@@ -190,11 +175,6 @@
         "kata": "frustasi",
         "bobot": 0.85,
         "asal": "inject2"
-      },
-      {
-        "kata": "frustras",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
       },
       {
         "kata": "frustrasi",
@@ -388,11 +368,6 @@
         "asal": "inject2"
       },
       {
-        "kata": "car",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
-      {
         "kata": "cuek",
         "bobot": 0.85,
         "asal": "inject2"
@@ -406,11 +381,6 @@
         "kata": "gak peduli kesehatan",
         "bobot": 0.8,
         "asal": "inject1"
-      },
-      {
-        "kata": "informasi",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
       },
       {
         "kata": "kudet",
@@ -429,11 +399,6 @@
       }
     ],
     "G18": [
-      {
-        "kata": "ambil",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
       {
         "kata": "diam saja",
         "bobot": 0.75,
@@ -455,19 +420,9 @@
         "asal": "inject2"
       },
       {
-        "kata": "partisipas",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
-      {
         "kata": "pasif",
         "bobot": 0.8,
         "asal": "inject1"
-      },
-      {
-        "kata": "putus",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
       },
       {
         "kata": "terima aja",
@@ -639,27 +594,12 @@
         "asal": "inject2"
       },
       {
-        "kata": "orang",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
-      {
         "kata": "sensitif",
         "bobot": 0.75,
         "asal": "inject1"
-      },
-      {
-        "kata": "serta",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
       }
     ],
     "G21": [
-      {
-        "kata": "dapat",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
       {
         "kata": "gagal",
         "bobot": 0.8,

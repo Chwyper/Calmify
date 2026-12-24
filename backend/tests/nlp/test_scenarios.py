@@ -1,7 +1,6 @@
-"""30 skenario NLP dari sistem lama. Semua xfail(strict) sampai LexiconExtractor diport (T-010).
+"""30 skenario NLP dari sistem lama + 3 regresi (32/33 lulus; hanya S10 xfail).
 
-Alur kerja T-010: hapus marker xfail satu per satu seiring skenario lulus. Skenario yang memang belum lulus
-(di sistem lama: 10, 11, 27 gagal) diganti menjadi xfail(raises=AssertionError) beserta alasannya, jangan dihapus.
+Skenario yang belum lulus ditandai `xfail(raises=AssertionError, strict=True)` (S10 berkonflik dengan S28).
 """
 
 import json
@@ -15,20 +14,30 @@ SCENARIOS = json.loads(
     (Path(__file__).parent.parent / "data" / "nlp_scenarios.json").read_text(encoding="utf-8")
 )
 
-params = [
-    pytest.param(
-        s,
-        id=f"S{s['id']:02d}-{s['nama'][:30]}",
-        marks=pytest.mark.xfail(
-            raises=NotImplementedError, strict=True, reason="T-010: LexiconExtractor belum diport"
-        ),
-    )
-    for s in SCENARIOS
-]
+EXPECTED_FAILURES: dict[int, str] = {
+    10: "kontradiksi waktu (dulu vs sekarang) belum ditangani (konflik dengan S28)",
+}
+
+
+def _make_param(scenario: dict):
+    sid = scenario["id"]
+    marks = []
+    if sid in EXPECTED_FAILURES:
+        marks.append(
+            pytest.mark.xfail(
+                raises=AssertionError,
+                strict=True,
+                reason=EXPECTED_FAILURES[sid],
+            )
+        )
+    return pytest.param(scenario, id=f"S{sid:02d}-{scenario['nama'][:30]}", marks=marks)
+
+
+params = [_make_param(s) for s in SCENARIOS]
 
 
 def test_scenario_file_is_complete():
-    assert [s["id"] for s in SCENARIOS] == list(range(1, 31))
+    assert [s["id"] for s in SCENARIOS] == list(range(1, 34))
 
 
 @pytest.mark.parametrize("scenario", params)
