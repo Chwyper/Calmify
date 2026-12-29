@@ -28,18 +28,48 @@ export type Rekomendasi = {
   hubungi: Kontak[];
 };
 
+export type GejalaKontribusi = {
+  kode: string;
+  nama: string;
+  cf_pakar: number;
+  cf_user: number;
+  cf_gejala: number;
+};
+
 export type HasilDiagnosa = {
   kode: string;
   nama: string;
   keyakinan: number;
   gejala_cocok: number;
   total_gejala: number;
+  status: string;
+  trace: GejalaKontribusi[];
   urgensi: string;
   rekomendasi: Rekomendasi;
   status_verifikasi: string;
 };
 
 export type HasilAsesmen = {
+  hasil: HasilDiagnosa[];
+  krisis: { diagnosa: string; kontak: Kontak[] } | null;
+};
+
+export type ChatState = {
+  gejala: Record<string, number>;
+  menunggu: string | null;
+  sudah_ditanya: string[];
+  jumlah_verifikasi: number;
+};
+
+export type ChatRequest = {
+  pesan: string;
+  state?: ChatState;
+  pakai_llm?: boolean;
+};
+
+export type ChatResponse = {
+  balasan: string;
+  state: ChatState;
   hasil: HasilDiagnosa[];
   krisis: { diagnosa: string; kontak: Kontak[] } | null;
 };
