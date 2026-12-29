@@ -1,22 +1,25 @@
 @import "tailwindcss";
 
-/* Token desain dipindah dari base.html sistem lama (palet "sage", Lora + Inter). */
 @theme {
-  --font-serif: "Lora", ui-serif, Georgia, serif;
-  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", sans-serif;
 
-  --color-paper: #fbf9f6;
+  --color-paper: #fcfcff;
   --color-surface: #ffffff;
-  --color-line: #e8e4dd;
-  --color-sage: #4a7c6f;
-  --color-sage-light: #ebf4f1;
-  --color-sage-mid: #6a9e90;
-  --color-ink: #1e1e1e;
-  --color-ink-mid: #4a4845;
-  --color-ink-muted: #8c8882;
-  --color-ink-faint: #c8c4be;
+  --color-line: #e5e3f2;
+  --color-sage: #2638b8;
+  --color-sage-light: #f0eeff;
+  --color-sage-mid: #3d4fcb;
+  --color-ink: #282a46;
+  --color-ink-mid: #282a46;
+  --color-ink-muted: #77798f;
+  --color-ink-faint: #b9b8f0;
+  --color-lavender: #e9e7ff;
+  --color-periwinkle: #b9b8f0;
+  --color-mint: #ddf3ef;
+  --color-mint-accent: #91c9c5;
 
-  /* Warna kategori: teks + latar. Nama mengikuti field `warna` di data/kb/categories.json. */
   --color-cat-amber: #b8860b;
   --color-cat-amber-bg: #fef3cd;
   --color-cat-rose: #c0545a;
@@ -35,12 +38,73 @@
 }
 
 @layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
   body {
     @apply bg-paper font-sans text-ink antialiased;
   }
+
   h1,
   h2,
   h3 {
     @apply font-serif;
+  }
+
+  button,
+  a {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  button:disabled {
+    @apply cursor-not-allowed;
+  }
+}
+
+@keyframes calmify-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-9px);
+  }
+}
+
+@keyframes calmify-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-calmify-float {
+  animation: calmify-float 5s ease-in-out infinite;
+}
+
+.animate-calmify-fade-up {
+  animation: calmify-fade-up 500ms ease-out both;
+}
+
+.calmify-grid {
+  background-image:
+    linear-gradient(#ffffff60 1px, transparent 1px),
+    linear-gradient(90deg, #ffffff60 1px, transparent 1px);
+  background-size: 76px 76px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
   }
 }
