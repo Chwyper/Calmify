@@ -17,3 +17,41 @@ export type Kategori = {
   jumlah_pertanyaan: number;
   diagnosa: string[];
 };
+
+export type Pertanyaan = { kode: string; nama: string };
+
+export type Kontak = { siapa: string; alasan: string };
+
+export type Rekomendasi = {
+  ringkas: string;
+  detail: string[];
+  hubungi: Kontak[];
+};
+
+export type HasilDiagnosa = {
+  kode: string;
+  nama: string;
+  keyakinan: number;
+  gejala_cocok: number;
+  total_gejala: number;
+  urgensi: string;
+  rekomendasi: Rekomendasi;
+  status_verifikasi: string;
+};
+
+export type HasilAsesmen = {
+  hasil: HasilDiagnosa[];
+  krisis: { diagnosa: string; kontak: Kontak[] } | null;
+};
+
+export type DetailDiagnosa = {
+  kode: string;
+  nama: string;
+  kategori: string;
+  deskripsi: string;
+  urgensi: string;
+  kritis: boolean;
+  gejala: Pertanyaan[];
+  rekomendasi: Rekomendasi;
+  status_verifikasi: string;
+};
