@@ -1,7 +1,7 @@
 def test_health(client):
     r = client.get("/api/health")
     assert r.status_code == 200
-    assert r.json() == {"status": "ok", "diagnosa": 12, "gejala": 70, "kata_kunci": 922}
+    assert r.json() == {"status": "ok", "diagnosa": 12, "gejala": 70, "kata_kunci": 822}
 
 
 def test_categories(client):
@@ -42,6 +42,11 @@ def test_diagnose_returns_sorted_results(client):
     assert r.status_code == 200
     first = r.json()["hasil"][0]
     assert (first["kode"], first["keyakinan"], first["urgensi"]) == ("P12", 20.0, "critical")
+    assert first["status"] == "rendah"
+    assert len(first["trace"]) == 1
+    assert first["trace"][0]["kode"] == "G71"
+    assert first["trace"][0]["cf_user"] == 1.0
+    assert first["trace"][0]["cf_gejala"] == first["trace"][0]["cf_pakar"]
 
 
 def test_diagnose_category_scope(client):
@@ -85,8 +90,3 @@ def test_diagnose_without_p12_symptom_has_no_crisis_marker(client):
 def test_diagnose_unknown_category_is_404(client):
     r = client.post("/api/assessment/diagnose", json={"jawaban": {"G01": 1.0}, "kategori": "nope"})
     assert r.status_code == 404
-
-
-def test_chat_is_not_implemented_yet(client):
-    """Kontrak sementara. T-020 mengganti tes ini."""
-    assert client.post("/api/chat").status_code == 501

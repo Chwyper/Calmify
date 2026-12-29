@@ -9,9 +9,21 @@ from __future__ import annotations
 
 from collections.abc import Iterable, Mapping
 from dataclasses import dataclass
+from typing import Literal
 
 from calmify.engine.cf import combine_positive
 from calmify.kb import KnowledgeBase
+
+StatusKualitatif = Literal["rendah", "sedang", "tinggi"]
+
+
+@dataclass(frozen=True)
+class GejalaKontribusi:
+    kode: str
+    nama: str
+    cf_pakar: float
+    cf_user: float
+    cf_gejala: float
 
 
 @dataclass(frozen=True)
@@ -21,6 +33,17 @@ class HasilDiagnosa:
     keyakinan: float  # persen, 0-100, dibulatkan 2 desimal
     gejala_cocok: int
     total_gejala: int
+    status: StatusKualitatif
+    trace: tuple[GejalaKontribusi, ...]
+
+
+def status_kualitatif(keyakinan: float) -> StatusKualitatif:
+    """Kelompokkan skor keyakinan (0-100): >=70 tinggi, 40-69.99 sedang, <40 rendah."""
+    if keyakinan >= 70.0:
+        return "tinggi"
+    if keyakinan >= 40.0:
+        return "sedang"
+    return "rendah"
 
 
 def jalankan_diagnosa(
@@ -37,14 +60,35 @@ def jalankan_diagnosa(
     for d in kb.diagnoses.values():
         if scope is not None and d.kode not in scope:
             continue
-        cfs = []
+        cfs: list[float] = []
+        trace: list[GejalaKontribusi] = []
         for g in d.gejala:
             cf_user = float(user_inputs.get(g.kode, 0.0))
             if cf_user > 0:
-                cfs.append(g.cf_pakar * cf_user)
+                cf_gejala = g.cf_pakar * cf_user
+                cfs.append(cf_gejala)
+                trace.append(
+                    GejalaKontribusi(
+                        kode=g.kode,
+                        nama=g.nama,
+                        cf_pakar=g.cf_pakar,
+                        cf_user=cf_user,
+                        cf_gejala=round(cf_gejala, 4),
+                    )
+                )
         if not cfs:
             continue
         rasio = len(cfs) / len(d.gejala)
         keyakinan = round(combine_positive(cfs) * rasio * 100, 2)
-        hasil.append(HasilDiagnosa(d.kode, d.nama, keyakinan, len(cfs), len(d.gejala)))
+        hasil.append(
+            HasilDiagnosa(
+                kode=d.kode,
+                nama=d.nama,
+                keyakinan=keyakinan,
+                gejala_cocok=len(cfs),
+                total_gejala=len(d.gejala),
+                status=status_kualitatif(keyakinan),
+                trace=tuple(trace),
+            )
+        )
     return sorted(hasil, key=lambda h: -h.keyakinan)

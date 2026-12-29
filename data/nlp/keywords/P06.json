@@ -18,11 +18,6 @@
         "asal": "slang"
       },
       {
-        "kata": "bisi",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
-      {
         "kata": "bisikan",
         "bobot": 0.85,
         "asal": "inject2"
@@ -86,11 +81,6 @@
         "kata": "suara tanpa sumber",
         "bobot": 0.9,
         "asal": "inject1"
-      },
-      {
-        "kata": "sumber",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
       }
     ],
     "G44": [
@@ -155,11 +145,6 @@
         "asal": "slang"
       },
       {
-        "kata": "objek",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
-      {
         "kata": "penampakan",
         "bobot": 0.85,
         "asal": "inject2"
@@ -176,11 +161,6 @@
       }
     ],
     "G45": [
-      {
-        "kata": "bicara",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
       {
         "kata": "bicara sendiri",
         "bobot": 0.95,
@@ -297,24 +277,9 @@
         "kata": "resah gak karuan",
         "bobot": 0.85,
         "asal": "slang"
-      },
-      {
-        "kata": "tujuan",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
       }
     ],
     "G47": [
-      {
-        "kata": "alasan",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
-      {
-        "kata": "arah",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
       {
         "kata": "bengong",
         "bobot": 0.85,
@@ -413,19 +378,9 @@
         "asal": "slang"
       },
       {
-        "kata": "konsentras",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
-      {
         "kata": "lemot",
         "bobot": 0.85,
         "asal": "inject2"
-      },
-      {
-        "kata": "mudah",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
       },
       {
         "kata": "otak lemot",

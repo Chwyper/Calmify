@@ -91,18 +91,18 @@ Skema di `backend/src/calmify/kb/models.py`. Nama berkas diagnosa **harus** sama
 | Entitas | Field | Catatan |
 |---|---|---|
 | Kategori | `id`, `label`, `icon` (path SVG), `deskripsi`, `warna` | 6 kategori; `warna` memetakan ke token `cat-*` frontend |
-| Diagnosa | `kode` (`P\d{2}`), `nama`, `kategori`, `kerangka_acuan`, `deskripsi`, `urgensi` (`low/medium/high/critical`), `kritis`, `min_mayor`, `durasi_min`, `rekomendasi`, `gejala[]`, `sumber`, `status_verifikasi` | `kritis=true` = tidak boleh dipangkas (P12) |
+| Diagnosa | `kode` (`P\d{2}`), `nama`, `kategori`, `kerangka_acuan`, `deskripsi`, `urgensi` (`low/medium/high/critical`), `kritis`, `min_mayor`, `rekomendasi`, `gejala[]`, `sumber`, `status_verifikasi` | `kritis=true` = tidak boleh dipangkas (P12) |
 | Rekomendasi | `ringkas`, `detail[]`, `hubungi[{siapa, alasan}]` | Teks bawaan sistem lama |
 | Gejala (relasi) | `kode` (`G\d{2}`), `nama`, `cf_pakar` (−1..1), `tipe` (`mayor/minor/belum_ditentukan`), `sumber`, `status_verifikasi` | Bawaan: `tipe=belum_ditentukan`, `status=belum_tervalidasi` |
-| Kata kunci | `diagnosa`, `gejala{G: [{kata, bobot (0,1], asal}]}` | `asal`: `inject1`, `inject2`, `slang`, `tidak_terlacak` (202 entri kandidat noise), `tim` (entri baru) |
+| Kata kunci | `diagnosa`, `gejala{G: [{kata, bobot (0,1], asal}]}` | `asal`: `inject1`, `inject2`, `slang`, `tidak_terlacak` (99 entri sisa setelah T-014 tahap 2), `tim` (entri baru) |
 
 Validator (`kb.loader.validate`) menolak: kategori tidak dikenal, kode gejala ganda, nama gejala berbeda antar diagnosa,
 `min_mayor` > jumlah gejala mayor, nama berkas ≠ kode, kata kunci untuk gejala yang bukan milik diagnosanya,
 `cf_pakar` ≤ 0 (bukti negatif belum diimplementasikan), diagnosa tanpa berkas kata kunci, dan nama berkas kata kunci
 ≠ `diagnosa`. Berkas yang tidak lolos skema pydantic dilaporkan sebagai `KBError` beserta nama berkasnya.
 
-Catatan keputusan K2: `durasi_min` dan `cf_pakar` negatif sudah ada di skema tetapi **belum dipakai**; validator
-sementara menolak nilai ≤ 0 sampai T-032 (D-2) mengizinkan bukti negatif. T-041 menyelaraskan `durasi_min`.
+Catatan keputusan K2: `cf_pakar` negatif ada di skema tetapi **belum dipakai**; validator sementara menolak nilai ≤ 0
+sampai T-032 (D-2) mengizinkan bukti negatif. `durasi_min` dihapus dari skema dan data (D-6 = ditiadakan, T-041).
 Sumber nilai: `seed_data.py` sistem lama; kontak diambil dari seed, bukan dari `cerna.db` (di DB lama kontak P12 salah, S1).
 
 ## 6. Mesin inferensi **[ada: perilaku lama]**
@@ -121,7 +121,8 @@ diagnosa tanpa gejala cocok tidak dikembalikan
 - **Keterbatasan yang diketahui** (jangan "diperbaiki" diam-diam): pengali `rasio` menganggap semua gejala sama penting
   (P12 satu gejala eksplisit = 20%); tidak ada bukti negatif; urgensi tidak memengaruhi skor; tidak ada gejala bersama
   antar diagnosa; tidak ada DFS/forward chaining eksplisit meski klaim lama menyebutnya.
-- **Rencana**: `trace` per diagnosa (T-030) → mayor/minor (T-031, D-1) → bukti negatif (T-032, D-2) → pohon + DFS (T-033).
+- **Pohon + DFS [ada, T-033]**: `engine/tree.py` `jalankan_pohon` menelusuri Kategori → Diagnosa dan memangkas kategori tanpa gejala terjawab, kecuali yang memuat diagnosa `kritis` (P12). Peringkat identik dengan pindai datar (dites); hasil tambahannya jejak kunjungan. Gating mayor/minor menunggu D-1.
+- **Rencana**: mayor/minor (T-031, D-1) → bukti negatif (T-032, D-2).
   Setiap perubahan rumus memperbarui tes golden **dan** bagian ini dalam PR yang sama.
 
 ## 7. Pipeline teks chatbot **[rencana]**
@@ -137,7 +138,7 @@ teks asli
 - `SymptomExtractor` (Protocol, `nlp/base.py`) **[ada]**: `extract(text) -> {kode_gejala: cf_user ∈ (0,1]}`.
   `LexiconExtractor` belum diport (T-010): phrase match berbatas kata, token + akar kata, exact lalu fuzzy (≥ 0,75),
   negasi berbasis konteks. Daftar negasi/batas konteks ada di `reference/CALMIFY_PROJECT_CONTEXT.md` Bagian 9.
-- `Normalizer` (Protocol baru, T-016): `normalize(text) -> str`. Implementasi `noop` (default dan fallback) dan `llm`.
+- `Normalizer` (Protocol, `nlp/base.py`) **[ada, T-016]**: `normalize(text) -> str`. Implementasi `NoopNormalizer` (default dan fallback) dan `GroqNormalizer` (`nlp/normalizer.py`, opt-in lewat `pakai_llm: true` pada `POST /api/chat`).
 - **LLM (K1)** hanya untuk koreksi typo, **tidak** menentukan gejala/diagnosa (D-4). Syarat wajib: key di environment backend;
   opt-in pengguna; hanya pesan saat ini yang dikirim; tidak di-log; prompt tetap, teks pengguna diperlakukan sebagai data
   (anti prompt injection); keluaran divalidasi (hanya teks, rasio panjang wajar, menyimpang jauh → pakai teks asli);
@@ -169,8 +170,8 @@ Kontrak ada di `api/schemas.py`; dokumentasi interaktif di `/docs`, skema di `/o
 | GET | `/api/categories/{id}/questions` | Gejala unik kategori, urut kode | [ada] |
 | GET | `/api/diagnoses/{kode}` | Detail diagnosa + rekomendasi + kontak | [ada] |
 | POST | `/api/assessment/diagnose` | `{jawaban:{G..: 0–1}, kategori?}` → hasil terurut + `krisis` (kontak P12) bila P12 muncul, tanpa bergantung skor; 422 untuk input tidak valid | [ada] |
-| POST | `/api/chat` | Chatbot (sekarang 501) | [rencana] T-020 |
-| POST | `/api/chat/reset` | Reset topik | [rencana/usulan] |
+| POST | `/api/chat` | `{pesan, state?}` → `{balasan, state, hasil[], krisis?}`; state dibawa klien, divalidasi (422) | [ada] T-020 |
+| POST | `/api/chat/reset` | Mengembalikan state kosong | [ada] T-020 |
 | — | `/api/admin/*` | Bentuk menunggu D-7 | [usulan] |
 
 Error: 404 untuk kategori/diagnosa tidak ada, 422 untuk input tidak valid, tidak pernah 500 karena input pengguna.
@@ -213,7 +214,7 @@ Tes memakai data asli di `data/` (bukan fixture palsu), sehingga perubahan data 
 | Variabel | Fungsi | Status |
 |---|---|---|
 | `CALMIFY_DATA_DIR` | Lokasi folder `data/` (dipakai tes) | [ada] |
-| `CALMIFY_LLM_PROVIDER`, `CALMIFY_LLM_MODEL`, `CALMIFY_LLM_API_KEY` | Normalizer LLM (K1) | [rencana] T-016, D-5 |
+| `CALMIFY_LLM_PROVIDER`, `CALMIFY_LLM_MODEL`, `CALMIFY_LLM_API_KEY`, `CALMIFY_LLM_TIMEOUT` | Normalizer LLM Groq (K1, opsional) | [ada] T-016, D-5 |
 | `CALMIFY_SESSION_SECRET` | Hanya bila D-8 memilih cookie sesi | [usulan] |
 
 Semua dibaca hanya di `config.py`. File `.env` di-gitignore; sediakan `.env.example` tanpa nilai rahasia saat T-016.

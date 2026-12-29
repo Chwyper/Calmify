@@ -8,7 +8,7 @@ from pathlib import Path
 
 from pydantic import BaseModel, ValidationError
 
-from calmify.kb.models import Diagnosa, KataKunciDiagnosa, Kategori
+from calmify.kb.models import Diagnosa, KataKunciDiagnosa, Kategori, NlpRules
 
 
 class KBError(ValueError):
@@ -26,6 +26,7 @@ class KnowledgeBase:
     categories: dict[str, Kategori]
     diagnoses: dict[str, Diagnosa]
     keywords: dict[str, KataKunciDiagnosa] = field(default_factory=dict)
+    nlp_rules: NlpRules = field(default_factory=NlpRules)
 
     @property
     def gejala_names(self) -> dict[str, str]:
@@ -73,7 +74,14 @@ def load_kb(data_dir: Path) -> KnowledgeBase:
             raise KBError(f"{path.name}: nama berkas harus sama dengan diagnosa '{k.diagnosa}'")
         keywords[k.diagnosa] = k
 
-    kb = KnowledgeBase(categories=categories, diagnoses=diagnoses, keywords=keywords)
+    rules_path = data_dir / "nlp" / "rules.json"
+    nlp_rules = (
+        _parse(NlpRules, _read(rules_path), rules_path) if rules_path.exists() else NlpRules()
+    )
+
+    kb = KnowledgeBase(
+        categories=categories, diagnoses=diagnoses, keywords=keywords, nlp_rules=nlp_rules
+    )
     validate(kb)
     return kb
 

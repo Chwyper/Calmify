@@ -59,7 +59,6 @@ for kode, d in seed_data.KNOWLEDGE_BASE.items():
         "urgensi": rek["urgensi"],
         "kritis": rek["urgensi"] == "critical",
         "min_mayor": None,
-        "durasi_min": None,
         "rekomendasi": {
             "ringkas": rek["ringkas"],
             "detail": rek["detail"],

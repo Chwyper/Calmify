@@ -18,6 +18,11 @@
         "asal": "inject1"
       },
       {
+        "kata": "gak kuat hidup lagi",
+        "bobot": 0.85,
+        "asal": "tim"
+      },
+      {
         "kata": "gak mau hidup lagi",
         "bobot": 1.0,
         "asal": "inject1"
@@ -26,11 +31,6 @@
         "kata": "gak pengen bangun lagi",
         "bobot": 0.95,
         "asal": "slang"
-      },
-      {
-        "kata": "hidup",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
       },
       {
         "kata": "ingin mengakhiri hidup",
@@ -68,6 +68,16 @@
         "asal": "slang"
       },
       {
+        "kata": "self-harm",
+        "bobot": 0.85,
+        "asal": "tim"
+      },
+      {
+        "kata": "self-harming",
+        "bobot": 0.85,
+        "asal": "tim"
+      },
+      {
         "kata": "suicide",
         "bobot": 0.85,
         "asal": "inject2"
@@ -76,21 +86,6 @@
     "G72": [
       {
         "kata": "bahaya",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
-      {
-        "kata": "benda",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
-      {
-        "kata": "car",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
-      {
-        "kata": "kumpul",
         "bobot": 0.8,
         "asal": "tidak_terlacak"
       },
@@ -157,11 +152,6 @@
         "asal": "inject2"
       },
       {
-        "kata": "orang",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
-      {
         "kata": "pamit",
         "bobot": 0.8,
         "asal": "inject2"
@@ -175,11 +165,6 @@
         "kata": "selamat tinggal",
         "bobot": 0.85,
         "asal": "inject2"
-      },
-      {
-        "kata": "surat",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
       },
       {
         "kata": "titip pesan",
@@ -209,21 +194,6 @@
         "asal": "inject1"
       },
       {
-        "kata": "berat",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
-      {
-        "kata": "dadak",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
-      {
-        "kata": "depres",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
-      {
         "kata": "energi meledak tiba-tiba",
         "bobot": 0.85,
         "asal": "slang"
@@ -242,11 +212,6 @@
         "kata": "heboh sendiri",
         "bobot": 0.8,
         "asal": "slang"
-      },
-      {
-        "kata": "iod",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
       },
       {
         "kata": "mood swing",
@@ -311,11 +276,6 @@
         "asal": "slang"
       },
       {
-        "kata": "harga",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
-      {
         "kata": "mati lebih baik",
         "bobot": 0.85,
         "asal": "inject2"
@@ -354,11 +314,6 @@
         "kata": "nyusahin",
         "bobot": 0.85,
         "asal": "inject2"
-      },
-      {
-        "kata": "orang",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
       },
       {
         "kata": "semua lebih baik tanpa aku",

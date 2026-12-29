@@ -70,11 +70,6 @@
         "asal": "inject2"
       },
       {
-        "kata": "barang",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
-      {
         "kata": "kekerasan fisik",
         "bobot": 0.95,
         "asal": "inject1"
@@ -98,11 +93,6 @@
         "kata": "ngerusak barang",
         "bobot": 0.9,
         "asal": "inject1"
-      },
-      {
-        "kata": "orang",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
       },
       {
         "kata": "rusak",
@@ -142,11 +132,6 @@
         "asal": "tidak_terlacak"
       },
       {
-        "kata": "mata",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
-      },
-      {
         "kata": "mata melotot",
         "bobot": 0.9,
         "asal": "inject1"
@@ -155,11 +140,6 @@
         "kata": "muka merah",
         "bobot": 0.85,
         "asal": "inject1"
-      },
-      {
-        "kata": "perah",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
       },
       {
         "kata": "tampang marah",
@@ -180,11 +160,6 @@
         "kata": "tangan ngepal",
         "bobot": 0.85,
         "asal": "inject2"
-      },
-      {
-        "kata": "wajah",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
       }
     ],
     "G56": [
@@ -222,11 +197,6 @@
         "kata": "tegang banget",
         "bobot": 0.85,
         "asal": "inject1"
-      },
-      {
-        "kata": "tubuh",
-        "bobot": 0.8,
-        "asal": "tidak_terlacak"
       }
     ]
   }
